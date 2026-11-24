@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Land Details | Velora Estates</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/land-details.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+    var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+    (function () {
+        var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+        s1.async = true;
+        s1.src = 'https://embed.tawk.to/68c6bc223c57f819275d5edd/1j544tq3s';
+        s1.charset = 'UTF-8';
+        s1.setAttribute('crossorigin', '*');
+        s0.parentNode.insertBefore(s1, s0);
+    })();
+</script>
+<!--End of Tawk.to Script-->
+
+
+<body>
+
+
+    <div class="announcement-bar">
+
+        Discover exceptional land opportunities across Europe.
+
+        <a href="land.html">Explore Land <i class="fas fa-arrow-right"></i></a>
+
+    </div>
+
+
+
+    <header class="main-header">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+
+                VELORA<span>ESTATES</span>
+
+            </a>
+
+
+            <nav class="main-nav" id="mainNav">
+
+                <a href="index.html">Home</a>
+
+
+                <div class="nav-dropdown">
+
+                    <a href="properties.html" class="dropdown-trigger active">
+
+                        Properties <i class="fas fa-chevron-down"></i>
+
+                    </a>
+
+                    <div class="dropdown-menu">
+
+                        <a href="properties.html">All Properties</a>
+
+                        <a href="properties.html?type=Apartment">Apartments</a>
+
+                        <a href="properties.html?type=Villa">Luxury Villas</a>
+
+                        <a href="properties.html?type=House">Houses</a>
+
+                        <a href="properties.html?type=Commercial">Commercial Properties</a>
+
+                        <a href="land.html">Land & Plots</a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="nav-dropdown">
+
+                    <a href="development.html" class="dropdown-trigger">
+
+                        Development <i class="fas fa-chevron-down"></i>
+
+                    </a>
+
+                    <div class="dropdown-menu">
+
+                        <a href="development.html">Development Overview</a>
+
+                        <a href="development.html#construction">Construction Services</a>
+
+                        <a href="development.html#architecture">Architectural Design</a>
+
+                        <a href="development.html#management">Project Management</a>
+
+                    </div>
+
+                </div>
+
+
+                <a href="locations.html">Locations</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="appointments.html" class="nav-appointment">
+
+                    Schedule a Consultation
+
+                </a>
+
+                <button class="mobile-menu" id="mobileMenu">
+
+                    <i class="fas fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <section class="land-details-breadcrumb">
+
+        <div class="container">
+
+            <a href="index.html">Home</a>
+
+            <i class="fas fa-chevron-right"></i>
+
+            <a href="land.html">Land & Plots</a>
+
+            <i class="fas fa-chevron-right"></i>
+
+            <span>Land Details</span>
+
+        </div>
+
+    </section>
+
+
+
+    <main class="land-details-section">
+
+        <div class="container">
+
+
+            <!-- LAND HEADING -->
+
+            <div class="land-details-heading">
+
+                <div>
+
+                    <span class="section-label">VELORA LAND COLLECTION</span>
+
+                    <h1 id="landName">Loading Land...</h1>
+
+                    <p id="landLocation">
+
+                        <i class="fas fa-location-dot"></i>
+
+                        Loading location...
+
+                    </p>
+
+                </div>
+
+
+                <div class="land-details-price">
+
+                    <span>ASKING PRICE</span>
+
+                    <h2 id="landPrice">€0</h2>
+
+                    <span id="landStatus">AVAILABLE</span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- GALLERY -->
+
+            <div class="land-gallery">
+
+                <div class="land-main-image">
+
+                    <img id="mainLandImage" src="" alt="Land photograph">
+
+                </div>
+
+
+                <div class="land-thumbnails" id="landThumbnails">
+
+                    <!-- Generated by JavaScript -->
+
+                </div>
+
+            </div>
+
+
+
+            <!-- LAND SUMMARY -->
+
+            <div class="land-summary">
+
+                <div>
+
+                    <i class="fas fa-ruler-combined"></i>
+
+                    <div>
+
+                        <strong id="landArea">0 m²</strong>
+
+                        <span>Total Land Area</span>
+
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fas fa-map"></i>
+
+                    <div>
+
+                        <strong id="landCategory">Residential</strong>
+
+                        <span>Land Category</span>
+
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fas fa-road"></i>
+
+                    <div>
+
+                        <strong id="landRoadAccess">Available</strong>
+
+                        <span>Road Access</span>
+
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fas fa-bolt"></i>
+
+                    <div>
+
+                        <strong id="landUtilities">To Be Confirmed</strong>
+
+                        <span>Utilities</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CONTENT -->
+
+            <div class="land-details-layout">
+
+
+                <div class="land-main-content">
+
+
+                    <!-- DESCRIPTION -->
+
+                    <section class="land-details-block">
+
+                        <span class="section-label">LAND OVERVIEW</span>
+
+                        <h2>About this <em>land.</em></h2>
+
+                        <p id="landDescription"></p>
+
+                    </section>
+
+
+
+                    <!-- SPECIFICATIONS -->
+
+                    <section class="land-details-block">
+
+                        <span class="section-label">LAND SPECIFICATIONS</span>
+
+                        <h2>Property <em>information.</em></h2>
+
+                        <div class="land-specifications" id="landSpecifications">
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- PLANNING -->
+
+                    <section class="land-details-block">
+
+                        <span class="section-label">DEVELOPMENT INFORMATION</span>
+
+                        <h2>Planning & <em>development.</em></h2>
+
+                        <p id="planningDescription"></p>
+
+
+                        <div class="planning-notice">
+
+                            <i class="fas fa-circle-info"></i>
+
+                            <p>
+
+                                Planning permission, zoning, development rights,
+                                title and ownership documentation must be
+                                independently verified with the relevant
+                                authorities before any purchase.
+
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- BUILD WITH VELORA -->
+
+                    <section class="build-land-card">
+
+                        <span class="section-label">BUILD WITH VELORA</span>
+
+                        <h2>
+
+                            Have plans for this land?
+
+                            <em>Let's discuss your vision.</em>
+
+                        </h2>
+
+                        <p>
+
+                            Explore architectural design, construction
+                            and project development services for your
+                            selected land.
+
+                        </p>
+
+
+                        <button onclick="openLandModal('Land & Building Enquiry')">
+
+                            Discuss a Building Project
+
+                            <i class="fas fa-arrow-right"></i>
+
+                        </button>
+
+                    </section>
+
+
+                </div>
+
+
+
+                <!-- SIDEBAR -->
+
+                <aside class="land-details-sidebar">
+
+
+                    <div class="land-enquiry-card">
+
+                        <span class="section-label">INTERESTED IN THIS LAND?</span>
+
+                        <h3>Let's explore your opportunity.</h3>
+
+                        <p>
+
+                            Contact our team to discuss the land,
+                            availability and acquisition process.
+
+                        </p>
+
+
+                        <button onclick="openLandModal('Land Enquiry')" class="land-action primary">
+
+                            Enquire About This Land
+
+                            <i class="fas fa-arrow-right"></i>
+
+                        </button>
+
+
+                        <button onclick="openLandModal('Land Purchase Interest')" class="land-action secondary">
+
+                            Express Purchase Interest
+
+                            <i class="fas fa-handshake"></i>
+
+                        </button>
+
+
+                        <button onclick="openLandModal('Land & Building Enquiry')" class="land-action outline">
+
+                            <i class="fas fa-house"></i>
+
+                            Buy Land & Build
+
+                        </button>
+
+
+                        <div class="land-confidentiality">
+
+                            <i class="fas fa-shield-halved"></i>
+
+                            Your enquiry will be treated confidentially.
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="land-reference-card">
+
+                        <h4>Land Information</h4>
+
+
+                        <div>
+
+                            <span>Reference</span>
+
+                            <strong id="landReference"></strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Location</span>
+
+                            <strong id="referenceLocation"></strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Land Category</span>
+
+                            <strong id="referenceCategory"></strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Availability</span>
+
+                            <strong id="referenceStatus"></strong>
+
+                        </div>
+
+
+                    </div>
+
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- ENQUIRY MODAL -->
+
+    <div class="land-modal" id="landModal">
+
+        <div class="land-modal-content">
+
+
+            <button class="land-modal-close" onclick="closeLandModal()">
+
+                <i class="fas fa-times"></i>
+
+            </button>
+
+
+            <span class="section-label">VELORA ESTATES</span>
+
+            <h2 id="landModalTitle">Land Enquiry</h2>
+
+            <p id="landModalDescription">
+
+                Complete the form below to discuss this land opportunity.
+
+            </p>
+
+
+            <form id="landEnquiryForm">
+
+
+                <input type="hidden" id="landEnquiryType">
+
+                <input type="hidden" id="landEnquiryReference">
+
+
+                <div class="land-form-group">
+
+                    <label for="landCustomerName">Full Name</label>
+
+                    <input type="text" id="landCustomerName" required placeholder="Enter your full name">
+
+                </div>
+
+
+                <div class="land-form-row">
+
+                    <div class="land-form-group">
+
+                        <label for="landCustomerEmail">Email Address</label>
+
+                        <input type="email" id="landCustomerEmail" required placeholder="Your email address">
+
+                    </div>
+
+
+                    <div class="land-form-group">
+
+                        <label for="landCustomerPhone">Phone Number</label>
+
+                        <input type="tel" id="landCustomerPhone" required placeholder="Your phone number">
+
+                    </div>
+
+                </div>
+
+
+                <div class="land-form-group" id="developmentInterestGroup">
+
+                    <label for="developmentInterest">
+
+                        Are you interested in developing this land?
+
+                    </label>
+
+                    <select id="developmentInterest">
+
+                        <option value="Yes">Yes, I am interested</option>
+
+                        <option value="No">No, land purchase only</option>
+
+                        <option value="Not sure">I would like to discuss this</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="land-form-group">
+
+                    <label for="landCustomerMessage">Additional Information</label>
+
+                    <textarea id="landCustomerMessage" rows="4"
+                        placeholder="Tell us about your requirements..."></textarea>
+
+                </div>
+
+
+                <button type="submit" class="land-form-submit">
+
+                    Submit Enquiry
+
+                    <i class="fas fa-arrow-right"></i>
+
+                </button>
+
+
+                <p class="land-form-disclaimer">
+
+                    Demonstration form. Submissions are stored locally
+                    in this browser and are not sent to the company.
+
+                </p>
+
+
+            </form>
+
+
+            <div class="land-form-success" id="landFormSuccess" hidden>
+
+                <i class="fas fa-circle-check"></i>
+
+                <h3>Enquiry Recorded</h3>
+
+                <p>
+
+                    Your demonstration enquiry has been saved locally.
+
+                    A live enquiry system will be connected later.
+
+                </p>
+
+                <button onclick="closeLandModal()">Close</button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="main-footer">
+
+        <div class="container footer-grid">
+
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+
+                    VELORA<span>ESTATES</span>
+
+                </a>
+
+                <p>
+
+                    Exceptional properties.
+                    Distinguished addresses.
+                    A more remarkable way to live.
+
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <a href="properties.html">Properties</a>
+
+                <a href="land.html">Land & Plots</a>
+
+                <a href="locations.html">Locations</a>
+
+                <a href="about.html">About Velora</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Development</h4>
+
+                <a href="development.html">Development Services</a>
+
+                <a href="development.html#construction">Construction</a>
+
+                <a href="development.html#architecture">Architecture</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Get in Touch</h4>
+
+                <p>European Property Enquiries</p>
+
+                <a href="mailto:info@veloraestates.com">
+
+                    info@veloraestates.com
+
+                </a>
+
+                <a href="contact.html">Contact Our Team</a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <div class="container footer-bottom-content">
+
+                <p>© 2026 Velora Estates. All rights reserved.</p>
+
+                <div>
+
+                    <a href="#">Privacy Policy</a>
+
+                    <a href="#">Terms & Conditions</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/script.js"></script>
+
+    <script src="js/land-details.js"></script>
+
+
+</body>
+
+</html>

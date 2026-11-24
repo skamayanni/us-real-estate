@@ -1,0 +1,1087 @@
+/* =========================================
+   VELORA ESTATES
+   LAND DETAILS
+========================================= */
+
+
+.land-details-breadcrumb {
+
+    padding: 20px 0;
+
+    background: white;
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+
+.land-details-breadcrumb .container {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    font-size: 11px;
+
+    color: var(--muted);
+
+}
+
+
+.land-details-breadcrumb i {
+
+    color: var(--gold);
+
+    font-size: 8px;
+
+}
+
+
+
+/* MAIN */
+
+.land-details-section {
+
+    padding: 55px 0 90px;
+
+}
+
+
+.land-details-heading {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    gap: 25px;
+
+    margin-bottom: 35px;
+
+}
+
+
+.land-details-heading h1 {
+
+    font-family: var(--heading-font);
+
+    font-size: clamp(30px, 4vw, 45px);
+
+    font-weight: 500;
+
+    margin: 12px 0;
+
+}
+
+
+.land-details-heading p {
+
+    font-size: 12px;
+
+    color: var(--muted);
+
+}
+
+
+.land-details-price {
+
+    text-align: right;
+
+}
+
+
+.land-details-price > span:first-child {
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: var(--muted);
+
+}
+
+
+.land-details-price h2 {
+
+    font-family: var(--heading-font);
+
+    font-size: 30px;
+
+    color: var(--primary);
+
+}
+
+
+#landStatus {
+
+    display: inline-block;
+
+    padding: 6px 12px;
+
+    background: #e8f1e9;
+
+    color: #376844;
+
+    font-size: 9px;
+
+    margin-top: 7px;
+
+}
+
+
+
+/* GALLERY */
+
+.land-gallery {
+
+    display: grid;
+
+    grid-template-columns: 1.6fr 1fr;
+
+    gap: 12px;
+
+    height: 440px;
+
+}
+
+
+.land-main-image {
+
+    overflow: hidden;
+
+}
+
+
+.land-main-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+.land-thumbnails {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    grid-template-rows: 1fr 1fr;
+
+    gap: 12px;
+
+    min-height: 0;
+
+}
+
+
+.land-thumb {
+
+    padding: 0;
+
+    border: none;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+}
+
+
+.land-thumb img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+.land-thumb.active {
+
+    outline: 3px solid var(--gold);
+
+    outline-offset: -3px;
+
+}
+
+
+
+/* SUMMARY */
+
+.land-summary {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    margin-top: 25px;
+
+    background: white;
+
+    border: 1px solid var(--border);
+
+}
+
+
+.land-summary > div {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 23px;
+
+    border-right: 1px solid var(--border);
+
+}
+
+
+.land-summary > div:last-child {
+
+    border: none;
+
+}
+
+
+.land-summary i {
+
+    font-size: 22px;
+
+    color: var(--gold);
+
+}
+
+
+.land-summary strong {
+
+    display: block;
+
+    font-size: 14px;
+
+    color: var(--primary);
+
+}
+
+
+.land-summary span {
+
+    display: block;
+
+    font-size: 10px;
+
+    color: var(--muted);
+
+}
+
+
+
+/* CONTENT LAYOUT */
+
+.land-details-layout {
+
+    display: grid;
+
+    grid-template-columns: 1fr 340px;
+
+    gap: 45px;
+
+    margin-top: 65px;
+
+    align-items: start;
+
+}
+
+
+.land-details-block {
+
+    padding-bottom: 40px;
+
+    margin-bottom: 40px;
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+
+.land-details-block h2 {
+
+    font-family: var(--heading-font);
+
+    font-size: 33px;
+
+    font-weight: 500;
+
+    margin: 12px 0 22px;
+
+}
+
+
+.land-details-block h2 em {
+
+    color: var(--gold);
+
+}
+
+
+.land-details-block > p {
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+    line-height: 2;
+
+    white-space: pre-line;
+
+}
+
+
+
+/* SPECIFICATIONS */
+
+.land-specifications {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 0 30px;
+
+}
+
+
+.land-spec-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding: 17px 0;
+
+    border-bottom: 1px solid var(--border);
+
+    font-size: 11px;
+
+}
+
+
+.land-spec-item span {
+
+    color: var(--muted);
+
+}
+
+
+.land-spec-item strong {
+
+    text-align: right;
+
+}
+
+
+
+/* PLANNING NOTICE */
+
+.planning-notice {
+
+    display: flex;
+
+    gap: 15px;
+
+    background: #f4f0e7;
+
+    padding: 20px;
+
+    margin-top: 25px;
+
+}
+
+
+.planning-notice i {
+
+    color: var(--gold);
+
+    font-size: 20px;
+
+}
+
+
+.planning-notice p {
+
+    color: #716b60;
+
+    font-size: 11px;
+
+    line-height: 1.8;
+
+}
+
+
+
+/* BUILD CARD */
+
+.build-land-card {
+
+    background: var(--primary);
+
+    color: white;
+
+    padding: 35px;
+
+    margin-bottom: 35px;
+
+}
+
+
+.build-land-card h2 {
+
+    font-family: var(--heading-font);
+
+    font-size: 30px;
+
+    font-weight: 500;
+
+    line-height: 1.3;
+
+    margin: 15px 0;
+
+}
+
+
+.build-land-card h2 em {
+
+    color: var(--gold-light);
+
+}
+
+
+.build-land-card p {
+
+    color: #d1dad4;
+
+    font-size: 12px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.build-land-card button {
+
+    padding: 15px 20px;
+
+    background: var(--gold);
+
+    color: white;
+
+    border: none;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+}
+
+
+.build-land-card button:hover {
+
+    background: #987a4c;
+
+}
+
+
+
+/* SIDEBAR */
+
+.land-details-sidebar {
+
+    position: sticky;
+
+    top: 110px;
+
+}
+
+
+.land-enquiry-card {
+
+    padding: 28px;
+
+    background: white;
+
+    border: 1px solid var(--border);
+
+    box-shadow: 0 10px 35px rgba(0,0,0,.04);
+
+}
+
+
+.land-enquiry-card h3 {
+
+    font-family: var(--heading-font);
+
+    font-size: 25px;
+
+    font-weight: 500;
+
+    margin: 15px 0;
+
+}
+
+
+.land-enquiry-card > p {
+
+    font-size: 11px;
+
+    color: var(--muted);
+
+    margin-bottom: 25px;
+
+}
+
+
+.land-action {
+
+    width: 100%;
+
+    padding: 15px;
+
+    margin-bottom: 12px;
+
+    border: none;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+}
+
+
+.land-action.primary {
+
+    background: var(--primary);
+
+    color: white;
+
+}
+
+
+.land-action.secondary {
+
+    background: var(--gold);
+
+    color: white;
+
+}
+
+
+.land-action.outline {
+
+    background: white;
+
+    color: var(--primary);
+
+    border: 1px solid var(--border);
+
+}
+
+
+.land-action:hover {
+
+    opacity: .85;
+
+}
+
+
+.land-confidentiality {
+
+    border-top: 1px solid var(--border);
+
+    padding-top: 18px;
+
+    margin-top: 10px;
+
+    font-size: 10px;
+
+    color: var(--muted);
+
+}
+
+
+.land-confidentiality i {
+
+    color: var(--gold);
+
+    margin-right: 7px;
+
+}
+
+
+
+/* REFERENCE */
+
+.land-reference-card {
+
+    background: #f0efe9;
+
+    padding: 25px;
+
+    margin-top: 22px;
+
+}
+
+
+.land-reference-card h4 {
+
+    font-family: var(--heading-font);
+
+    font-size: 20px;
+
+    font-weight: 500;
+
+    margin-bottom: 20px;
+
+}
+
+
+.land-reference-card > div {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #dedbd3;
+
+    font-size: 10px;
+
+}
+
+
+.land-reference-card > div span {
+
+    color: var(--muted);
+
+}
+
+
+.land-reference-card > div strong {
+
+    text-align: right;
+
+}
+
+
+
+/* MODAL */
+
+.land-modal {
+
+    display: none;
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 3000;
+
+    background: rgba(10,24,19,.78);
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+}
+
+
+.land-modal.active {
+
+    display: flex;
+
+}
+
+
+.land-modal-content {
+
+    background: white;
+
+    padding: 40px;
+
+    width: 100%;
+
+    max-width: 650px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    position: relative;
+
+}
+
+
+.land-modal-close {
+
+    position: absolute;
+
+    top: 20px;
+
+    right: 20px;
+
+    width: 35px;
+
+    height: 35px;
+
+    background: #f0efe9;
+
+    border: none;
+
+}
+
+
+.land-modal-content h2 {
+
+    font-family: var(--heading-font);
+
+    font-size: 30px;
+
+    font-weight: 500;
+
+    margin: 12px 0;
+
+}
+
+
+.land-modal-content > p {
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.land-form-group {
+
+    margin-bottom: 18px;
+
+}
+
+
+.land-form-group label {
+
+    display: block;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    margin-bottom: 8px;
+
+}
+
+
+.land-form-group input,
+
+.land-form-group textarea,
+
+.land-form-group select {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid var(--border);
+
+    background: white;
+
+    outline: none;
+
+    font-size: 12px;
+
+}
+
+
+.land-form-group input:focus,
+
+.land-form-group textarea:focus,
+
+.land-form-group select:focus {
+
+    border-color: var(--gold);
+
+}
+
+
+.land-form-row {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+
+}
+
+
+.land-form-submit {
+
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    background: var(--primary);
+
+    color: white;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.land-form-submit:hover {
+
+    background: var(--gold);
+
+}
+
+
+.land-form-disclaimer {
+
+    font-size: 10px;
+
+    color: var(--muted);
+
+    margin-top: 15px;
+
+    line-height: 1.6;
+
+}
+
+
+.land-form-success {
+
+    text-align: center;
+
+    padding: 25px 0;
+
+}
+
+
+.land-form-success > i {
+
+    font-size: 45px;
+
+    color: #47875a;
+
+    margin-bottom: 20px;
+
+}
+
+
+.land-form-success h3 {
+
+    font-family: var(--heading-font);
+
+    font-size: 27px;
+
+}
+
+
+.land-form-success p {
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+    margin: 15px 0 25px;
+
+}
+
+
+.land-form-success button {
+
+    background: var(--primary);
+
+    color: white;
+
+    border: none;
+
+    padding: 13px 30px;
+
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+
+    .land-details-layout {
+
+        grid-template-columns: 1fr 300px;
+
+        gap: 25px;
+
+    }
+
+}
+
+
+@media(max-width: 768px) {
+
+    .land-details-heading {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    .land-details-price {
+
+        text-align: left;
+
+    }
+
+    .land-gallery {
+
+        grid-template-columns: 1fr;
+
+        height: auto;
+
+    }
+
+    .land-main-image {
+
+        height: 330px;
+
+    }
+
+    .land-thumbnails {
+
+        height: 140px;
+
+    }
+
+    .land-summary {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+    .land-summary > div:nth-child(2) {
+
+        border-right: none;
+
+    }
+
+    .land-summary > div:nth-child(3),
+
+    .land-summary > div:nth-child(4) {
+
+        border-top: 1px solid var(--border);
+
+    }
+
+    .land-summary > div:nth-child(4) {
+
+        border-right: none;
+
+    }
+
+    .land-details-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .land-details-sidebar {
+
+        position: static;
+
+    }
+
+}
+
+
+@media(max-width: 550px) {
+
+    .land-main-image {
+
+        height: 260px;
+
+    }
+
+    .land-thumbnails {
+
+        height: 110px;
+
+    }
+
+    .land-summary > div {
+
+        padding: 15px 10px;
+
+        gap: 9px;
+
+    }
+
+    .land-summary i {
+
+        font-size: 17px;
+
+    }
+
+    .land-specifications {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .land-form-row {
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+
+    }
+
+    .land-modal-content {
+
+        padding: 30px 20px;
+
+    }
+
+}

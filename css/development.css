@@ -1,0 +1,444 @@
+/* =====================================
+   DEVELOPMENT PAGE
+===================================== */
+
+.development-hero {
+    min-height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+        url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=90")
+        center/cover no-repeat;
+    color: #fff;
+}
+
+.development-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(10, 17, 15, 0.88),
+        rgba(10, 17, 15, 0.35)
+    );
+}
+
+.development-hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.development-hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(44px, 6vw, 76px);
+    line-height: 1.12;
+    max-width: 750px;
+    margin: 22px 0;
+}
+
+.development-hero h1 span,
+.development-intro h2 span {
+    color: var(--gold-light);
+}
+
+.development-hero p {
+    max-width: 570px;
+    line-height: 1.8;
+    color: rgba(255,255,255,.85);
+    font-size: 16px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+}
+
+.btn-outline-light {
+    border: 1px solid rgba(255,255,255,.7);
+    color: #fff;
+    padding: 14px 25px;
+    display: inline-block;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn-outline-light:hover {
+    background: #fff;
+    color: #17221d;
+}
+
+
+/* INTRO */
+
+.development-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.development-intro h2,
+.section-heading h2,
+.development-feature h2,
+.land-development-content h2,
+.consultation-info h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.intro-description p {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 55px;
+}
+
+.section-heading > p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* SERVICES */
+
+.development-services {
+    background: var(--background);
+}
+
+.development-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.development-service-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    transition: .35s;
+    overflow: hidden;
+}
+
+.development-service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.08);
+}
+
+.development-service-image {
+    height: 230px;
+    overflow: hidden;
+}
+
+.development-service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.development-service-card:hover img {
+    transform: scale(1.06);
+}
+
+.development-service-content {
+    padding: 28px;
+}
+
+.development-service-content h3 {
+    font-family: var(--heading-font);
+    font-size: 23px;
+    margin-bottom: 13px;
+}
+
+.development-service-content p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.service-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* FEATURE */
+
+.development-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 580px;
+    background: #18231e;
+    color: #fff;
+}
+
+.development-feature-image {
+    background:
+        url("https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=90")
+        center/cover no-repeat;
+}
+
+.development-feature-content {
+    padding: 90px 10%;
+    align-self: center;
+}
+
+.development-feature-content p {
+    color: rgba(255,255,255,.72);
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+
+/* PROCESS */
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.process-card {
+    border-top: 2px solid var(--gold);
+    padding: 28px 20px;
+    background: #fff;
+    box-shadow: 0 8px 30px rgba(0,0,0,.04);
+}
+
+.process-number {
+    font-family: var(--heading-font);
+    color: var(--gold);
+    font-size: 35px;
+}
+
+.process-card h3 {
+    font-family: var(--heading-font);
+    font-size: 22px;
+    margin: 18px 0 12px;
+}
+
+.process-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+
+/* LAND TO DEVELOPMENT */
+
+.land-development-section {
+    background: #f5f3ee;
+    padding: 90px 0;
+}
+
+.land-development-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.land-development-content p {
+    line-height: 1.9;
+    color: var(--muted);
+    margin: 20px 0 30px;
+}
+
+.land-development-image {
+    min-height: 430px;
+    background:
+        url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=90")
+        center/cover no-repeat;
+}
+
+
+/* CONSULTATION */
+
+.consultation-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.consultation-info p {
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.consultation-note {
+    margin-top: 35px;
+    padding: 22px;
+    border-left: 3px solid var(--gold);
+    background: #f7f5f0;
+}
+
+.consultation-note strong,
+.consultation-note span {
+    display: block;
+}
+
+.consultation-note span {
+    color: var(--muted);
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.consultation-form-card {
+    background: #fff;
+    padding: 40px;
+    border: 1px solid var(--border);
+    box-shadow: 0 15px 45px rgba(0,0,0,.05);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--border);
+    background: #fff;
+    font: inherit;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--gold);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-submit {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+.form-disclaimer {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+#developmentFormMessage {
+    margin-top: 18px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* FINAL CTA */
+
+.development-cta {
+    padding: 100px 20px;
+    text-align: center;
+    background: #18231e;
+    color: #fff;
+}
+
+.development-cta h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(36px, 5vw, 55px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.development-cta p {
+    color: rgba(255,255,255,.75);
+    margin-bottom: 30px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .development-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .development-intro-grid,
+    .land-development-grid,
+    .consultation-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .development-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .development-feature-image {
+        min-height: 350px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .development-hero {
+        min-height: 570px;
+    }
+
+    .development-services-grid,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .consultation-form-card {
+        padding: 25px 18px;
+    }
+
+    .development-feature-content {
+        padding: 60px 25px;
+    }
+
+}

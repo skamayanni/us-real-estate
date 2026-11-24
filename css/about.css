@@ -1,0 +1,427 @@
+/* =====================================
+   VELORA ESTATES - ABOUT PAGE
+===================================== */
+
+
+/* HERO */
+
+.about-hero {
+    min-height: 630px;
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    background:
+        url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=90")
+        center/cover no-repeat;
+
+    color: #fff;
+}
+
+.about-hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(12,20,16,.88),
+        rgba(12,20,16,.35)
+    );
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.about-hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(43px, 6vw, 76px);
+    line-height: 1.13;
+    margin: 22px 0;
+}
+
+.about-hero h1 span {
+    color: var(--gold-light);
+}
+
+.about-hero p {
+    max-width: 590px;
+    color: rgba(255,255,255,.82);
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+
+/* INTRODUCTION */
+
+.about-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.about-intro-image {
+    height: 540px;
+    overflow: hidden;
+}
+
+.about-intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-intro-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(34px, 4vw, 48px);
+    line-height: 1.2;
+    margin: 18px 0 25px;
+}
+
+.about-intro-content p {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+
+/* PHILOSOPHY */
+
+.about-philosophy {
+    background: #f5f3ee;
+}
+
+.philosophy-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.philosophy-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(34px, 4vw, 50px);
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.philosophy-heading p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.philosophy-image {
+    height: 520px;
+    overflow: hidden;
+}
+
+.philosophy-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* MISSION AND VISION */
+
+.mission-vision-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.mission-card,
+.vision-card {
+    padding: 55px 45px;
+    min-height: 280px;
+    box-sizing: border-box;
+}
+
+.mission-card {
+    background: #18231e;
+    color: #fff;
+}
+
+.vision-card {
+    background: #f5f3ee;
+    color: #18231e;
+}
+
+.mission-card h2,
+.vision-card h2 {
+    font-family: var(--heading-font);
+    font-size: 32px;
+    line-height: 1.25;
+    margin: 22px 0;
+}
+
+.mission-card p,
+.vision-card p {
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.mission-card p {
+    color: rgba(255,255,255,.75);
+}
+
+.vision-card p {
+    color: var(--muted);
+}
+
+
+/* SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 50px;
+}
+
+.section-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(32px, 4vw, 46px);
+    margin: 17px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* VALUES */
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.value-card {
+    padding: 32px 25px;
+    border-top: 2px solid var(--gold);
+    background: #fff;
+    box-shadow: 0 8px 30px rgba(0,0,0,.04);
+    transition: .3s;
+}
+
+.value-card:hover {
+    transform: translateY(-6px);
+}
+
+.value-number {
+    font-family: var(--heading-font);
+    font-size: 35px;
+    color: var(--gold);
+}
+
+.value-card h3 {
+    font-family: var(--heading-font);
+    font-size: 22px;
+    margin: 22px 0 12px;
+}
+
+.value-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+
+/* OFFERINGS */
+
+.about-offerings {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #18231e;
+    color: #fff;
+}
+
+.about-offerings-image {
+    min-height: 850px;
+
+    background:
+        url("https://images.unsplash.com/photo-1600585154340-be6161a56c0a?auto=format&fit=crop&w=1200&q=90")
+        center/cover no-repeat;
+}
+
+.about-offerings-content {
+    padding: 85px 10%;
+    align-self: center;
+}
+
+.about-offerings-content > h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(32px, 4vw, 45px);
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.about-offerings-content > p {
+    color: rgba(255,255,255,.7);
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.offering-item {
+    display: flex;
+    gap: 22px;
+    padding: 23px 0;
+    border-top: 1px solid rgba(255,255,255,.15);
+}
+
+.offering-item > span {
+    color: var(--gold-light);
+    font-family: var(--heading-font);
+    font-size: 25px;
+}
+
+.offering-item h3 {
+    font-family: var(--heading-font);
+    font-size: 21px;
+    margin-bottom: 9px;
+}
+
+.offering-item p {
+    color: rgba(255,255,255,.65);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.offering-item a {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--gold-light);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* BRAND STATEMENT */
+
+.about-statement {
+    padding: 110px 20px;
+    text-align: center;
+    background: #f5f3ee;
+}
+
+.about-statement h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.about-statement p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* CTA */
+
+.about-cta {
+    background: #18231e;
+    color: #fff;
+    text-align: center;
+}
+
+.about-cta h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(36px, 5vw, 55px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.about-cta p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: rgba(255,255,255,.72);
+    line-height: 1.9;
+}
+
+.about-cta-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-outline-light {
+    display: inline-block;
+    padding: 14px 25px;
+    border: 1px solid rgba(255,255,255,.7);
+    color: #fff;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn-outline-light:hover {
+    background: #fff;
+    color: #18231e;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+
+    .about-intro-grid,
+    .mission-vision-grid,
+    .about-offerings {
+        grid-template-columns: 1fr;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-offerings-image {
+        min-height: 430px;
+    }
+
+    .about-offerings-content {
+        padding: 65px 8%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .about-hero {
+        min-height: 540px;
+    }
+
+    .about-intro-grid {
+        gap: 35px;
+    }
+
+    .about-intro-image {
+        height: 350px;
+    }
+
+    .philosophy-image {
+        height: 320px;
+    }
+
+    .mission-vision-grid,
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-card,
+    .vision-card {
+        padding: 35px 25px;
+    }
+
+    .about-offerings-content {
+        padding: 55px 25px;
+    }
+
+}

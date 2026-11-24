@@ -1,0 +1,491 @@
+/* =====================================
+   VELORA ESTATES - LOCATIONS
+===================================== */
+
+
+/* HERO */
+
+.locations-hero {
+    min-height: 620px;
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    background:
+        url("https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=2000&q=90")
+        center/cover no-repeat;
+
+    color: #fff;
+}
+
+.locations-hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(12, 20, 16, .88),
+            rgba(12, 20, 16, .35)
+        );
+}
+
+.locations-hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.locations-hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.13;
+    margin: 22px 0;
+}
+
+.locations-hero h1 span {
+    color: var(--gold-light);
+}
+
+.locations-hero p {
+    max-width: 590px;
+    color: rgba(255,255,255,.82);
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+
+/* INTRO */
+
+.locations-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.locations-intro h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(34px, 4vw, 48px);
+    line-height: 1.2;
+}
+
+.locations-intro-grid p {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+
+/* SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(32px, 4vw, 46px);
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* DIRECTORY */
+
+.locations-directory {
+    background: var(--background);
+}
+
+
+/* SEARCH */
+
+.location-search {
+    display: flex;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    background: #fff;
+    border: 1px solid var(--border);
+}
+
+.location-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 18px;
+    border: none;
+    outline: none;
+    font: inherit;
+}
+
+.location-search button {
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    padding: 0 25px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+/* FILTERS */
+
+.location-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 45px;
+}
+
+.location-filter {
+    background: transparent;
+    border: 1px solid var(--border);
+    padding: 11px 20px;
+    cursor: pointer;
+    color: var(--muted);
+    transition: .3s;
+}
+
+.location-filter:hover,
+.location-filter.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+}
+
+
+/* LOCATION GRID */
+
+.locations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.location-card {
+    background: #fff;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    transition: .35s;
+}
+
+.location-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.09);
+}
+
+.location-card-image {
+    height: 260px;
+    position: relative;
+    overflow: hidden;
+}
+
+.location-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.location-card:hover .location-card-image img {
+    transform: scale(1.06);
+}
+
+.location-country {
+    position: absolute;
+    bottom: 18px;
+    left: 18px;
+    background: rgba(20,30,25,.85);
+    color: #fff;
+    padding: 8px 13px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.location-card-content {
+    padding: 26px;
+}
+
+.location-card-content h3 {
+    font-family: var(--heading-font);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.location-card-content p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px;
+    min-height: 75px;
+}
+
+.location-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.location-tag {
+    background: #f2f0eb;
+    padding: 6px 10px;
+    font-size: 11px;
+    color: #5c625e;
+}
+
+.location-card-link {
+    display: inline-block;
+    margin-top: 22px;
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+
+/* EMPTY SEARCH */
+
+.location-empty {
+    display: none;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.location-empty h3 {
+    font-family: var(--heading-font);
+    font-size: 25px;
+}
+
+.location-empty p {
+    color: var(--muted);
+}
+
+.location-empty button {
+    margin-top: 15px;
+    padding: 12px 22px;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* ADVANTAGES */
+
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.advantage-card {
+    padding: 35px 28px;
+    border-top: 2px solid var(--gold);
+    background: #fff;
+    box-shadow: 0 8px 30px rgba(0,0,0,.04);
+}
+
+.advantage-number {
+    font-family: var(--heading-font);
+    font-size: 35px;
+    color: var(--gold);
+}
+
+.advantage-card h3 {
+    font-family: var(--heading-font);
+    font-size: 22px;
+    margin: 20px 0 12px;
+}
+
+.advantage-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+
+/* ENQUIRY */
+
+.location-enquiry {
+    background: #f6f4ef;
+}
+
+.location-enquiry-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 75px;
+    align-items: start;
+}
+
+.location-enquiry-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(33px, 4vw, 47px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.location-enquiry-content p {
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.location-enquiry-form-card {
+    background: #fff;
+    padding: 38px;
+    border: 1px solid var(--border);
+    box-shadow: 0 15px 45px rgba(0,0,0,.05);
+}
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--border);
+    font: inherit;
+    outline: none;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--gold);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.location-enquiry-form-card button {
+    width: 100%;
+    cursor: pointer;
+    border: none;
+}
+
+.form-disclaimer {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+#locationFormMessage {
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* CTA */
+
+.locations-cta {
+    background: #18231e;
+    color: #fff;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.locations-cta h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.locations-cta p {
+    color: rgba(255,255,255,.75);
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.locations-cta-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-outline-light {
+    display: inline-block;
+    padding: 14px 25px;
+    border: 1px solid rgba(255,255,255,.7);
+    color: #fff;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn-outline-light:hover {
+    background: #fff;
+    color: #18231e;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+
+    .locations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .locations-intro-grid,
+    .location-enquiry-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .advantages-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .locations-hero {
+        min-height: 540px;
+    }
+
+    .locations-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .location-search {
+        flex-direction: column;
+    }
+
+    .location-search button {
+        padding: 15px;
+    }
+
+    .location-filters {
+        justify-content: flex-start;
+    }
+
+    .location-enquiry-form-card {
+        padding: 25px 18px;
+    }
+
+}

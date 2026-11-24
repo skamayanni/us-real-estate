@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | Velora Estates</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+    <!-- SIDEBAR -->
+
+    <aside class="admin-sidebar" id="adminSidebar">
+
+        <div class="admin-brand">
+            <a href="index.html">
+                VELORA<span>ESTATES</span>
+            </a>
+            <small>ADMINISTRATION</small>
+        </div>
+
+
+        <div class="sidebar-section-label">
+            WORKSPACE
+        </div>
+
+        <nav class="admin-navigation">
+
+            <a href="#overview" class="admin-nav-link active" data-section="overview">
+                <span>▦</span>
+                Overview
+            </a>
+
+            <a href="#enquiries" class="admin-nav-link" data-section="enquiries">
+                <span>✉</span>
+                All Enquiries
+                <span class="nav-count" id="sidebarEnquiryCount">0</span>
+            </a>
+
+            <a href="#appointments" class="admin-nav-link" data-section="appointments">
+                <span>▣</span>
+                Appointments
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-section-label">
+            CATEGORIES
+        </div>
+
+        <nav class="admin-navigation">
+
+            <a href="#enquiries" class="admin-nav-link category-link" data-category="Property">
+                <span>⌂</span>
+                Properties
+            </a>
+
+            <a href="#enquiries" class="admin-nav-link category-link" data-category="Land">
+                <span>▤</span>
+                Land & Plots
+            </a>
+
+            <a href="#enquiries" class="admin-nav-link category-link" data-category="Development">
+                <span>⌘</span>
+                Development
+            </a>
+
+            <a href="#enquiries" class="admin-nav-link category-link" data-category="Location">
+                <span>⌖</span>
+                Locations
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="admin-demo-notice">
+                <strong>DEMO MODE</strong>
+                <p>
+                    Data is stored locally in this browser.
+                </p>
+            </div>
+
+            <a href="index.html" class="back-to-site">
+                ← Back to Website
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="admin-main">
+
+
+        <!-- TOPBAR -->
+
+        <header class="admin-topbar">
+
+            <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+                ☰
+            </button>
+
+            <div class="topbar-title">
+                <span>VELORA ESTATES</span>
+                <h2 id="pageHeading">Dashboard Overview</h2>
+            </div>
+
+            <div class="admin-profile">
+
+                <div class="admin-avatar">V</div>
+
+                <div>
+                    <strong>Administrator</strong>
+                    <small>Demo Account</small>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- OVERVIEW -->
+
+        <section class="admin-section active" id="overviewSection">
+
+            <div class="welcome-row">
+
+                <div>
+                    <h1>Welcome Back</h1>
+
+                    <p>
+                        Here's an overview of your Velora Estates enquiries.
+                    </p>
+                </div>
+
+                <div class="current-date" id="currentDate"></div>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+                        <span>Total Enquiries</span>
+                        <span class="stat-icon">✉</span>
+                    </div>
+
+                    <h2 id="totalEnquiries">0</h2>
+
+                    <small>All recorded enquiries</small>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+                        <span>New Enquiries</span>
+                        <span class="stat-icon">✦</span>
+                    </div>
+
+                    <h2 id="newEnquiries">0</h2>
+
+                    <small>Awaiting review</small>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+                        <span>Appointments</span>
+                        <span class="stat-icon">▣</span>
+                    </div>
+
+                    <h2 id="totalAppointments">0</h2>
+
+                    <small>Appointment requests</small>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+                        <span>In Progress</span>
+                        <span class="stat-icon">◷</span>
+                    </div>
+
+                    <h2 id="inProgressEnquiries">0</h2>
+
+                    <small>Currently being handled</small>
+
+                </div>
+
+            </div>
+
+
+            <!-- OVERVIEW GRID -->
+
+            <div class="overview-grid">
+
+
+                <!-- RECENT ENQUIRIES -->
+
+                <div class="admin-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h3>Recent Enquiries</h3>
+                            <p>Latest customer submissions</p>
+                        </div>
+
+                        <button class="text-button" data-open-section="enquiries">
+                            View All →
+                        </button>
+
+                    </div>
+
+
+                    <div class="table-wrapper">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th>Customer</th>
+                                    <th>Category</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="recentEnquiriesBody">
+
+                                <tr>
+                                    <td colspan="4" class="empty-cell">
+                                        No enquiries recorded yet.
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CATEGORY BREAKDOWN -->
+
+                <div class="admin-panel category-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h3>Enquiry Breakdown</h3>
+                            <p>Enquiries by category</p>
+                        </div>
+
+                    </div>
+
+                    <div id="categoryBreakdown">
+
+                        <p class="empty-cell">
+                            No category data available.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK ACTIONS -->
+
+            <div class="admin-panel quick-actions-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h3>Quick Actions</h3>
+                        <p>Manage your enquiries</p>
+                    </div>
+
+                </div>
+
+                <div class="quick-actions">
+
+                    <button data-open-section="enquiries">
+                        <span>✉</span>
+                        View All Enquiries
+                    </button>
+
+                    <button data-open-section="appointments">
+                        <span>▣</span>
+                        View Appointments
+                    </button>
+
+                    <button id="exportEnquiries">
+                        <span>⇩</span>
+                        Export Enquiries
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ALL ENQUIRIES -->
+
+        <section class="admin-section" id="enquiriesSection">
+
+            <div class="section-title-row">
+
+                <div>
+                    <h1>All Enquiries</h1>
+                    <p>Review and manage customer submissions.</p>
+                </div>
+
+                <button class="admin-primary-button" id="exportEnquiriesTwo">
+                    Export CSV ↓
+                </button>
+
+            </div>
+
+
+            <!-- FILTERS -->
+
+            <div class="admin-panel enquiry-controls">
+
+                <div class="search-box">
+                    <input
+                        type="search"
+                        id="enquirySearch"
+                        placeholder="Search name, email or reference..."
+                    >
+                </div>
+
+
+                <select id="enquiryCategoryFilter">
+
+                    <option value="all">All Categories</option>
+                    <option value="Property">Properties</option>
+                    <option value="Land">Land & Plots</option>
+                    <option value="Development">Development</option>
+                    <option value="Location">Locations</option>
+                    <option value="General">General</option>
+
+                </select>
+
+
+                <select id="enquiryStatusFilter">
+
+                    <option value="all">All Statuses</option>
+                    <option value="New">New</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Contacted">Contacted</option>
+                    <option value="Resolved">Resolved</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- TABLE -->
+
+            <div class="admin-panel">
+
+                <div class="table-wrapper">
+
+                    <table class="enquiries-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Reference</th>
+                                <th>Customer</th>
+                                <th>Enquiry Type</th>
+                                <th>Date Received</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="enquiriesTableBody">
+
+                            <tr>
+                                <td colspan="6" class="empty-cell">
+                                    No enquiries available.
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <div class="table-footer">
+                    <span id="enquiryResultCount">0 enquiries</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- APPOINTMENTS -->
+
+        <section class="admin-section" id="appointmentsSection">
+
+            <div class="section-title-row">
+
+                <div>
+                    <h1>Appointment Requests</h1>
+                    <p>Review requested property viewings and consultations.</p>
+                </div>
+
+            </div>
+
+
+            <div class="appointment-summary-grid">
+
+                <div class="stat-card">
+                    <span>Total Requests</span>
+                    <h2 id="appointmentTotal">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>Pending Review</span>
+                    <h2 id="appointmentPending">0</h2>
+                </div>
+
+            </div>
+
+
+            <div class="admin-panel">
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>Reference</th>
+                                <th>Customer</th>
+                                <th>Appointment Type</th>
+                                <th>Preferred Date</th>
+                                <th>Preferred Time</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="appointmentsTableBody">
+
+                            <tr>
+                                <td colspan="7" class="empty-cell">
+                                    No appointment requests available.
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+<!-- ENQUIRY DETAILS MODAL -->
+
+<div class="admin-modal" id="detailsModal">
+
+    <div class="admin-modal-content">
+
+        <div class="modal-header">
+
+            <div>
+                <span>ENQUIRY INFORMATION</span>
+                <h2 id="modalCustomerName">Customer Details</h2>
+            </div>
+
+            <button id="closeDetailsModal" aria-label="Close">
+                ×
+            </button>
+
+        </div>
+
+
+        <div class="modal-body">
+
+            <div class="detail-grid">
+
+                <div>
+                    <small>Reference</small>
+                    <strong id="modalReference">—</strong>
+                </div>
+
+                <div>
+                    <small>Category</small>
+                    <strong id="modalCategory">—</strong>
+                </div>
+
+                <div>
+                    <small>Email</small>
+                    <strong id="modalEmail">—</strong>
+                </div>
+
+                <div>
+                    <small>Phone</small>
+                    <strong id="modalPhone">—</strong>
+                </div>
+
+                <div>
+                    <small>Location</small>
+                    <strong id="modalLocation">—</strong>
+                </div>
+
+                <div>
+                    <small>Date Received</small>
+                    <strong id="modalDate">—</strong>
+                </div>
+
+            </div>
+
+
+            <div class="modal-message">
+
+                <small>Message / Additional Information</small>
+
+                <p id="modalMessage">No message provided.</p>
+
+            </div>
+
+
+            <div class="modal-status-control">
+
+                <label for="modalStatus">Update Enquiry Status</label>
+
+                <select id="modalStatus">
+
+                    <option value="New">New</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Contacted">Contacted</option>
+                    <option value="Resolved">Resolved</option>
+
+                </select>
+
+                <button class="admin-primary-button" id="saveEnquiryStatus">
+                    Save Status
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>

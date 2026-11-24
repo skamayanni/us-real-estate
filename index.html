@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Velora Estates | Exceptional European Properties</title>
+
+    <meta name="description"
+        content="Discover exceptional residential and investment properties across Europe's most desirable destinations with Velora Estates.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+    var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+    (function () {
+        var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+        s1.async = true;
+        s1.src = 'https://embed.tawk.to/68c6bc223c57f819275d5edd/1j544tq3s';
+        s1.charset = 'UTF-8';
+        s1.setAttribute('crossorigin', '*');
+        s0.parentNode.insertBefore(s1, s0);
+    })();
+</script>
+<!--End of Tawk.to Script-->
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        Discover exceptional properties across Europe.
+        <a href="properties.html">Explore our collection <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <header class="main-header">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                VELORA<span>ESTATES</span>
+            </a>
+
+            <nav class="main-nav" id="mainNav">
+
+                <a href="index.html" class="active">Home</a>
+
+                <!-- PROPERTIES DROPDOWN -->
+                <div class="nav-dropdown">
+
+                    <a href="properties.html" class="dropdown-trigger">
+                        Properties <i class="fas fa-chevron-down"></i>
+                    </a>
+
+                    <div class="dropdown-menu">
+
+                        <a href="properties.html">All Properties</a>
+
+                        <a href="properties.html?type=Apartment">Apartments</a>
+
+                        <a href="properties.html?type=Villa">Luxury Villas</a>
+
+                        <a href="properties.html?type=House">Houses</a>
+
+                        <a href="properties.html?type=Commercial">Commercial Properties</a>
+
+                        <a href="land.html">Land & Plots</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DEVELOPMENT DROPDOWN -->
+                <div class="nav-dropdown">
+
+                    <a href="development.html" class="dropdown-trigger">
+                        Development <i class="fas fa-chevron-down"></i>
+                    </a>
+
+                    <div class="dropdown-menu">
+
+                        <a href="development.html">Development Overview</a>
+
+                        <a href="development.html#construction">Construction Services</a>
+
+                        <a href="development.html#architecture">Architectural Design</a>
+
+                        <a href="development.html#management">Project Management</a>
+
+                        <a href="development.html#renovation">Renovations</a>
+
+                    </div>
+
+                </div>
+
+
+                <a href="locations.html">Locations</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="appointments.html" class="nav-appointment">
+                    Schedule a Consultation
+                </a>
+
+                <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+
+            <div class="hero-label">
+                <span></span> EUROPEAN REAL ESTATE COLLECTION
+            </div>
+
+            <h1>
+                Discover a place<br>
+                <em>to call extraordinary.</em>
+            </h1>
+
+            <p>
+                Exceptional homes, distinguished addresses and
+                remarkable investment opportunities across Europe.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="properties.html" class="btn btn-primary">
+                    Explore Properties
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="about.html" class="btn btn-outline">
+                    Discover Velora
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- SEARCH PANEL -->
+
+        <div class="container search-container">
+
+            <div class="property-search">
+
+                <div class="search-field">
+
+                    <label>LOCATION</label>
+
+                    <select id="searchLocation">
+
+                        <option value="">Any Location</option>
+
+                        <option value="London">London</option>
+                        <option value="Paris">Paris</option>
+                        <option value="Monaco">Monaco</option>
+                        <option value="Madrid">Madrid</option>
+                        <option value="Barcelona">Barcelona</option>
+                        <option value="Milan">Milan</option>
+                        <option value="Lisbon">Lisbon</option>
+                        <option value="Zurich">Zurich</option>
+                        <option value="Amsterdam">Amsterdam</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="search-field">
+
+                    <label>PROPERTY TYPE</label>
+
+                    <select id="searchType">
+
+                        <option value="">Any Property</option>
+                        <option value="Apartment">Apartment</option>
+                        <option value="Villa">Villa</option>
+                        <option value="Penthouse">Penthouse</option>
+                        <option value="House">House</option>
+                        <option value="Townhouse">Townhouse</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="search-field">
+
+                    <label>MAXIMUM PRICE</label>
+
+                    <select id="searchPrice">
+
+                        <option value="">Any Budget</option>
+                        <option value="250000">€250,000</option>
+                        <option value="500000">€500,000</option>
+                        <option value="1000000">€1,000,000</option>
+                        <option value="2000000">€2,000,000</option>
+                        <option value="5000000">€5,000,000</option>
+
+                    </select>
+
+                </div>
+
+
+                <button class="search-button" id="searchProperties">
+
+                    <i class="fas fa-search"></i>
+
+                    Search Properties
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="intro-section section-padding">
+
+        <div class="container intro-grid">
+
+            <div class="intro-image">
+
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000"
+                    alt="Contemporary luxury European residence">
+
+                <div class="image-caption">
+                    <span>01 / OUR PHILOSOPHY</span>
+                    Exceptional living begins with the right address.
+                </div>
+
+            </div>
+
+
+            <div class="intro-content">
+
+                <span class="section-label">WELCOME TO VELORA ESTATES</span>
+
+                <h2>
+                    More than properties.<br>
+                    <em>A better way of living.</em>
+                </h2>
+
+                <p>
+                    At Velora Estates, we believe finding the right property
+                    is about more than location and architecture. It is about
+                    discovering a place that reflects your ambitions,
+                    aspirations and lifestyle.
+                </p>
+
+                <p>
+                    Our carefully curated European portfolio brings together
+                    distinguished residences, contemporary apartments,
+                    countryside retreats and exceptional investment
+                    opportunities.
+                </p>
+
+                <a href="about.html" class="text-link">
+                    Discover our story
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+
+                <div class="intro-stats">
+
+                    <div>
+                        <h3>08+</h3>
+                        <span>European Markets</span>
+                    </div>
+
+                    <div>
+                        <h3>150+</h3>
+                        <span>Curated Properties</span>
+                    </div>
+
+                    <div>
+                        <h3>24/7</h3>
+                        <span>Client Enquiries</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED PROPERTIES -->
+
+    <section class="featured-section section-padding">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">OUR PROPERTY COLLECTION</span>
+
+                    <h2>Exceptional properties.<br>
+                        <em>Remarkable possibilities.</em>
+                    </h2>
+
+                </div>
+
+                <a href="properties.html" class="text-link">
+                    View all properties
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="property-grid" id="featuredProperties">
+
+
+                <!-- PROPERTY 1 -->
+
+                <div class="property-card">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900"
+                            alt="Modern luxury residence">
+
+                        <span class="property-badge">FEATURED</span>
+
+                        <button class="favorite-btn" aria-label="Save property">
+                            <i class="far fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            <i class="fas fa-location-dot"></i>
+                            London, United Kingdom
+                        </span>
+
+                        <h3>Contemporary Kensington Residence</h3>
+
+                        <p class="property-type">Luxury Apartment</p>
+
+                        <div class="property-features">
+
+                            <span><i class="fas fa-bed"></i> 3 Beds</span>
+
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+
+                            <span><i class="fas fa-vector-square"></i> 185 m²</span>
+
+                        </div>
+
+                        <div class="property-bottom">
+
+                            <h4>€1,250,000</h4>
+
+                            <a href="property-details.html?id=1">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROPERTY 2 -->
+
+                <div class="property-card">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=900"
+                            alt="Luxury Mediterranean villa">
+
+                        <span class="property-badge">EXCLUSIVE</span>
+
+                        <button class="favorite-btn" aria-label="Save property">
+                            <i class="far fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            <i class="fas fa-location-dot"></i>
+                            Marbella, Spain
+                        </span>
+
+                        <h3>Mediterranean Hillside Villa</h3>
+
+                        <p class="property-type">Luxury Villa</p>
+
+                        <div class="property-features">
+
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+
+                            <span><i class="fas fa-bath"></i> 4 Baths</span>
+
+                            <span><i class="fas fa-vector-square"></i> 420 m²</span>
+
+                        </div>
+
+                        <div class="property-bottom">
+
+                            <h4>€2,850,000</h4>
+
+                            <a href="property-details.html?id=2">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROPERTY 3 -->
+
+                <div class="property-card">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
+                            alt="Luxury Parisian apartment">
+
+                        <span class="property-badge">NEW LISTING</span>
+
+                        <button class="favorite-btn" aria-label="Save property">
+                            <i class="far fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            <i class="fas fa-location-dot"></i>
+                            Paris, France
+                        </span>
+
+                        <h3>Elegant Parisian City Apartment</h3>
+
+                        <p class="property-type">Luxury Apartment</p>
+
+                        <div class="property-features">
+
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+
+                            <span><i class="fas fa-vector-square"></i> 145 m²</span>
+
+                        </div>
+
+                        <div class="property-bottom">
+
+                            <h4>€975,000</h4>
+
+                            <a href="property-details.html?id=3">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOCATIONS -->
+
+    <section class="locations-section section-padding">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">EXPLORE EUROPE</span>
+
+                    <h2>Find your place<br>
+                        <em>in the world.</em>
+                    </h2>
+
+                </div>
+
+                <p>
+                    From iconic city residences to breathtaking
+                    Mediterranean escapes, explore our selected destinations.
+                </p>
+
+            </div>
+
+
+            <div class="location-grid">
+
+                <a href="properties.html?location=London" class="location-card large-location">
+
+                    <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1000" alt="London skyline">
+
+                    <div class="location-overlay">
+
+                        <span>UNITED KINGDOM</span>
+
+                        <h3>London</h3>
+
+                        <i class="fas fa-arrow-right"></i>
+
+                    </div>
+
+                </a>
+
+
+                <a href="properties.html?location=Paris" class="location-card">
+
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900" alt="Paris">
+
+                    <div class="location-overlay">
+
+                        <span>FRANCE</span>
+
+                        <h3>Paris</h3>
+
+                        <i class="fas fa-arrow-right"></i>
+
+                    </div>
+
+                </a>
+
+
+                <a href="properties.html?location=Monaco" class="location-card">
+
+                    <img src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?w=900"
+                        alt="Mediterranean coastline">
+
+                    <div class="location-overlay">
+
+                        <span>MONACO</span>
+
+                        <h3>Monte Carlo</h3>
+
+                        <i class="fas fa-arrow-right"></i>
+
+                    </div>
+
+                </a>
+
+
+                <a href="properties.html?location=Milan" class="location-card">
+
+                    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900"
+                        alt="Italian architecture">
+
+                    <div class="location-overlay">
+
+                        <span>ITALY</span>
+
+                        <h3>Milan</h3>
+
+                        <i class="fas fa-arrow-right"></i>
+
+                    </div>
+
+                </a>
+
+
+                <a href="properties.html?location=Lisbon" class="location-card">
+
+                    <img src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=900" alt="Lisbon Portugal">
+
+                    <div class="location-overlay">
+
+                        <span>PORTUGAL</span>
+
+                        <h3>Lisbon</h3>
+
+                        <i class="fas fa-arrow-right"></i>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+
+    <section class="services-section section-padding">
+
+        <div class="container">
+
+            <div class="section-heading centered">
+
+                <span class="section-label">THE VELORA EXPERIENCE</span>
+
+                <h2>A seamless journey<br>
+                    <em>from discovery to ownership.</em>
+                </h2>
+
+                <p>
+                    Whether you are searching for a new home or exploring
+                    European property opportunities, our team is here to help.
+                </p>
+
+            </div>
+
+
+            <div class="services-grid">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fas fa-house"></i>
+                    </div>
+
+                    <h3>Discover Properties</h3>
+
+                    <p>
+                        Explore a carefully selected collection of
+                        residential properties across Europe's most
+                        desirable locations.
+                    </p>
+
+                    <a href="properties.html">Explore properties
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+
+                    <h3>Schedule a Viewing</h3>
+
+                    <p>
+                        Arrange a private appointment to explore
+                        your preferred property in person or discuss
+                        virtual viewing arrangements.
+                    </p>
+
+                    <a href="appointments.html">Book an appointment
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+
+                    <h3>Purchase Assistance</h3>
+
+                    <p>
+                        Our property consultants can guide you through
+                        enquiries, negotiations and the property
+                        acquisition process.
+                    </p>
+
+                    <a href="contact.html">Speak to our team
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+
+    <section class="cta-section">
+
+        <div class="container cta-content">
+
+            <span class="section-label">YOUR NEXT CHAPTER STARTS HERE</span>
+
+            <h2>
+                The right property<br>
+                <em>is waiting to be discovered.</em>
+            </h2>
+
+            <p>
+                Let our property specialists help you find a home
+                that meets your expectations.
+            </p>
+
+            <a href="contact.html" class="btn btn-primary">
+                Speak to a Property Consultant
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="main-footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    VELORA<span>ESTATES</span>
+                </a>
+
+                <p>
+                    Exceptional properties.
+                    Distinguished addresses.
+                    A more remarkable way to live.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <a href="properties.html">All Properties</a>
+
+                <a href="locations.html">Our Locations</a>
+
+                <a href="about.html">About Velora</a>
+
+                <a href="appointments.html">Schedule a Viewing</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Our Services</h4>
+
+                <a href="properties.html">Residential Sales</a>
+
+                <a href="contact.html">Property Enquiries</a>
+
+                <a href="contact.html">Purchase Assistance</a>
+
+                <a href="contact.html">Property Consultation</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Get in Touch</h4>
+
+                <p>European Property Enquiries</p>
+
+                <a href="mailto:info@veloraestates.com">
+                    info@veloraestates.com
+                </a>
+
+                <a href="contact.html">Contact Our Team</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <div class="container footer-bottom-content">
+
+                <p>© 2026 Velora Estates. All rights reserved.</p>
+
+                <div>
+
+                    <a href="#">Privacy Policy</a>
+
+                    <a href="#">Terms & Conditions</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Locations & Destinations | Velora Estates</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/locations.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+    var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+    (function () {
+        var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+        s1.async = true;
+        s1.src = 'https://embed.tawk.to/68c6bc223c57f819275d5edd/1j544tq3s';
+        s1.charset = 'UTF-8';
+        s1.setAttribute('crossorigin', '*');
+        s0.parentNode.insertBefore(s1, s0);
+    })();
+</script>
+<!--End of Tawk.to Script-->
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        Discover exceptional property opportunities with Velora Estates.
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header class="main-header">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                VELORA<span>ESTATES</span>
+            </a>
+
+            <nav class="main-nav">
+
+                <a href="index.html">Home</a>
+                <a href="properties.html">Properties</a>
+                <a href="land.html">Land & Plots</a>
+                <a href="development.html">Development</a>
+                <a href="locations.html" class="active">Locations</a>
+                <a href="about.html">About</a>
+
+            </nav>
+
+            <div class="nav-actions">
+
+                <a href="contact.html" class="btn btn-primary">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="locations-hero">
+
+        <div class="locations-hero-overlay"></div>
+
+        <div class="container locations-hero-content">
+
+            <span class="section-label">
+                EXPLORE OUR DESTINATIONS
+            </span>
+
+            <h1>
+                Exceptional Properties.<br>
+                <span>Remarkable Locations.</span>
+            </h1>
+
+            <p>
+                Discover distinctive destinations, explore desirable
+                neighbourhoods and find the right setting for your
+                next property opportunity.
+            </p>
+
+            <a href="#locations-directory" class="btn btn-primary">
+                Explore Locations
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="locations-intro section-padding">
+
+        <div class="container locations-intro-grid">
+
+            <div>
+
+                <span class="section-label">
+                    THE RIGHT LOCATION
+                </span>
+
+                <h2>
+                    Where You Choose<br>
+                    to Be Matters.
+                </h2>
+
+            </div>
+
+            <div>
+
+                <p>
+                    A property's location shapes more than its surroundings.
+                    It influences lifestyle, accessibility, convenience and
+                    the character of the investment.
+                </p>
+
+                <p>
+                    Explore our destination directory to discover locations
+                    and the property opportunities associated with them.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOCATION DIRECTORY -->
+
+    <section class="locations-directory section-padding" id="locations-directory">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    DISCOVER OUR LOCATIONS
+                </span>
+
+                <h2>
+                    Explore Destinations
+                </h2>
+
+                <p>
+                    Browse selected destinations and discover the character
+                    and opportunities each location offers.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <div class="location-search">
+
+                <input type="search" id="locationSearch" placeholder="Search by country, city or destination..."
+                    aria-label="Search locations">
+
+                <button type="button" id="locationSearchBtn">
+                    Search Locations
+                </button>
+
+            </div>
+
+
+            <!-- FILTERS -->
+
+            <div class="location-filters">
+
+                <button class="location-filter active" data-filter="all">
+                    All Destinations
+                </button>
+
+                <button class="location-filter" data-filter="coastal">
+                    Coastal Living
+                </button>
+
+                <button class="location-filter" data-filter="city">
+                    City Living
+                </button>
+
+                <button class="location-filter" data-filter="countryside">
+                    Countryside
+                </button>
+
+                <button class="location-filter" data-filter="investment">
+                    Investment
+                </button>
+
+            </div>
+
+
+            <!-- LOCATION CARDS -->
+
+            <div class="locations-grid" id="locationsGrid">
+
+                <!-- Generated by locations.js -->
+
+            </div>
+
+
+            <div class="location-empty" id="locationEmpty">
+
+                <h3>No destinations found</h3>
+
+                <p>
+                    Try another search term or select a different category.
+                </p>
+
+                <button id="resetLocations">
+                    View All Locations
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOCATION ADVANTAGES -->
+
+    <section class="location-advantages section-padding">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    THE VELORA APPROACH
+                </span>
+
+                <h2>
+                    More Than a Destination
+                </h2>
+
+                <p>
+                    We encourage a considered approach to discovering
+                    property opportunities.
+                </p>
+
+            </div>
+
+
+            <div class="advantages-grid">
+
+                <div class="advantage-card">
+
+                    <span class="advantage-number">01</span>
+
+                    <h3>Location Perspective</h3>
+
+                    <p>
+                        Understand the character, surroundings and
+                        accessibility of a destination.
+                    </p>
+
+                </div>
+
+
+                <div class="advantage-card">
+
+                    <span class="advantage-number">02</span>
+
+                    <h3>Property Opportunities</h3>
+
+                    <p>
+                        Explore residential properties and available
+                        land associated with selected locations.
+                    </p>
+
+                </div>
+
+
+                <div class="advantage-card">
+
+                    <span class="advantage-number">03</span>
+
+                    <h3>Development Potential</h3>
+
+                    <p>
+                        Consider how a location may fit into your
+                        future property or development plans.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOCATION ENQUIRY -->
+
+    <section class="location-enquiry section-padding" id="location-enquiry">
+
+        <div class="container location-enquiry-grid">
+
+            <div class="location-enquiry-content">
+
+                <span class="section-label">
+                    FIND YOUR DESTINATION
+                </span>
+
+                <h2>
+                    Looking for Property<br>
+                    in a Particular Location?
+                </h2>
+
+                <p>
+                    Tell us where you are interested in exploring.
+                    You can also let us know whether you are looking
+                    for a residential property, land or a development
+                    opportunity.
+                </p>
+
+            </div>
+
+
+            <div class="location-enquiry-form-card">
+
+                <form id="locationEnquiryForm">
+
+                    <div class="form-group">
+
+                        <label for="locationName">
+                            Full Name
+                        </label>
+
+                        <input type="text" id="locationName" name="name" placeholder="Your full name" required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="locationEmail">
+                            Email Address
+                        </label>
+
+                        <input type="email" id="locationEmail" name="email" placeholder="Your email address" required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="preferredLocation">
+                            Preferred Location
+                        </label>
+
+                        <input type="text" id="preferredLocation" name="preferredLocation"
+                            placeholder="Enter your preferred destination" required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="propertyInterest">
+                            What Are You Looking For?
+                        </label>
+
+                        <select id="propertyInterest" name="interest" required>
+
+                            <option value="">
+                                Select an option
+                            </option>
+
+                            <option value="Residential Property">
+                                Residential Property
+                            </option>
+
+                            <option value="Luxury Property">
+                                Luxury Property
+                            </option>
+
+                            <option value="Land & Plots">
+                                Land & Plots
+                            </option>
+
+                            <option value="Commercial Property">
+                                Commercial Property
+                            </option>
+
+                            <option value="Development Opportunity">
+                                Development Opportunity
+                            </option>
+
+                            <option value="General Enquiry">
+                                General Enquiry
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="locationMessage">
+                            Additional Information
+                        </label>
+
+                        <textarea id="locationMessage" name="message" rows="4"
+                            placeholder="Tell us a little more about what you are looking for..."></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="btn btn-primary">
+                        Submit Enquiry
+                    </button>
+
+
+                    <p class="form-disclaimer">
+                        Demonstration form. Submissions are stored locally
+                        in this browser and are not sent to Velora Estates.
+                    </p>
+
+                    <div id="locationFormMessage"></div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL CTA -->
+
+    <section class="locations-cta">
+
+        <div class="container">
+
+            <span class="section-label">
+                VELORA ESTATES
+            </span>
+
+            <h2>
+                Your Next Opportunity<br>
+                Begins With the Right Place.
+            </h2>
+
+            <p>
+                Explore our property collection and discover
+                possibilities across our featured destinations.
+            </p>
+
+            <div class="locations-cta-buttons">
+
+                <a href="properties.html" class="btn btn-primary">
+                    Explore Properties
+                </a>
+
+                <a href="land.html" class="btn btn-outline-light">
+                    Explore Land
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="main-footer">
+
+        <div class="container">
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Velora Estates. All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/locations.js"></script>
+
+</body>
+
+</html>

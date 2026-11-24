@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Property Details | Velora Estates</title>
+
+    <meta name="description"
+        content="Discover exceptional European properties with Velora Estates. View property details, photographs and arrange a private viewing.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/property-details.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+    var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+    (function () {
+        var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+        s1.async = true;
+        s1.src = 'https://embed.tawk.to/68c6bc223c57f819275d5edd/1j544tq3s';
+        s1.charset = 'UTF-8';
+        s1.setAttribute('crossorigin', '*');
+        s0.parentNode.insertBefore(s1, s0);
+    })();
+</script>
+<!--End of Tawk.to Script-->
+
+<body>
+
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+
+        Discover exceptional properties across Europe.
+
+        <a href="properties.html">
+
+            Explore our collection <i class="fas fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+
+
+    <!-- HEADER -->
+
+    <header class="main-header">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+
+                VELORA<span>ESTATES</span>
+
+            </a>
+
+
+            <nav class="main-nav" id="mainNav">
+
+                <a href="index.html">Home</a>
+
+
+                <div class="nav-dropdown">
+
+                    <a href="properties.html" class="dropdown-trigger active">
+
+                        Properties <i class="fas fa-chevron-down"></i>
+
+                    </a>
+
+                    <div class="dropdown-menu">
+
+                        <a href="properties.html">All Properties</a>
+
+                        <a href="properties.html?type=Apartment">Apartments</a>
+
+                        <a href="properties.html?type=Villa">Luxury Villas</a>
+
+                        <a href="properties.html?type=House">Houses</a>
+
+                        <a href="properties.html?type=Commercial">Commercial Properties</a>
+
+                        <a href="land.html">Land & Plots</a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="nav-dropdown">
+
+                    <a href="development.html" class="dropdown-trigger">
+
+                        Development <i class="fas fa-chevron-down"></i>
+
+                    </a>
+
+                    <div class="dropdown-menu">
+
+                        <a href="development.html">Development Overview</a>
+
+                        <a href="development.html#construction">Construction Services</a>
+
+                        <a href="development.html#architecture">Architectural Design</a>
+
+                        <a href="development.html#management">Project Management</a>
+
+                        <a href="development.html#renovation">Renovations</a>
+
+                    </div>
+
+                </div>
+
+
+                <a href="locations.html">Locations</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="appointments.html" class="nav-appointment">
+
+                    Schedule a Consultation
+
+                </a>
+
+                <button class="mobile-menu" id="mobileMenu">
+
+                    <i class="fas fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- BREADCRUMB -->
+
+    <section class="details-breadcrumb">
+
+        <div class="container">
+
+            <a href="index.html">Home</a>
+
+            <i class="fas fa-chevron-right"></i>
+
+            <a href="properties.html">Properties</a>
+
+            <i class="fas fa-chevron-right"></i>
+
+            <span>Property Details</span>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PROPERTY DETAILS -->
+
+    <main class="property-details-section">
+
+        <div class="container">
+
+
+            <!-- PROPERTY HEADING -->
+
+            <div class="details-heading">
+
+                <div>
+
+                    <span class="section-label">VELORA PROPERTY COLLECTION</span>
+
+                    <h1 id="propertyName">Loading Property...</h1>
+
+                    <p class="details-location" id="propertyLocation">
+
+                        <i class="fas fa-location-dot"></i>
+
+                        Loading location...
+
+                    </p>
+
+                </div>
+
+
+                <div class="details-price">
+
+                    <span>ASKING PRICE</span>
+
+                    <h2 id="propertyPrice">€0</h2>
+
+                    <span id="propertyStatus" class="details-status">
+
+                        AVAILABLE
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- IMAGE GALLERY -->
+
+            <section class="property-gallery">
+
+                <div class="gallery-main">
+
+                    <img id="mainPropertyImage" src="" alt="Property photograph">
+
+                    <span class="gallery-label">
+
+                        <i class="fas fa-images"></i>
+
+                        PROPERTY GALLERY
+
+                    </span>
+
+                </div>
+
+
+                <div class="gallery-thumbnails" id="galleryThumbnails">
+
+                    <!-- Generated by JavaScript -->
+
+                </div>
+
+            </section>
+
+
+
+            <!-- PROPERTY SUMMARY -->
+
+            <div class="property-summary">
+
+                <div>
+
+                    <i class="fas fa-bed"></i>
+
+                    <div>
+
+                        <strong id="summaryBedrooms">0</strong>
+
+                        <span>Bedrooms</span>
+
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fas fa-bath"></i>
+
+                    <div>
+
+                        <strong id="summaryBathrooms">0</strong>
+
+                        <span>Bathrooms</span>
+
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fas fa-vector-square"></i>
+
+                    <div>
+
+                        <strong id="summaryArea">0 m²</strong>
+
+                        <span>Property Size</span>
+
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fas fa-house"></i>
+
+                    <div>
+
+                        <strong id="summaryType">Apartment</strong>
+
+                        <span>Property Type</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- MAIN CONTENT LAYOUT -->
+
+            <div class="details-layout">
+
+
+                <!-- LEFT CONTENT -->
+
+                <div class="details-main-content">
+
+
+                    <!-- DESCRIPTION -->
+
+                    <section class="details-block">
+
+                        <span class="section-label">PROPERTY OVERVIEW</span>
+
+                        <h2>About this <em>property.</em></h2>
+
+                        <div id="propertyDescription" class="property-description">
+
+                            Loading property information...
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- PROPERTY FEATURES -->
+
+                    <section class="details-block">
+
+                        <span class="section-label">PROPERTY SPECIFICATIONS</span>
+
+                        <h2>Property <em>features.</em></h2>
+
+                        <div class="specifications-grid" id="propertySpecifications">
+
+                            <!-- Generated by JavaScript -->
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- AMENITIES -->
+
+                    <section class="details-block">
+
+                        <span class="section-label">LIFESTYLE & COMFORT</span>
+
+                        <h2>Amenities & <em>facilities.</em></h2>
+
+                        <div class="amenities-grid" id="propertyAmenities">
+
+                            <!-- Generated by JavaScript -->
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- LOCATION -->
+
+                    <section class="details-block">
+
+                        <span class="section-label">PROPERTY LOCATION</span>
+
+                        <h2>Discover the <em>neighbourhood.</em></h2>
+
+                        <p id="locationDescription" class="location-description"></p>
+
+
+                        <div class="location-card">
+
+                            <div>
+
+                                <i class="fas fa-map-location-dot"></i>
+
+                                <div>
+
+                                    <strong id="locationName"></strong>
+
+                                    <span id="locationCountry"></span>
+
+                                </div>
+
+                            </div>
+
+                            <a id="mapLink" href="#" target="_blank" rel="noopener noreferrer">
+
+                                Explore Location
+
+                                <i class="fas fa-arrow-up-right-from-square"></i>
+
+                            </a>
+
+                        </div>
+
+                    </section>
+
+
+                </div>
+
+
+
+                <!-- RIGHT SIDEBAR -->
+
+                <aside class="details-sidebar">
+
+
+                    <!-- ENQUIRY CARD -->
+
+                    <div class="consultation-card">
+
+                        <span class="section-label">INTERESTED IN THIS PROPERTY?</span>
+
+                        <h3>Let's arrange your next step.</h3>
+
+                        <p>
+
+                            Speak with our property consultants to
+                            discuss this property and explore your options.
+
+                        </p>
+
+
+                        <button class="details-action primary-action" onclick="openPropertyModal('Enquiry')">
+
+                            Enquire About This Property
+
+                            <i class="fas fa-arrow-right"></i>
+
+                        </button>
+
+
+                        <button class="details-action secondary-action" onclick="openPropertyModal('Viewing')">
+
+                            <i class="far fa-calendar-check"></i>
+
+                            Schedule a Viewing
+
+                        </button>
+
+
+                        <button class="details-action outline-action" onclick="openPropertyModal('Purchase Interest')">
+
+                            <i class="fas fa-handshake"></i>
+
+                            Express Purchase Interest
+
+                        </button>
+
+
+                        <div class="consultation-note">
+
+                            <i class="fas fa-shield-halved"></i>
+
+                            Your enquiry will be treated confidentially.
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- PROPERTY REFERENCE -->
+
+                    <div class="reference-card">
+
+                        <h4>Property Information</h4>
+
+                        <div>
+
+                            <span>Reference</span>
+
+                            <strong id="propertyReference"></strong>
+
+                        </div>
+
+                        <div>
+
+                            <span>Property Type</span>
+
+                            <strong id="referenceType"></strong>
+
+                        </div>
+
+                        <div>
+
+                            <span>Availability</span>
+
+                            <strong id="referenceStatus"></strong>
+
+                        </div>
+
+                        <div>
+
+                            <span>Listing Date</span>
+
+                            <strong id="referenceDate"></strong>
+
+                        </div>
+
+                    </div>
+
+
+                </aside>
+
+            </div>
+
+
+        </div>
+
+    </main>
+
+
+
+    <!-- RELATED PROPERTIES -->
+
+    <section class="related-properties">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">CONTINUE EXPLORING</span>
+
+                    <h2>Discover more <em>properties.</em></h2>
+
+                </div>
+
+                <a href="properties.html" class="text-link">
+
+                    View all properties
+
+                    <i class="fas fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+
+            <div class="related-grid" id="relatedProperties">
+
+                <!-- Generated by JavaScript -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PROPERTY ENQUIRY MODAL -->
+
+    <div class="property-modal" id="propertyModal">
+
+        <div class="property-modal-content">
+
+
+            <button class="modal-close" onclick="closePropertyModal()" aria-label="Close form">
+
+                <i class="fas fa-times"></i>
+
+            </button>
+
+
+            <span class="section-label">VELORA ESTATES</span>
+
+            <h2 id="modalTitle">Property Enquiry</h2>
+
+            <p id="modalDescription">
+
+                Complete the form below and our property team can follow up.
+
+            </p>
+
+
+            <form id="propertyEnquiryForm">
+
+
+                <input type="hidden" id="enquiryType" name="enquiryType">
+
+                <input type="hidden" id="enquiryProperty" name="property">
+
+
+                <div class="form-group">
+
+                    <label for="customerName">Full Name</label>
+
+                    <input type="text" id="customerName" name="name" required placeholder="Enter your full name">
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="customerEmail">Email Address</label>
+
+                        <input type="email" id="customerEmail" name="email" required placeholder="Your email">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customerPhone">Phone Number</label>
+
+                        <input type="tel" id="customerPhone" name="phone" required placeholder="Your phone number">
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group viewing-date-group" id="viewingDateGroup">
+
+                    <label for="viewingDate">Preferred Viewing Date</label>
+
+                    <input type="date" id="viewingDate" name="viewingDate">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customerMessage">Your Message</label>
+
+                    <textarea id="customerMessage" name="message" rows="4"
+                        placeholder="Tell us how we can assist you..."></textarea>
+
+                </div>
+
+
+                <button type="submit" class="modal-submit">
+
+                    Submit Enquiry
+
+                    <i class="fas fa-arrow-right"></i>
+
+                </button>
+
+
+                <p class="form-disclaimer">
+
+                    Demonstration form: submissions are stored locally
+                    in this browser and are not transmitted to Velora Estates.
+
+                </p>
+
+
+            </form>
+
+
+            <div class="form-success" id="formSuccess" hidden>
+
+                <i class="fas fa-circle-check"></i>
+
+                <h3>Enquiry recorded</h3>
+
+                <p>
+
+                    Your demonstration enquiry has been saved in this browser.
+
+                    A live website will require a connected enquiry system
+                    to notify the property team.
+
+                </p>
+
+                <button onclick="closePropertyModal()">
+
+                    Close
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="main-footer">
+
+        <div class="container footer-grid">
+
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+
+                    VELORA<span>ESTATES</span>
+
+                </a>
+
+                <p>
+
+                    Exceptional properties.
+                    Distinguished addresses.
+                    A more remarkable way to live.
+
+                </p>
+
+
+                <div class="social-links">
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <a href="properties.html">All Properties</a>
+
+                <a href="land.html">Land & Plots</a>
+
+                <a href="locations.html">Our Locations</a>
+
+                <a href="about.html">About Velora</a>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>Development</h4>
+
+                <a href="development.html">Development Services</a>
+
+                <a href="development.html#construction">Construction</a>
+
+                <a href="development.html#architecture">Architecture</a>
+
+                <a href="appointments.html">Consultations</a>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>Get in Touch</h4>
+
+                <p>European Property Enquiries</p>
+
+                <a href="mailto:info@veloraestates.com">
+
+                    info@veloraestates.com
+
+                </a>
+
+                <a href="contact.html">Contact Our Team</a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <div class="container footer-bottom-content">
+
+                <p>© 2026 Velora Estates. All rights reserved.</p>
+
+                <div>
+
+                    <a href="#">Privacy Policy</a>
+
+                    <a href="#">Terms & Conditions</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/script.js"></script>
+
+    <script src="js/property-details.js"></script>
+
+
+</body>
+
+</html>
