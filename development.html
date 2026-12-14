@@ -31,6 +31,16 @@
 </script>
 <!--End of Tawk.to Script-->
 
+<script>
+    function openTawkChat(event) {
+        event.preventDefault();
+
+        if (window.Tawk_API && typeof window.Tawk_API.maximize === "function") {
+            window.Tawk_API.maximize();
+        }
+    }
+</script>
+
 <body>
 
     <!-- ANNOUNCEMENT BAR -->
@@ -50,15 +60,16 @@
             <nav class="main-nav">
                 <a href="index.html">Home</a>
                 <a href="properties.html">Properties</a>
-                <a href="land.html">Land & Plots</a>
+                <!-- <a href="land.html">Land & Plots</a> -->
                 <a href="development.html" class="active">Development</a>
                 <a href="locations.html">Locations</a>
                 <a href="about.html">About</a>
             </nav>
 
             <div class="nav-actions">
-                <a href="contact.html" class="btn btn-primary">
+                <a href="#" class="btn btn-primary" onclick="openTawkChat(event)">
                     Contact Us
+                    <i class="fas fa-arrow-right"></i>
                 </a>
             </div>
 
@@ -295,7 +306,7 @@
                     thoughtfully planned residential or commercial project.
                 </p>
 
-                <a href="land.html" class="btn btn-primary">
+                <a href="#" class="btn btn-primary">
                     Explore Available Land
                 </a>
 
@@ -461,7 +472,7 @@
                     </button>
 
                     <p class="form-disclaimer">
-                        Demonstration form: submissions are stored locally
+                        Live form: submissions are stored locally
                         in this browser and are not sent to Velora Estates.
                     </p>
 

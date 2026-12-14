@@ -1,315 +1,3 @@
-// =============================================
-// VELORA ESTATES
-// PROPERTY CATALOGUE DATABASE
-// =============================================
-
-
-// DEMONSTRATION LISTINGS
-// Replace these with verified company listings
-// before publishing the website.
-
-const VELORA_PROPERTIES = [
-
-    {
-        id: 1,
-
-        name: "Contemporary Kensington Residence",
-
-        location: "London",
-
-        country: "United Kingdom",
-
-        type: "Apartment",
-
-        price: 1250000,
-
-        bedrooms: 3,
-
-        bathrooms: 2,
-
-        area: 185,
-
-        status: "Available",
-
-        featured: true,
-
-        date: "2026-11-20",
-
-        image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900"
-
-    },
-
-
-    {
-        id: 2,
-
-        name: "Mediterranean Hillside Villa",
-
-        location: "Marbella",
-
-        country: "Spain",
-
-        type: "Villa",
-
-        price: 2850000,
-
-        bedrooms: 5,
-
-        bathrooms: 4,
-
-        area: 420,
-
-        status: "Available",
-
-        featured: true,
-
-        date: "2026-11-18",
-
-        image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=900"
-
-    },
-
-
-    {
-        id: 3,
-
-        name: "Elegant Parisian City Apartment",
-
-        location: "Paris",
-
-        country: "France",
-
-        type: "Apartment",
-
-        price: 975000,
-
-        bedrooms: 2,
-
-        bathrooms: 2,
-
-        area: 145,
-
-        status: "Available",
-
-        featured: true,
-
-        date: "2026-11-15",
-
-        image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
-
-    },
-
-
-    {
-        id: 4,
-
-        name: "Monte Carlo Luxury Penthouse",
-
-        location: "Monaco",
-
-        country: "Monaco",
-
-        type: "Penthouse",
-
-        price: 4950000,
-
-        bedrooms: 4,
-
-        bathrooms: 3,
-
-        area: 290,
-
-        status: "Available",
-
-        featured: false,
-
-        date: "2026-11-10",
-
-        image: "https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=900"
-
-    },
-
-
-    {
-        id: 5,
-
-        name: "Modern Barcelona Residence",
-
-        location: "Barcelona",
-
-        country: "Spain",
-
-        type: "Apartment",
-
-        price: 685000,
-
-        bedrooms: 3,
-
-        bathrooms: 2,
-
-        area: 160,
-
-        status: "Available",
-
-        featured: false,
-
-        date: "2026-11-08",
-
-        image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
-
-    },
-
-
-    {
-        id: 6,
-
-        name: "Tuscan Countryside Estate",
-
-        location: "Rome",
-
-        country: "Italy",
-
-        type: "Villa",
-
-        price: 3200000,
-
-        bedrooms: 6,
-
-        bathrooms: 5,
-
-        area: 520,
-
-        status: "Under Offer",
-
-        featured: false,
-
-        date: "2026-11-05",
-
-        image: "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=900"
-
-    },
-
-
-    {
-        id: 7,
-
-        name: "Lisbon Riverside Apartment",
-
-        location: "Lisbon",
-
-        country: "Portugal",
-
-        type: "Apartment",
-
-        price: 575000,
-
-        bedrooms: 2,
-
-        bathrooms: 2,
-
-        area: 130,
-
-        status: "Available",
-
-        featured: false,
-
-        date: "2026-11-02",
-
-        image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900"
-
-    },
-
-
-    {
-        id: 8,
-
-        name: "Zurich Contemporary Residence",
-
-        location: "Zurich",
-
-        country: "Switzerland",
-
-        type: "House",
-
-        price: 1850000,
-
-        bedrooms: 4,
-
-        bathrooms: 3,
-
-        area: 310,
-
-        status: "Available",
-
-        featured: false,
-
-        date: "2026-10-28",
-
-        image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900"
-
-    },
-
-
-    {
-        id: 9,
-
-        name: "Amsterdam Canal Residence",
-
-        location: "Amsterdam",
-
-        country: "Netherlands",
-
-        type: "House",
-
-        price: 1150000,
-
-        bedrooms: 3,
-
-        bathrooms: 2,
-
-        area: 175,
-
-        status: "Sold",
-
-        featured: false,
-
-        date: "2026-10-20",
-
-        image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
-
-    },
-
-
-    {
-        id: 10,
-
-        name: "Manchester Commercial Residence",
-
-        location: "Manchester",
-
-        country: "United Kingdom",
-
-        type: "Commercial",
-
-        price: 2150000,
-
-        bedrooms: 0,
-
-        bathrooms: 3,
-
-        area: 450,
-
-        status: "Available",
-
-        featured: false,
-
-        date: "2026-10-15",
-
-        image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900"
-
-    }
-
-];
 
 
 
@@ -319,12 +7,10 @@ const VELORA_PROPERTIES = [
 
 function formatPropertyPrice(price) {
 
-    return new Intl.NumberFormat("en-GB", {
+    return new Intl.NumberFormat("en-US", {
 
         style: "currency",
-
-        currency: "EUR",
-
+        currency: "USD",
         maximumFractionDigits: 0
 
     }).format(price);
@@ -339,11 +25,17 @@ function formatPropertyPrice(price) {
 
 function getPropertyFavourites() {
 
-    return JSON.parse(
+    try {
 
-        localStorage.getItem("velora_favourites") || "[]"
+        return JSON.parse(
+            localStorage.getItem("velora_favourites") || "[]"
+        );
 
-    );
+    } catch (error) {
+
+        return [];
+
+    }
 
 }
 
@@ -354,10 +46,11 @@ function togglePropertyFavourite(id) {
 
     const propertyId = String(id);
 
-
     if (favourites.includes(propertyId)) {
 
-        favourites = favourites.filter(item => item !== propertyId);
+        favourites = favourites.filter(
+            item => item !== propertyId
+        );
 
     } else {
 
@@ -365,15 +58,10 @@ function togglePropertyFavourite(id) {
 
     }
 
-
     localStorage.setItem(
-
         "velora_favourites",
-
         JSON.stringify(favourites)
-
     );
-
 
     renderProperties();
 
@@ -389,14 +77,15 @@ function createPropertyCard(property) {
 
     const favourites = getPropertyFavourites();
 
-    const isFavourite = favourites.includes(String(property.id));
+    const isFavourite = favourites.includes(
+        String(property.id)
+    );
 
+    let statusClass = "available";
 
-    let statusClass = "";
+    if (property.status === "Under Contract") {
 
-    if (property.status === "Under Offer") {
-
-        statusClass = "under-offer";
+        statusClass = "under-contract";
 
     }
 
@@ -409,43 +98,31 @@ function createPropertyCard(property) {
 
     return `
 
-        <div class="property-card">
-
+        <article class="property-card">
 
             <div class="property-image">
 
                 <img
-
                     src="${property.image}"
-
                     alt="${property.name}"
-
                     loading="lazy"
-
                 >
 
-
                 <span class="property-status ${statusClass}">
-
                     ${property.status.toUpperCase()}
-
                 </span>
 
 
                 <button
-
                     class="favorite-btn ${isFavourite ? "active" : ""}"
-
                     onclick="togglePropertyFavourite(${property.id})"
-
                     aria-label="Save ${property.name}"
-
+                    type="button"
                 >
 
                     <i class="${isFavourite ? "fas" : "far"} fa-heart"></i>
 
                 </button>
-
 
             </div>
 
@@ -458,12 +135,14 @@ function createPropertyCard(property) {
 
                     <i class="fas fa-location-dot"></i>
 
-                    ${property.location}, ${property.country}
+                    ${property.location}, ${property.state}
 
                 </span>
 
 
+
                 <h3>${property.name}</h3>
+
 
 
                 <p class="property-type">
@@ -477,17 +156,14 @@ function createPropertyCard(property) {
                 <div class="property-features">
 
 
-                    ${property.bedrooms > 0 ? `
+                    <span>
 
-                        <span>
+                        <i class="fas fa-bed"></i>
 
-                            <i class="fas fa-bed"></i>
+                        ${property.bedrooms} Beds
 
-                            ${property.bedrooms} Beds
+                    </span>
 
-                        </span>
-
-                    ` : ""}
 
 
                     <span>
@@ -499,11 +175,12 @@ function createPropertyCard(property) {
                     </span>
 
 
+
                     <span>
 
                         <i class="fas fa-vector-square"></i>
 
-                        ${property.area} m²
+                        ${property.area.toLocaleString("en-US")} sq ft
 
                     </span>
 
@@ -515,14 +192,19 @@ function createPropertyCard(property) {
                 <div class="property-bottom">
 
 
-                    <h4>${formatPropertyPrice(property.price)}</h4>
+                    <h4>
+
+                        ${formatPropertyPrice(property.price)}
+
+                    </h4>
+
 
 
                     <a href="property-details.html?id=${property.id}">
 
-                      ${property.status === "Sold" ? "View Property" : "View Details"}
+                        View Details
 
-                      <i class="fas fa-arrow-right"></i>
+                        <i class="fas fa-arrow-right"></i>
 
                     </a>
 
@@ -532,8 +214,7 @@ function createPropertyCard(property) {
 
             </div>
 
-
-        </div>
+        </article>
 
     `;
 
@@ -567,6 +248,13 @@ const noProperties = document.getElementById("noProperties");
 
 const categoryTabs = document.querySelectorAll(".category-tab");
 
+const searchCatalogue = document.getElementById("searchCatalogue");
+
+const applyFilters = document.getElementById("applyFilters");
+
+const resetFiltersButton = document.getElementById("resetFilters");
+
+const clearSearchButton = document.getElementById("clearSearch");
 
 
 let activeCategory = "all";
@@ -579,24 +267,70 @@ let activeCategory = "all";
 
 function renderProperties() {
 
+    if (!propertyGrid) return;
 
     let filtered = [...VELORA_PROPERTIES];
 
 
     // SEARCH
 
-    const searchTerm = propertySearch.value.toLowerCase().trim();
-
+    const searchTerm = propertySearch
+        ? propertySearch.value.toLowerCase().trim()
+        : "";
 
     if (searchTerm) {
 
+        filtered = filtered.filter(property => {
+
+            return (
+
+                property.name.toLowerCase().includes(searchTerm) ||
+
+                property.location.toLowerCase().includes(searchTerm) ||
+
+                property.state.toLowerCase().includes(searchTerm) ||
+
+                property.reference.toLowerCase().includes(searchTerm) ||
+
+                property.type.toLowerCase().includes(searchTerm)
+
+            );
+
+        });
+
+    }
+
+
+
+    // LOCATION FILTER
+
+    if (locationFilter && locationFilter.value) {
+
+        const selectedLocation = locationFilter.value.toLowerCase();
+
+        filtered = filtered.filter(property => {
+
+            return (
+
+                property.location.toLowerCase() === selectedLocation ||
+
+                property.state.toLowerCase() === selectedLocation
+
+            );
+
+        });
+
+    }
+
+
+
+    // STATE FILTER
+
+    if (countryFilter && countryFilter.value) {
+
         filtered = filtered.filter(property =>
 
-            property.name.toLowerCase().includes(searchTerm) ||
-
-            property.location.toLowerCase().includes(searchTerm) ||
-
-            property.country.toLowerCase().includes(searchTerm)
+            property.state === countryFilter.value
 
         );
 
@@ -604,37 +338,9 @@ function renderProperties() {
 
 
 
-    // LOCATION
+    // MAXIMUM PRICE
 
-    if (locationFilter.value) {
-
-        filtered = filtered.filter(property =>
-
-            property.location === locationFilter.value
-
-        );
-
-    }
-
-
-
-    // COUNTRY
-
-    if (countryFilter.value) {
-
-        filtered = filtered.filter(property =>
-
-            property.country === countryFilter.value
-
-        );
-
-    }
-
-
-
-    // PRICE
-
-    if (priceFilter.value) {
+    if (priceFilter && priceFilter.value) {
 
         filtered = filtered.filter(property =>
 
@@ -646,9 +352,9 @@ function renderProperties() {
 
 
 
-    // BEDROOMS
+    // MINIMUM BEDROOMS
 
-    if (bedroomFilter.value) {
+    if (bedroomFilter && bedroomFilter.value) {
 
         filtered = filtered.filter(property =>
 
@@ -660,9 +366,9 @@ function renderProperties() {
 
 
 
-    // STATUS
+    // AVAILABILITY
 
-    if (statusFilter.value) {
+    if (statusFilter && statusFilter.value) {
 
         filtered = filtered.filter(property =>
 
@@ -674,7 +380,7 @@ function renderProperties() {
 
 
 
-    // CATEGORY
+    // PROPERTY CATEGORY
 
     if (activeCategory !== "all") {
 
@@ -690,8 +396,11 @@ function renderProperties() {
 
     // SORTING
 
-    switch (sortProperties.value) {
+    const sortValue = sortProperties
+        ? sortProperties.value
+        : "featured";
 
+    switch (sortValue) {
 
         case "newest":
 
@@ -727,6 +436,7 @@ function renderProperties() {
 
 
         case "featured":
+        default:
 
             filtered.sort((a, b) =>
 
@@ -750,13 +460,21 @@ function renderProperties() {
 
 
 
-    resultsCount.textContent =
+    if (resultsCount) {
 
-        `Showing ${filtered.length} properties`;
+        resultsCount.textContent =
+
+            `Showing ${filtered.length} of ${VELORA_PROPERTIES.length} properties`;
+
+    }
 
 
+    if (noProperties) {
 
-    noProperties.hidden = filtered.length !== 0;
+        noProperties.hidden = filtered.length !== 0;
+
+    }
+
 
     propertyGrid.hidden = filtered.length === 0;
 
@@ -768,23 +486,35 @@ function renderProperties() {
 // SEARCH BUTTON
 // =============================================
 
-document.getElementById("searchCatalogue")
+if (searchCatalogue) {
 
-    .addEventListener("click", renderProperties);
+    searchCatalogue.addEventListener(
+        "click",
+        renderProperties
+    );
+
+}
 
 
-propertySearch.addEventListener("input", renderProperties);
+if (propertySearch) {
+
+    propertySearch.addEventListener(
+        "input",
+        renderProperties
+    );
 
 
-propertySearch.addEventListener("keydown", function (e) {
+    propertySearch.addEventListener("keydown", function (e) {
 
-    if (e.key === "Enter") {
+        if (e.key === "Enter") {
 
-        renderProperties();
+            renderProperties();
 
-    }
+        }
 
-});
+    });
+
+}
 
 
 
@@ -792,13 +522,18 @@ propertySearch.addEventListener("keydown", function (e) {
 // FILTER BUTTON
 // =============================================
 
-document.getElementById("applyFilters")
+if (applyFilters) {
 
-    .addEventListener("click", renderProperties);
+    applyFilters.addEventListener(
+        "click",
+        renderProperties
+    );
 
+}
 
 
 [
+
     locationFilter,
     countryFilter,
     priceFilter,
@@ -806,9 +541,12 @@ document.getElementById("applyFilters")
     statusFilter,
     sortProperties
 
-].forEach(element => {
+].filter(Boolean).forEach(element => {
 
-    element.addEventListener("change", renderProperties);
+    element.addEventListener(
+        "change",
+        renderProperties
+    );
 
 });
 
@@ -822,19 +560,15 @@ categoryTabs.forEach(tab => {
 
     tab.addEventListener("click", function () {
 
-
         categoryTabs.forEach(item =>
 
             item.classList.remove("active")
 
         );
 
-
         this.classList.add("active");
 
-
         activeCategory = this.dataset.category;
-
 
         renderProperties();
 
@@ -850,21 +584,19 @@ categoryTabs.forEach(tab => {
 
 function resetPropertyFilters() {
 
+    if (propertySearch) propertySearch.value = "";
 
-    propertySearch.value = "";
+    if (locationFilter) locationFilter.value = "";
 
-    locationFilter.value = "";
+    if (countryFilter) countryFilter.value = "";
 
-    countryFilter.value = "";
+    if (priceFilter) priceFilter.value = "";
 
-    priceFilter.value = "";
+    if (bedroomFilter) bedroomFilter.value = "";
 
-    bedroomFilter.value = "";
+    if (statusFilter) statusFilter.value = "";
 
-    statusFilter.value = "";
-
-    sortProperties.value = "featured";
-
+    if (sortProperties) sortProperties.value = "featured";
 
     activeCategory = "all";
 
@@ -887,50 +619,81 @@ function resetPropertyFilters() {
 }
 
 
-document.getElementById("resetFilters")
+if (resetFiltersButton) {
 
-    .addEventListener("click", resetPropertyFilters);
+    resetFiltersButton.addEventListener(
+        "click",
+        resetPropertyFilters
+    );
+
+}
 
 
-document.getElementById("clearSearch")
+if (clearSearchButton) {
 
-    .addEventListener("click", resetPropertyFilters);
+    clearSearchButton.addEventListener(
+        "click",
+        resetPropertyFilters
+    );
+
+}
 
 
 
 // =============================================
-// READ HOMEPAGE SEARCH PARAMETERS
+// READ URL PARAMETERS
 // =============================================
 
 function readPropertyURLParameters() {
 
+    const params = new URLSearchParams(
+        window.location.search
+    );
 
-    const params = new URLSearchParams(window.location.search);
 
+    // LOCATION
 
-    if (params.has("location")) {
+    if (params.has("location") && locationFilter) {
 
-        locationFilter.value = params.get("location");
+        const requestedLocation = params.get("location");
+
+        const matchingOption = [...locationFilter.options].find(option =>
+
+            option.value.toLowerCase() === requestedLocation.toLowerCase()
+
+        );
+
+        if (matchingOption) {
+
+            locationFilter.value = matchingOption.value;
+
+        }
 
     }
 
+
+
+    // PROPERTY TYPE
 
     if (params.has("type")) {
 
         const requestedType = params.get("type");
 
-        if ([...categoryTabs].some(tab => tab.dataset.category === requestedType)) {
+        const matchingTab = [...categoryTabs].find(tab =>
 
-            activeCategory = requestedType;
+            tab.dataset.category.toLowerCase() === requestedType.toLowerCase()
+
+        );
+
+        if (matchingTab) {
+
+            activeCategory = matchingTab.dataset.category;
 
             categoryTabs.forEach(tab => {
 
                 tab.classList.toggle(
-
                     "active",
-
-                    tab.dataset.category === requestedType
-
+                    tab === matchingTab
                 );
 
             });
@@ -940,9 +703,22 @@ function readPropertyURLParameters() {
     }
 
 
-    if (params.has("maxPrice")) {
+
+    // MAXIMUM PRICE
+
+    if (params.has("maxPrice") && priceFilter) {
 
         priceFilter.value = params.get("maxPrice");
+
+    }
+
+
+
+    // AVAILABILITY
+
+    if (params.has("status") && statusFilter) {
+
+        statusFilter.value = params.get("status");
 
     }
 
@@ -951,7 +727,7 @@ function readPropertyURLParameters() {
 
 
 // =============================================
-// INITIALISE
+// INITIALISE CATALOGUE
 // =============================================
 
 document.addEventListener("DOMContentLoaded", function () {

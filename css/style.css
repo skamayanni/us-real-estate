@@ -282,8 +282,7 @@ img {
     position: relative;
 
     background:
-        url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=2000')
-        center/cover no-repeat;
+        url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=2000') center/cover no-repeat;
 
     display: flex;
 
@@ -298,12 +297,10 @@ img {
 
     inset: 0;
 
-    background: linear-gradient(
-        90deg,
-        rgba(12, 26, 22, .88),
-        rgba(12, 26, 22, .45),
-        rgba(12, 26, 22, .10)
-    );
+    background: linear-gradient(90deg,
+            rgba(12, 26, 22, .88),
+            rgba(12, 26, 22, .45),
+            rgba(12, 26, 22, .10));
 
 }
 
@@ -378,7 +375,7 @@ img {
 }
 
 
-.hero-content > p {
+.hero-content>p {
 
     max-width: 550px;
 
@@ -441,7 +438,7 @@ img {
 
 .btn-outline {
 
-    border: 1px solid rgba(255,255,255,.6);
+    border: 1px solid rgba(255, 255, 255, .6);
 
     color: white;
 
@@ -482,7 +479,7 @@ img {
 
     grid-template-columns: 1fr 1fr 1fr auto;
 
-    box-shadow: 0 15px 45px rgba(0,0,0,.12);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, .12);
 
     padding: 18px;
 
@@ -612,7 +609,7 @@ img {
 }
 
 
-.section-heading > p {
+.section-heading>p {
 
     max-width: 370px;
 
@@ -733,7 +730,7 @@ img {
 }
 
 
-.intro-content > p {
+.intro-content>p {
 
     font-size: 13px;
 
@@ -823,7 +820,7 @@ img {
 
     transform: translateY(-6px);
 
-    box-shadow: 0 15px 35px rgba(0,0,0,.08);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
 
 }
 
@@ -1068,7 +1065,7 @@ img {
 
     inset: 0;
 
-    background: linear-gradient(transparent, rgba(0,0,0,.7));
+    background: linear-gradient(transparent, rgba(0, 0, 0, .7));
 
 }
 
@@ -1144,7 +1141,7 @@ img {
 }
 
 
-.centered > p {
+.centered>p {
 
     margin: 20px auto 0;
 
@@ -1249,9 +1246,8 @@ img {
     padding: 100px 0;
 
     background:
-        linear-gradient(rgba(18,39,32,.91), rgba(18,39,32,.91)),
-        url('https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1800')
-        center/cover;
+        linear-gradient(rgba(18, 39, 32, .91), rgba(18, 39, 32, .91)),
+        url('https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1800') center/cover;
 
     text-align: center;
 
@@ -1319,7 +1315,7 @@ img {
 }
 
 
-.footer-brand > p {
+.footer-brand>p {
 
     font-size: 12px;
 
@@ -1431,7 +1427,7 @@ img {
 }
 
 
-.footer-bottom-content > div {
+.footer-bottom-content>div {
 
     display: flex;
 
@@ -1652,7 +1648,7 @@ img {
 
     }
 
-    .hero-content > p {
+    .hero-content>p {
 
         font-size: 13px;
 
@@ -1756,7 +1752,7 @@ img {
     min-width: 235px;
     background: #ffffff;
     padding: 12px 0;
-    box-shadow: 0 15px 35px rgba(0,0,0,.12);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .12);
     border-top: 2px solid var(--gold);
     opacity: 0;
     visibility: hidden;
@@ -1814,6 +1810,158 @@ img {
 
     .nav-dropdown.open .dropdown-menu {
         display: block;
+    }
+
+}
+
+
+/* =====================================
+   VELORA USA HOMEPAGE IMPROVEMENTS
+===================================== */
+
+
+/* PROPERTY DISCLAIMER */
+
+.section-disclaimer {
+    margin-top: 30px;
+    padding: 15px 20px;
+    background: #ffffff;
+    border-left: 3px solid var(--gold);
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* EIGHT DESTINATION GALLERY */
+
+.location-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: none;
+    grid-auto-rows: 250px;
+    gap: 20px;
+}
+
+
+/* DESTINATION CARD HOVER */
+
+.location-card {
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.location-card img {
+    filter: brightness(.92);
+}
+
+.location-card:hover img {
+    filter: brightness(1.05);
+}
+
+
+/* LOCATION CARD TEXT */
+
+.location-overlay {
+    right: 20px;
+}
+
+.location-overlay h3 {
+    font-size: 29px;
+}
+
+
+/* PROPERTY SEARCH IMPROVEMENTS */
+
+.search-field select {
+    cursor: pointer;
+    min-height: 35px;
+}
+
+.search-field select:focus {
+    color: var(--gold);
+}
+
+
+/* FEATURED PROPERTY CARDS */
+
+.property-card {
+    border-radius: 2px;
+}
+
+.property-image {
+    background: #e8e5de;
+}
+
+.property-info {
+    min-height: 245px;
+    display: flex;
+    flex-direction: column;
+}
+
+.property-bottom {
+    margin-top: auto;
+}
+
+
+/* PROPERTY BADGES */
+
+.property-badge {
+    z-index: 2;
+    font-weight: 700;
+}
+
+.property-badge.available {
+    background: #27734e;
+}
+
+.property-badge.under-contract {
+    background: #b87928;
+}
+
+.property-badge.sold {
+    background: #a63e3e;
+}
+
+
+/* MOBILE DESTINATION GALLERY */
+
+@media (max-width: 768px) {
+
+    .location-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: none;
+        grid-auto-rows: 220px;
+        gap: 15px;
+    }
+
+    .large-location {
+        grid-row: span 2;
+    }
+
+}
+
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+    .location-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        grid-auto-rows: 230px;
+    }
+
+    .large-location {
+        grid-row: span 1;
+    }
+
+    .section-disclaimer {
+        font-size: 10px;
+        padding: 12px;
+    }
+
+    .property-info {
+        min-height: auto;
     }
 
 }

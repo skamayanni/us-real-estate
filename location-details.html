@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Scottsdale Luxury Properties | Velora Estates</title>
+
+    <meta name="description"
+        content="Explore luxury estates, architectural homes and exceptional residences in Scottsdale, Arizona with Velora Estates.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/location-details.css">
+
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>Discover exceptional properties across the United States</p>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="main-header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-main">VELORA</span>
+                <span class="logo-sub">ESTATES</span>
+            </a>
+
+            <nav class="main-nav" id="mainNav">
+
+                <a href="index.html">Home</a>
+
+                <div class="nav-dropdown">
+
+                    <a href="properties.html" class="nav-dropdown-trigger">
+                        Properties <i class="fas fa-chevron-down"></i>
+                    </a>
+
+                    <div class="nav-dropdown-menu">
+                        <a href="properties.html">All Properties</a>
+                        <a href="properties.html?type=Estate">Luxury Estates</a>
+                        <a href="properties.html?type=Villa">Villas</a>
+                        <a href="properties.html?type=House">Houses</a>
+                    </div>
+
+                </div>
+
+                <a href="locations.html" class="active">Locations</a>
+                <a href="development.html">Developments</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="appointments.html" class="header-appointment">
+                    Arrange a Viewing
+                </a>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle"
+                    aria-label="Open navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- DESTINATION HERO -->
+    <section class="destination-hero">
+
+        <div class="destination-hero-image" id="destinationHeroImage"></div>
+
+        <div class="destination-hero-overlay"></div>
+
+        <div class="container destination-hero-content">
+
+            <div class="destination-breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="locations.html">Locations</a>
+                <i class="fas fa-chevron-right"></i>
+                <span id="breadcrumbLocation">Scottsdale</span>
+            </div>
+
+            <span class="destination-eyebrow" id="destinationEyebrow">
+                ARIZONA · UNITED STATES
+            </span>
+
+            <h1 id="destinationTitle">
+                Discover Scottsdale
+            </h1>
+
+            <p id="destinationSubtitle">
+                Exceptional homes. Remarkable surroundings.
+                A distinctive approach to luxury living.
+            </p>
+
+            <div class="destination-hero-actions">
+
+                <a href="#destinationProperties" class="destination-primary-btn">
+                    Explore Properties
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="appointments.html" class="destination-secondary-btn">
+                    Arrange a Private Viewing
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DESTINATION INTRODUCTION -->
+    <section class="destination-intro section-padding">
+
+        <div class="container destination-intro-grid">
+
+            <div class="destination-intro-heading">
+
+                <span class="section-label">THE DESTINATION</span>
+
+                <h2 id="destinationIntroTitle">
+                    A Remarkable Place to Call Home
+                </h2>
+
+            </div>
+
+            <div class="destination-intro-content">
+
+                <p id="destinationDescription">
+                    Discover an exceptional collection of homes in
+                    Scottsdale, Arizona, where impressive architecture,
+                    beautiful desert landscapes and refined living
+                    come together.
+                </p>
+
+                <div class="destination-highlights" id="destinationHighlights">
+
+                    <div>
+                        <i class="fas fa-house"></i>
+                        <span>Exceptional Residences</span>
+                    </div>
+
+                    <div>
+                        <i class="fas fa-mountain-sun"></i>
+                        <span>Distinctive Surroundings</span>
+                    </div>
+
+                    <div>
+                        <i class="fas fa-location-dot"></i>
+                        <span>Desirable Locations</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NEIGHBOURHOODS -->
+    <section class="destination-neighbourhoods">
+
+        <div class="container">
+
+            <div class="section-heading destination-section-heading">
+
+                <span class="section-label">EXPLORE THE AREA</span>
+
+                <h2>Discover the Neighbourhoods</h2>
+
+                <p>
+                    Explore distinctive communities and residential
+                    settings throughout the destination.
+                </p>
+
+            </div>
+
+            <div class="neighbourhood-grid" id="neighbourhoodGrid">
+
+                <!-- Generated by JavaScript -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED PROPERTIES -->
+    <section class="destination-properties section-padding" id="destinationProperties">
+
+        <div class="container">
+
+            <div class="section-heading destination-section-heading">
+
+                <span class="section-label">THE PROPERTY COLLECTION</span>
+
+                <h2>Explore Exceptional Residences</h2>
+
+                <p>
+                    Browse selected properties in this destination.
+                    Explore individual listings for further details.
+                </p>
+
+            </div>
+
+
+            <div class="destination-property-toolbar">
+
+                <div>
+                    <span id="destinationPropertyCount">0 Properties</span>
+                    <p>Catalogue listings</p>
+                </div>
+
+                <a href="properties.html" id="viewAllDestinationProperties">
+                    View Full Catalogue
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="destination-property-grid" id="destinationPropertyGrid">
+
+                <!-- Properties generated by JavaScript -->
+
+            </div>
+
+
+            <div class="destination-no-properties" id="destinationNoProperties"
+                style="display:none;">
+
+                <i class="fas fa-house-circle-exclamation"></i>
+
+                <h3>More Properties Coming Soon</h3>
+
+                <p>
+                    There are currently no matching
+                    listings for this destination.
+                </p>
+
+                <a href="properties.html" class="destination-primary-btn">
+                    Browse All Properties
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DESTINATION LIFESTYLE -->
+    <section class="destination-lifestyle">
+
+        <div class="destination-lifestyle-image"></div>
+
+        <div class="container destination-lifestyle-container">
+
+            <div class="destination-lifestyle-content">
+
+                <span class="section-label">THE VELORA EXPERIENCE</span>
+
+                <h2>Find a Home That Reflects Your Lifestyle</h2>
+
+                <p>
+                    Every destination has its own character.
+                    Our collection is designed to help visitors explore
+                    distinctive homes, neighbourhoods and architectural
+                    styles.
+                </p>
+
+                <a href="contact.html" class="destination-primary-btn">
+                    Speak With Our Team
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ENQUIRY CTA -->
+    <section class="destination-cta">
+
+        <div class="container destination-cta-content">
+
+            <div>
+                <span class="section-label">YOUR NEXT CHAPTER</span>
+
+                <h2>Discover Your Next Exceptional Address</h2>
+
+                <p>
+                    Explore the collection or arrange a conversation
+                    with the Velora Estates team.
+                </p>
+            </div>
+
+            <div class="destination-cta-actions">
+
+                <a href="appointments.html" class="destination-primary-btn">
+                    Arrange a Viewing
+                </a>
+
+                <a href="contact.html" class="destination-outline-btn">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DISCLAIMER -->
+    <div class="destination-disclaimer">
+        <div class="container">
+            <p>
+                Property listings, photographs, prices, descriptions and
+                availability displayed on this website are
+                illustrative and should be verified via customer support.
+            </p>
+        </div>
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    <span class="logo-main">VELORA</span>
+                    <span class="logo-sub">ESTATES</span>
+                </a>
+
+                <p>
+                    Discover exceptional properties and distinctive
+                    residential destinations across the United States.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <a href="properties.html">Properties</a>
+                <a href="locations.html">Locations</a>
+                <a href="development.html">Developments</a>
+                <a href="about.html">About Us</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Destinations</h4>
+
+                <a href="location-details.html?location=Scottsdale">Scottsdale</a>
+                <a href="location-details.html?location=Hawaii">Hawaii</a>
+                <a href="location-details.html?location=Colorado">Colorado</a>
+                <a href="location-details.html?location=Texas">Texas</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Get In Touch</h4>
+
+                <a href="contact.html">Contact</a>
+                <a href="appointments.html">Arrange a Viewing</a>
+
+                <a href="mailto:info@veloraestates.com">
+                    info@veloraestates.com
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <div class="container">
+                <p>
+                    © 2026 Velora Estates. All rights reserved.
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/properties-data.js"></script>
+    <script src="js/location-details.js"></script>
+
+</body>
+
+</html>

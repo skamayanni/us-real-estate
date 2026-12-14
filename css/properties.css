@@ -1,841 +1,877 @@
 /* =========================================
    VELORA ESTATES
-   PROPERTY CATALOGUE
+   AMERICAN PROPERTY CATALOGUE
+   PREMIUM USA EDITION
 ========================================= */
 
 
-/* HERO */
+/* =========================================
+   PAGE HERO
+========================================= */
 
 .properties-hero {
-
-    min-height: 400px;
-
+    min-height: 430px;
     position: relative;
-
     display: flex;
-
     align-items: center;
-
     background:
         url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1800')
         center/cover no-repeat;
-
 }
-
 
 .properties-hero-overlay {
-
     position: absolute;
-
     inset: 0;
-
     background: rgba(16, 35, 28, .78);
-
 }
-
 
 .properties-hero-content {
-
     position: relative;
-
     z-index: 2;
-
     color: white;
-
 }
-
 
 .properties-hero h1 {
-
     font-family: var(--heading-font);
-
-    font-size: clamp(40px, 5vw, 62px);
-
+    font-size: clamp(40px, 5vw, 65px);
     line-height: 1.15;
-
     font-weight: 500;
-
     margin: 18px 0;
-
 }
-
 
 .properties-hero h1 em {
-
     color: var(--gold-light);
-
 }
-
 
 .properties-hero p {
-
-    max-width: 550px;
-
+    max-width: 570px;
     color: #e1e5e1;
-
     font-size: 14px;
-
+    line-height: 1.9;
 }
-
 
 .breadcrumb {
-
     display: flex;
-
     align-items: center;
-
     gap: 12px;
-
     margin-top: 25px;
-
     font-size: 11px;
-
     color: #d5dcd7;
-
 }
 
+.breadcrumb a {
+    color: white;
+}
 
 .breadcrumb i {
-
     font-size: 8px;
-
     color: var(--gold);
-
 }
 
 
+/* =========================================
+   SCOTTSDALE SIGNATURE COLLECTION
+========================================= */
 
-/* CATALOGUE */
+.scottsdale-feature {
+    padding: 85px 0;
+    background: #f0efe9;
+    overflow: hidden;
+}
+
+.scottsdale-feature-content {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.scottsdale-feature-text {
+    padding: 20px 0;
+}
+
+.scottsdale-feature-text .section-label {
+    color: var(--gold);
+    letter-spacing: 2px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.scottsdale-feature-text h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(34px, 4vw, 49px);
+    line-height: 1.2;
+    font-weight: 500;
+    margin: 20px 0;
+    color: var(--primary);
+}
+
+.scottsdale-feature-text h2 em {
+    color: var(--gold);
+}
+
+.scottsdale-feature-text p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+    max-width: 480px;
+}
+
+.scottsdale-feature-text .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.scottsdale-feature-image {
+    position: relative;
+    height: 430px;
+    overflow: hidden;
+    background: #ddd;
+}
+
+.scottsdale-feature-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.scottsdale-feature-image:hover img {
+    transform: scale(1.05);
+}
+
+.scottsdale-image-label {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 65px 30px 28px;
+    color: white;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, .8),
+        transparent
+    );
+}
+
+.scottsdale-image-label span {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--gold-light);
+}
+
+.scottsdale-image-label h3 {
+    font-family: var(--heading-font);
+    font-size: 37px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    margin: 8px 0;
+}
+
+.scottsdale-image-label p {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #eee;
+}
+
+
+/* =========================================
+   CATALOGUE SECTION
+========================================= */
 
 .catalogue-section {
-
     padding: 90px 0;
-
 }
-
 
 .catalogue-intro {
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: flex-end;
-
     gap: 30px;
-
     margin-bottom: 35px;
-
 }
-
 
 .catalogue-intro h2 {
-
     font-family: var(--heading-font);
-
     font-size: 40px;
-
     font-weight: 500;
-
     margin-top: 10px;
-
 }
-
 
 .catalogue-intro h2 em {
-
     color: var(--gold);
-
 }
-
 
 .catalogue-intro p {
-
-    max-width: 370px;
-
+    max-width: 390px;
     font-size: 13px;
-
     color: var(--muted);
-
+    line-height: 1.8;
 }
 
 
-
-/* SEARCH */
+/* =========================================
+   PROPERTY SEARCH
+========================================= */
 
 .catalogue-search {
-
     display: flex;
-
     background: white;
-
     border: 1px solid var(--border);
-
     padding: 10px;
-
     margin-bottom: 30px;
-
-    box-shadow: 0 5px 25px rgba(0,0,0,.04);
-
+    box-shadow: 0 5px 25px rgba(0, 0, 0, .04);
 }
-
 
 .catalogue-search-field {
-
     flex: 1;
-
     display: flex;
-
     align-items: center;
-
     gap: 15px;
-
     padding: 0 20px;
-
 }
-
 
 .catalogue-search-field i {
-
     color: var(--gold);
-
 }
-
 
 .catalogue-search-field input {
-
     width: 100%;
-
     height: 48px;
-
     border: none;
-
     outline: none;
-
     font-size: 13px;
-
     color: var(--primary);
-
+    background: transparent;
 }
 
+.catalogue-search-field input::placeholder {
+    color: #999;
+}
 
 .catalogue-search > button {
-
     background: var(--primary);
-
     color: white;
-
     border: none;
-
     padding: 0 30px;
-
     font-size: 12px;
-
     font-weight: 600;
-
+    cursor: pointer;
     transition: .3s;
-
 }
-
 
 .catalogue-search > button:hover {
-
     background: var(--gold);
-
 }
 
 
-
-/* CATEGORY TABS */
+/* =========================================
+   CATEGORY TABS
+========================================= */
 
 .category-tabs {
-
     display: flex;
-
     gap: 12px;
-
     overflow-x: auto;
-
     padding-bottom: 20px;
-
     margin-bottom: 25px;
-
+    scrollbar-width: thin;
+    scrollbar-color: var(--gold) #eee;
 }
-
 
 .category-tab {
-
     border: 1px solid var(--border);
-
     background: white;
-
     padding: 12px 20px;
-
     white-space: nowrap;
-
     font-size: 11px;
-
     color: var(--muted);
-
+    cursor: pointer;
     transition: .3s;
-
 }
-
 
 .category-tab:hover,
 .category-tab.active {
-
     background: var(--primary);
-
     border-color: var(--primary);
-
     color: white;
-
 }
 
 
-
-/* MAIN LAYOUT */
+/* =========================================
+   MAIN CATALOGUE LAYOUT
+========================================= */
 
 .catalogue-layout {
-
     display: grid;
-
     grid-template-columns: 255px 1fr;
-
     gap: 35px;
-
     align-items: start;
-
 }
 
 
-
-/* FILTER SIDEBAR */
+/* =========================================
+   FILTER SIDEBAR
+========================================= */
 
 .filter-sidebar {
-
     background: white;
-
     border: 1px solid var(--border);
-
     padding: 25px;
-
 }
-
 
 .filter-heading {
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: center;
-
     border-bottom: 1px solid var(--border);
-
     padding-bottom: 20px;
-
 }
-
 
 .filter-heading h3 {
-
     font-family: var(--heading-font);
-
     font-size: 20px;
-
     font-weight: 500;
-
 }
-
 
 .filter-heading button {
-
     background: none;
-
     border: none;
-
     color: var(--gold);
-
     font-size: 11px;
-
     font-weight: 600;
-
+    cursor: pointer;
 }
-
 
 .filter-group {
-
     padding: 22px 0;
-
     border-bottom: 1px solid var(--border);
-
 }
-
 
 .filter-group h4 {
-
     font-size: 12px;
-
     margin-bottom: 12px;
-
+    color: var(--primary);
 }
 
+.filter-group h4 i {
+    color: var(--gold);
+    margin-right: 6px;
+}
 
 .filter-group select {
-
     width: 100%;
-
     padding: 12px;
-
     border: 1px solid var(--border);
-
     outline: none;
-
     background: white;
-
     color: var(--muted);
-
     font-size: 11px;
-
+    cursor: pointer;
+    transition: .3s;
 }
 
+.filter-group select:focus {
+    border-color: var(--gold);
+}
+
+.filter-group select optgroup {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.filter-group select option {
+    padding: 8px;
+}
 
 .apply-filter-btn {
-
     width: 100%;
-
     padding: 15px;
-
     background: var(--primary);
-
     border: none;
-
     color: white;
-
     margin-top: 22px;
-
     font-size: 12px;
-
     font-weight: 600;
-
+    cursor: pointer;
     transition: .3s;
-
 }
-
 
 .apply-filter-btn:hover {
-
     background: var(--gold);
-
 }
 
 
-
-/* RESULTS TOOLBAR */
+/* =========================================
+   RESULTS TOOLBAR
+========================================= */
 
 .results-toolbar {
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: center;
-
     margin-bottom: 25px;
-
     gap: 20px;
-
 }
-
 
 .results-toolbar h3 {
-
     font-family: var(--heading-font);
-
     font-size: 23px;
-
     font-weight: 500;
-
 }
-
 
 .results-toolbar p {
-
     color: var(--muted);
-
     font-size: 11px;
-
+    margin-top: 5px;
 }
-
 
 .sort-container {
-
     display: flex;
-
     align-items: center;
-
     gap: 10px;
-
 }
-
 
 .sort-container label {
-
     font-size: 11px;
-
     color: var(--muted);
-
 }
-
 
 .sort-container select {
-
     border: 1px solid var(--border);
-
     background: white;
-
     padding: 11px;
-
     font-size: 11px;
-
     outline: none;
-
+    cursor: pointer;
 }
 
 
-
-/* PROPERTY GRID */
+/* =========================================
+   PROPERTY GRID
+========================================= */
 
 .catalogue-grid {
-
     display: grid;
-
-    grid-template-columns: repeat(2, 1fr);
-
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
-
 }
-
 
 .catalogue-grid .property-card {
-
     min-width: 0;
-
+    background: white;
+    border: 1px solid var(--border);
+    transition: transform .3s, box-shadow .3s;
 }
 
+.catalogue-grid .property-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .09);
+}
 
 .catalogue-grid .property-image {
-
-    height: 235px;
-
+    height: 245px;
+    position: relative;
+    overflow: hidden;
 }
 
+.catalogue-grid .property-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.catalogue-grid .property-card:hover .property-image img {
+    transform: scale(1.04);
+}
 
 .catalogue-grid .property-info {
-
     padding: 20px;
-
 }
-
 
 .catalogue-grid .property-info h3 {
-
+    font-family: var(--heading-font);
     font-size: 19px;
-
+    font-weight: 500;
+    margin: 10px 0;
+    color: var(--primary);
 }
 
+.catalogue-grid .property-location {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.catalogue-grid .property-location i {
+    color: var(--gold);
+    margin-right: 4px;
+}
+
+.catalogue-grid .property-type {
+    color: var(--gold);
+    font-size: 10px;
+    margin-bottom: 15px;
+}
 
 .catalogue-grid .property-features {
-
+    display: flex;
+    flex-wrap: wrap;
     gap: 12px;
-
+    color: var(--muted);
+    font-size: 10px;
+    padding: 13px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
 }
 
+.catalogue-grid .property-features span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.catalogue-grid .property-features i {
+    color: var(--gold);
+}
 
 .catalogue-grid .property-bottom {
-
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
     flex-wrap: wrap;
+    margin-top: 15px;
+}
 
+.catalogue-grid .property-bottom h4 {
+    color: var(--primary);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.catalogue-grid .property-bottom a {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.catalogue-grid .property-bottom a i {
+    margin-left: 5px;
 }
 
 
-
-/* STATUS BADGES */
+/* =========================================
+   PROPERTY STATUS BADGES
+========================================= */
 
 .property-status {
-
     position: absolute;
-
     top: 18px;
-
     left: 18px;
-
     z-index: 2;
-
-    background: var(--primary);
-
+    background: #27734e;
     color: white;
-
     font-size: 9px;
-
     letter-spacing: 1px;
-
-    padding: 7px 12px;
-
+    padding: 8px 12px;
+    font-weight: 700;
 }
 
-
-.property-status.under-offer {
-
-    background: #b28a42;
-
+.property-status.under-contract {
+    background: #b87928;
 }
-
 
 .property-status.sold {
-
-    background: #777;
-
+    background: #a63e3e;
 }
 
 
+/* =========================================
+   FAVOURITE BUTTON
+========================================= */
 
-/* NO RESULTS */
+.catalogue-grid .favorite-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 37px;
+    height: 37px;
+    border-radius: 50%;
+    border: none;
+    background: white;
+    color: var(--primary);
+    cursor: pointer;
+    z-index: 3;
+    transition: .3s;
+}
+
+.catalogue-grid .favorite-btn:hover,
+.catalogue-grid .favorite-btn.active {
+    background: var(--gold);
+    color: white;
+}
+
+
+/* =========================================
+   NO RESULTS
+========================================= */
 
 .no-properties {
-
     text-align: center;
-
     background: white;
-
     padding: 70px 25px;
-
     border: 1px solid var(--border);
-
 }
-
 
 .no-properties i {
-
     font-size: 40px;
-
     color: var(--gold);
-
     margin-bottom: 20px;
-
 }
-
 
 .no-properties h3 {
-
     font-family: var(--heading-font);
-
     font-size: 25px;
-
     font-weight: 500;
-
 }
-
 
 .no-properties p {
-
     font-size: 12px;
-
     color: var(--muted);
-
     margin: 12px 0 25px;
-
+    line-height: 1.8;
 }
-
 
 .no-properties button {
-
     background: var(--primary);
-
     color: white;
-
     padding: 13px 25px;
-
     border: none;
-
     font-size: 11px;
+    cursor: pointer;
+}
 
+.no-properties button:hover {
+    background: var(--gold);
 }
 
 
+/* =========================================
+   DEMONSTRATION DISCLAIMER
+========================================= */
 
-/* ENQUIRY BANNER */
+.section-disclaimer {
+    margin-top: 30px;
+    padding: 17px 20px;
+    background: #f5f4ef;
+    border-left: 3px solid var(--gold);
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.section-disclaimer i {
+    color: var(--gold);
+    margin-right: 7px;
+}
+
+
+/* =========================================
+   ENQUIRY BANNER
+========================================= */
 
 .property-enquiry-banner {
-
     background: #f0efe9;
-
     padding: 80px 0;
-
 }
-
 
 .enquiry-banner-content {
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: center;
-
     gap: 30px;
-
 }
-
 
 .enquiry-banner-content h2 {
-
     font-family: var(--heading-font);
-
     font-size: clamp(30px, 4vw, 43px);
-
     font-weight: 500;
-
     margin: 12px 0;
-
 }
-
 
 .enquiry-banner-content h2 em {
-
     color: var(--gold);
-
 }
-
 
 .enquiry-banner-content p {
-
     max-width: 550px;
-
     color: var(--muted);
-
     font-size: 13px;
-
+    line-height: 1.8;
 }
 
 
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
 
-/* RESPONSIVE */
-
-@media(max-width: 1000px) {
+@media (max-width: 1100px) {
 
     .catalogue-layout {
-
-        grid-template-columns: 220px 1fr;
-
-        gap: 20px;
-
+        grid-template-columns: 230px 1fr;
+        gap: 22px;
     }
 
     .catalogue-grid {
-
         grid-template-columns: 1fr;
+    }
 
+    .scottsdale-feature-content {
+        gap: 35px;
     }
 
 }
 
 
-@media(max-width: 768px) {
+@media (max-width: 768px) {
 
     .properties-hero {
-
         min-height: 380px;
-
     }
 
     .catalogue-intro {
-
         flex-direction: column;
-
         align-items: flex-start;
-
     }
 
     .catalogue-layout {
-
         grid-template-columns: 1fr;
-
     }
 
     .filter-sidebar {
-
         width: 100%;
-
     }
 
     .catalogue-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 
-        grid-template-columns: repeat(2, 1fr);
+    .scottsdale-feature {
+        padding: 60px 0;
+    }
 
+    .scottsdale-feature-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .scottsdale-feature-image {
+        height: 380px;
     }
 
     .enquiry-banner-content {
-
         flex-direction: column;
-
         align-items: flex-start;
-
     }
 
 }
 
 
-@media(max-width: 550px) {
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 550px) {
 
     .catalogue-section {
-
         padding: 65px 0;
+    }
 
+    .catalogue-intro h2 {
+        font-size: 33px;
     }
 
     .catalogue-search {
-
         flex-direction: column;
-
         gap: 10px;
+    }
 
+    .catalogue-search-field {
+        padding: 0 10px;
     }
 
     .catalogue-search > button {
-
         min-height: 48px;
-
     }
 
     .catalogue-grid {
-
         grid-template-columns: 1fr;
+    }
 
+    .catalogue-grid .property-image {
+        height: 240px;
     }
 
     .results-toolbar {
-
         flex-direction: column;
-
         align-items: flex-start;
-
     }
 
     .sort-container {
-
         width: 100%;
-
         justify-content: space-between;
-
     }
 
     .sort-container select {
-
         flex: 1;
+    }
 
+    .scottsdale-feature-image {
+        height: 280px;
+    }
+
+    .scottsdale-image-label h3 {
+        font-size: 29px;
+    }
+
+    .scottsdale-feature-text h2 {
+        font-size: 35px;
+    }
+
+    .enquiry-banner-content {
+        align-items: flex-start;
+    }
+
+    .section-disclaimer {
+        font-size: 10px;
+        padding: 13px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .properties-hero h1 {
+        font-size: 36px;
+    }
+
+    .catalogue-grid .property-info {
+        padding: 15px;
+    }
+
+    .catalogue-grid .property-bottom h4 {
+        font-size: 15px;
+    }
+
+    .scottsdale-image-label {
+        padding: 50px 20px 20px;
     }
 
 }

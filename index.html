@@ -5,10 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Velora Estates | Exceptional European Properties</title>
+    <title>Velora Estates | Exceptional American Properties</title>
 
     <meta name="description"
-        content="Discover exceptional residential and investment properties across Europe's most desirable destinations with Velora Estates.">
+        content="Discover exceptional luxury homes, estates, waterfront residences and investment properties across Hawaii, Colorado, Texas, Arizona, California, Florida, Virginia and Tennessee.">
 
     <link rel="stylesheet" href="css/style.css">
 
@@ -23,26 +23,40 @@
 
 </head>
 
-<!--Start of Tawk.to Script-->
+<!-- TAWK.TO CHAT -->
+
 <script type="text/javascript">
     var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+
     (function () {
-        var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+        var s1 = document.createElement("script");
+        var s0 = document.getElementsByTagName("script")[0];
+
         s1.async = true;
         s1.src = 'https://embed.tawk.to/68c6bc223c57f819275d5edd/1j544tq3s';
         s1.charset = 'UTF-8';
         s1.setAttribute('crossorigin', '*');
+
         s0.parentNode.insertBefore(s1, s0);
     })();
 </script>
-<!--End of Tawk.to Script-->
+
+<script>
+    function openTawkChat(event) {
+        event.preventDefault();
+
+        if (window.Tawk_API && typeof window.Tawk_API.maximize === "function") {
+            window.Tawk_API.maximize();
+        }
+    }
+</script>
 
 <body>
 
-    <!-- ANNOUNCEMENT BAR -->
+    <!-- DEMO NOTICE -->
 
     <div class="announcement-bar">
-        Discover exceptional properties across Europe.
+        Discover exceptional properties across the United States.
         <a href="properties.html">Explore our collection <i class="fas fa-arrow-right"></i></a>
     </div>
 
@@ -62,6 +76,7 @@
                 <a href="index.html" class="active">Home</a>
 
                 <!-- PROPERTIES DROPDOWN -->
+
                 <div class="nav-dropdown">
 
                     <a href="properties.html" class="dropdown-trigger">
@@ -72,15 +87,19 @@
 
                         <a href="properties.html">All Properties</a>
 
-                        <a href="properties.html?type=Apartment">Apartments</a>
+                        <a href="properties.html?type=Estate">Luxury Estates</a>
 
-                        <a href="properties.html?type=Villa">Luxury Villas</a>
+                        <a href="properties.html?type=Mansion">Modern Mansions</a>
 
-                        <a href="properties.html?type=House">Houses</a>
+                        <a href="properties.html?type=House">Luxury Houses</a>
 
-                        <a href="properties.html?type=Commercial">Commercial Properties</a>
+                        <a href="properties.html?type=Waterfront">Waterfront Properties</a>
 
-                        <a href="land.html">Land & Plots</a>
+                        <a href="properties.html?type=Beachfront">Beachfront Homes</a>
+
+                        <a href="properties.html?type=Mountain">Mountain Retreats</a>
+
+                        <!-- <a href="land.html">Land & Plots</a> -->
 
                     </div>
 
@@ -88,6 +107,7 @@
 
 
                 <!-- DEVELOPMENT DROPDOWN -->
+
                 <div class="nav-dropdown">
 
                     <a href="development.html" class="dropdown-trigger">
@@ -146,7 +166,7 @@
         <div class="container hero-content">
 
             <div class="hero-label">
-                <span></span> EUROPEAN REAL ESTATE COLLECTION
+                <span></span> THE AMERICAN PROPERTY COLLECTION
             </div>
 
             <h1>
@@ -155,8 +175,8 @@
             </h1>
 
             <p>
-                Exceptional homes, distinguished addresses and
-                remarkable investment opportunities across Europe.
+                Exceptional estates, remarkable architecture and
+                distinguished addresses across America's most desirable destinations.
             </p>
 
             <div class="hero-buttons">
@@ -175,7 +195,7 @@
         </div>
 
 
-        <!-- SEARCH PANEL -->
+        <!-- PROPERTY SEARCH -->
 
         <div class="container search-container">
 
@@ -183,21 +203,27 @@
 
                 <div class="search-field">
 
-                    <label>LOCATION</label>
+                    <label>DESTINATION</label>
 
                     <select id="searchLocation">
 
-                        <option value="">Any Location</option>
+                        <option value="">All Destinations</option>
 
-                        <option value="London">London</option>
-                        <option value="Paris">Paris</option>
-                        <option value="Monaco">Monaco</option>
-                        <option value="Madrid">Madrid</option>
-                        <option value="Barcelona">Barcelona</option>
-                        <option value="Milan">Milan</option>
-                        <option value="Lisbon">Lisbon</option>
-                        <option value="Zurich">Zurich</option>
-                        <option value="Amsterdam">Amsterdam</option>
+                        <option value="Hawaii">Hawaii</option>
+
+                        <option value="Colorado">Colorado</option>
+
+                        <option value="Texas">Texas</option>
+
+                        <option value="Phoenix">Phoenix, Arizona</option>
+
+                        <option value="Los Angeles">Los Angeles, California</option>
+
+                        <option value="Florida">Florida</option>
+
+                        <option value="Virginia">Virginia</option>
+
+                        <option value="Tennessee">Tennessee</option>
 
                     </select>
 
@@ -211,10 +237,21 @@
                     <select id="searchType">
 
                         <option value="">Any Property</option>
-                        <option value="Apartment">Apartment</option>
+
+                        <option value="Estate">Luxury Estate</option>
+
+                        <option value="Mansion">Mansion</option>
+
+                        <option value="House">Luxury House</option>
+
                         <option value="Villa">Villa</option>
-                        <option value="Penthouse">Penthouse</option>
-                        <option value="House">House</option>
+
+                        <option value="Waterfront">Waterfront Property</option>
+
+                        <option value="Beachfront">Beachfront Property</option>
+
+                        <option value="Apartment">Apartment</option>
+
                         <option value="Townhouse">Townhouse</option>
 
                     </select>
@@ -224,16 +261,25 @@
 
                 <div class="search-field">
 
-                    <label>MAXIMUM PRICE</label>
+                    <label>MAXIMUM BUDGET</label>
 
                     <select id="searchPrice">
 
                         <option value="">Any Budget</option>
-                        <option value="250000">€250,000</option>
-                        <option value="500000">€500,000</option>
-                        <option value="1000000">€1,000,000</option>
-                        <option value="2000000">€2,000,000</option>
-                        <option value="5000000">€5,000,000</option>
+
+                        <option value="500000">$500,000</option>
+
+                        <option value="1000000">$1,000,000</option>
+
+                        <option value="2000000">$2,000,000</option>
+
+                        <option value="5000000">$5,000,000</option>
+
+                        <option value="10000000">$10,000,000</option>
+
+                        <option value="25000000">$25,000,000</option>
+
+                        <option value="50000000">$50,000,000</option>
 
                     </select>
 
@@ -264,7 +310,7 @@
             <div class="intro-image">
 
                 <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000"
-                    alt="Contemporary luxury European residence">
+                    alt="Contemporary luxury American residence">
 
                 <div class="image-caption">
                     <span>01 / OUR PHILOSOPHY</span>
@@ -291,10 +337,10 @@
                 </p>
 
                 <p>
-                    Our carefully curated European portfolio brings together
-                    distinguished residences, contemporary apartments,
-                    countryside retreats and exceptional investment
-                    opportunities.
+                    Our American property collection brings together
+                    distinguished estates, contemporary residences,
+                    breathtaking waterfront homes, countryside retreats
+                    and remarkable architectural properties.
                 </p>
 
                 <a href="about.html" class="text-link">
@@ -306,13 +352,13 @@
                 <div class="intro-stats">
 
                     <div>
-                        <h3>08+</h3>
-                        <span>European Markets</span>
+                        <h3>08</h3>
+                        <span>Featured Destinations</span>
                     </div>
 
                     <div>
-                        <h3>150+</h3>
-                        <span>Curated Properties</span>
+                        <h3>USA</h3>
+                        <span>Property Collection</span>
                     </div>
 
                     <div>
@@ -339,9 +385,10 @@
 
                 <div>
 
-                    <span class="section-label">OUR PROPERTY COLLECTION</span>
+                    <span class="section-label">THE VELORA COLLECTION</span>
 
-                    <h2>Exceptional properties.<br>
+                    <h2>
+                        Exceptional properties.<br>
                         <em>Remarkable possibilities.</em>
                     </h2>
 
@@ -365,7 +412,7 @@
                     <div class="property-image">
 
                         <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900"
-                            alt="Modern luxury residence">
+                            alt="Modern luxury estate">
 
                         <span class="property-badge">FEATURED</span>
 
@@ -379,26 +426,26 @@
 
                         <span class="property-location">
                             <i class="fas fa-location-dot"></i>
-                            London, United Kingdom
+                            Maui, Hawaii
                         </span>
 
-                        <h3>Contemporary Kensington Residence</h3>
+                        <h3>Oceanview Contemporary Estate</h3>
 
-                        <p class="property-type">Luxury Apartment</p>
+                        <p class="property-type">Luxury Estate</p>
 
                         <div class="property-features">
 
-                            <span><i class="fas fa-bed"></i> 3 Beds</span>
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
 
-                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-bath"></i> 6 Baths</span>
 
-                            <span><i class="fas fa-vector-square"></i> 185 m²</span>
+                            <span><i class="fas fa-vector-square"></i> 5,800 sq ft</span>
 
                         </div>
 
                         <div class="property-bottom">
 
-                            <h4>€1,250,000</h4>
+                            <h4>$8,750,000</h4>
 
                             <a href="property-details.html?id=1">
                                 View Details <i class="fas fa-arrow-right"></i>
@@ -418,7 +465,7 @@
                     <div class="property-image">
 
                         <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=900"
-                            alt="Luxury Mediterranean villa">
+                            alt="Luxury mountain residence">
 
                         <span class="property-badge">EXCLUSIVE</span>
 
@@ -432,26 +479,26 @@
 
                         <span class="property-location">
                             <i class="fas fa-location-dot"></i>
-                            Marbella, Spain
+                            Aspen, Colorado
                         </span>
 
-                        <h3>Mediterranean Hillside Villa</h3>
+                        <h3>Alpine Ridge Mountain Residence</h3>
 
-                        <p class="property-type">Luxury Villa</p>
+                        <p class="property-type">Luxury Mountain Estate</p>
 
                         <div class="property-features">
 
-                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+                            <span><i class="fas fa-bed"></i> 6 Beds</span>
 
-                            <span><i class="fas fa-bath"></i> 4 Baths</span>
+                            <span><i class="fas fa-bath"></i> 7 Baths</span>
 
-                            <span><i class="fas fa-vector-square"></i> 420 m²</span>
+                            <span><i class="fas fa-vector-square"></i> 7,200 sq ft</span>
 
                         </div>
 
                         <div class="property-bottom">
 
-                            <h4>€2,850,000</h4>
+                            <h4>$12,400,000</h4>
 
                             <a href="property-details.html?id=2">
                                 View Details <i class="fas fa-arrow-right"></i>
@@ -471,7 +518,7 @@
                     <div class="property-image">
 
                         <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
-                            alt="Luxury Parisian apartment">
+                            alt="Contemporary luxury residence">
 
                         <span class="property-badge">NEW LISTING</span>
 
@@ -485,26 +532,26 @@
 
                         <span class="property-location">
                             <i class="fas fa-location-dot"></i>
-                            Paris, France
+                            Austin, Texas
                         </span>
 
-                        <h3>Elegant Parisian City Apartment</h3>
+                        <h3>Modern Hill Country Residence</h3>
 
-                        <p class="property-type">Luxury Apartment</p>
+                        <p class="property-type">Contemporary House</p>
 
                         <div class="property-features">
 
-                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
 
-                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-bath"></i> 5 Baths</span>
 
-                            <span><i class="fas fa-vector-square"></i> 145 m²</span>
+                            <span><i class="fas fa-vector-square"></i> 4,900 sq ft</span>
 
                         </div>
 
                         <div class="property-bottom">
 
-                            <h4>€975,000</h4>
+                            <h4>$3,250,000</h4>
 
                             <a href="property-details.html?id=3">
                                 View Details <i class="fas fa-arrow-right"></i>
@@ -516,14 +563,180 @@
 
                 </div>
 
+
+                <!-- PROPERTY 4 -->
+
+                <div class="property-card">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=900"
+                            alt="Luxury desert mansion">
+
+                        <span class="property-badge">FEATURED</span>
+
+                        <button class="favorite-btn" aria-label="Save property">
+                            <i class="far fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            <i class="fas fa-location-dot"></i>
+                            Scottsdale, Arizona
+                        </span>
+
+                        <h3>Sonoran Desert Grand Estate</h3>
+
+                        <p class="property-type">Modern Mansion</p>
+
+                        <div class="property-features">
+
+                            <span><i class="fas fa-bed"></i> 6 Beds</span>
+
+                            <span><i class="fas fa-bath"></i> 8 Baths</span>
+
+                            <span><i class="fas fa-vector-square"></i> 8,100 sq ft</span>
+
+                        </div>
+
+                        <div class="property-bottom">
+
+                            <h4>$6,850,000</h4>
+
+                            <a href="property-details.html?id=4">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROPERTY 5 -->
+
+                <div class="property-card">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900"
+                            alt="California luxury villa">
+
+                        <span class="property-badge">EXCLUSIVE</span>
+
+                        <button class="favorite-btn" aria-label="Save property">
+                            <i class="far fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            <i class="fas fa-location-dot"></i>
+                            Beverly Hills, California
+                        </span>
+
+                        <h3>Beverly Hills Signature Residence</h3>
+
+                        <p class="property-type">Luxury Mansion</p>
+
+                        <div class="property-features">
+
+                            <span><i class="fas fa-bed"></i> 7 Beds</span>
+
+                            <span><i class="fas fa-bath"></i> 9 Baths</span>
+
+                            <span><i class="fas fa-vector-square"></i> 9,400 sq ft</span>
+
+                        </div>
+
+                        <div class="property-bottom">
+
+                            <h4>$18,500,000</h4>
+
+                            <a href="property-details.html?id=5">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROPERTY 6 -->
+
+                <div class="property-card">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=900"
+                            alt="Florida waterfront property">
+
+                        <span class="property-badge">NEW LISTING</span>
+
+                        <button class="favorite-btn" aria-label="Save property">
+                            <i class="far fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            <i class="fas fa-location-dot"></i>
+                            Naples, Florida
+                        </span>
+
+                        <h3>Gulf Coast Waterfront Retreat</h3>
+
+                        <p class="property-type">Waterfront Estate</p>
+
+                        <div class="property-features">
+
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+
+                            <span><i class="fas fa-bath"></i> 6 Baths</span>
+
+                            <span><i class="fas fa-vector-square"></i> 5,600 sq ft</span>
+
+                        </div>
+
+                        <div class="property-bottom">
+
+                            <h4>$7,950,000</h4>
+
+                            <a href="property-details.html?id=6">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
             </div>
+
+
+            <p class="section-disclaimer">
+                property  Prices, details and availability may not be fixed
+                please confim with customer service before making purchase.
+            </p>
 
         </div>
 
     </section>
 
 
-    <!-- LOCATIONS -->
+    <!-- DESTINATIONS -->
 
     <section class="locations-section section-padding">
 
@@ -533,17 +746,19 @@
 
                 <div>
 
-                    <span class="section-label">EXPLORE EUROPE</span>
+                    <span class="section-label">EXPLORE THE UNITED STATES</span>
 
-                    <h2>Find your place<br>
-                        <em>in the world.</em>
+                    <h2>
+                        Eight destinations.<br>
+                        <em>Endless possibilities.</em>
                     </h2>
 
                 </div>
 
                 <p>
-                    From iconic city residences to breathtaking
-                    Mediterranean escapes, explore our selected destinations.
+                    From tropical island residences and coastal estates
+                    to mountain retreats and remarkable city homes,
+                    discover properties across our selected American destinations.
                 </p>
 
             </div>
@@ -551,15 +766,19 @@
 
             <div class="location-grid">
 
-                <a href="properties.html?location=London" class="location-card large-location">
 
-                    <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1000" alt="London skyline">
+                <!-- HAWAII -->
+
+                <a href="properties.html?location=Hawaii" class="location-card large-location">
+
+                    <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=1000"
+                        alt="Hawaii tropical coastline">
 
                     <div class="location-overlay">
 
-                        <span>UNITED KINGDOM</span>
+                        <span>THE PACIFIC ISLANDS</span>
 
-                        <h3>London</h3>
+                        <h3>Hawaii</h3>
 
                         <i class="fas fa-arrow-right"></i>
 
@@ -568,15 +787,18 @@
                 </a>
 
 
-                <a href="properties.html?location=Paris" class="location-card">
+                <!-- COLORADO -->
 
-                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900" alt="Paris">
+                <a href="properties.html?location=Colorado" class="location-card">
+
+                    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900"
+                        alt="Colorado mountain landscape">
 
                     <div class="location-overlay">
 
-                        <span>FRANCE</span>
+                        <span>THE MOUNTAIN WEST</span>
 
-                        <h3>Paris</h3>
+                        <h3>Colorado</h3>
 
                         <i class="fas fa-arrow-right"></i>
 
@@ -585,16 +807,18 @@
                 </a>
 
 
-                <a href="properties.html?location=Monaco" class="location-card">
+                <!-- TEXAS -->
 
-                    <img src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?w=900"
-                        alt="Mediterranean coastline">
+                <a href="properties.html?location=Texas" class="location-card">
+
+                    <img src="https://images.unsplash.com/photo-1531218150217-54595bc2b934?w=900"
+                        alt="Texas city skyline">
 
                     <div class="location-overlay">
 
-                        <span>MONACO</span>
+                        <span>THE LONE STAR STATE</span>
 
-                        <h3>Monte Carlo</h3>
+                        <h3>Texas</h3>
 
                         <i class="fas fa-arrow-right"></i>
 
@@ -603,16 +827,18 @@
                 </a>
 
 
-                <a href="properties.html?location=Milan" class="location-card">
+                <!-- PHOENIX -->
 
-                    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900"
-                        alt="Italian architecture">
+                <a href="properties.html?location=Phoenix" class="location-card">
+
+                    <img src="https://images.unsplash.com/photo-1508873699372-7aeab60b44ab?w=900"
+                        alt="Arizona desert landscape">
 
                     <div class="location-overlay">
 
-                        <span>ITALY</span>
+                        <span>ARIZONA</span>
 
-                        <h3>Milan</h3>
+                        <h3>Phoenix</h3>
 
                         <i class="fas fa-arrow-right"></i>
 
@@ -621,21 +847,282 @@
                 </a>
 
 
-                <a href="properties.html?location=Lisbon" class="location-card">
+                <!-- LOS ANGELES -->
 
-                    <img src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=900" alt="Lisbon Portugal">
+                <a href="properties.html?location=Los Angeles" class="location-card">
+
+                    <img src="https://images.unsplash.com/photo-1515896769750-31548aa180ed?w=900"
+                        alt="Los Angeles city view">
 
                     <div class="location-overlay">
 
-                        <span>PORTUGAL</span>
+                        <span>CALIFORNIA</span>
 
-                        <h3>Lisbon</h3>
+                        <h3>Los Angeles</h3>
 
                         <i class="fas fa-arrow-right"></i>
 
                     </div>
 
                 </a>
+
+
+                <!-- FLORIDA -->
+
+                <a href="properties.html?location=Florida" class="location-card">
+
+                    <img src="https://images.unsplash.com/photo-1535498730771-e735b998cd64?w=900"
+                        alt="Florida coastal city">
+
+                    <div class="location-overlay">
+
+                        <span>THE SUNSHINE STATE</span>
+
+                        <h3>Florida</h3>
+
+                        <i class="fas fa-arrow-right"></i>
+
+                    </div>
+
+                </a>
+
+
+                <!-- VIRGINIA -->
+
+                <a href="properties.html?location=Virginia" class="location-card">
+
+                    <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=900"
+                        alt="Virginia countryside landscape">
+
+                    <div class="location-overlay">
+
+                        <span>THE OLD DOMINION</span>
+
+                        <h3>Virginia</h3>
+
+                        <i class="fas fa-arrow-right"></i>
+
+                    </div>
+
+                </a>
+
+
+                <!-- TENNESSEE -->
+
+                <a href="properties.html?location=Tennessee" class="location-card">
+
+                    <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=900"
+                        alt="Tennessee woodland landscape">
+
+                    <div class="location-overlay">
+
+                        <span>THE VOLUNTEER STATE</span>
+
+                        <h3>Tennessee</h3>
+
+                        <i class="fas fa-arrow-right"></i>
+
+                    </div>
+
+                </a>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROPERTY CATEGORIES -->
+
+    <section class="services-section section-padding">
+
+        <div class="container">
+
+            <div class="section-heading centered">
+
+                <span class="section-label">EXPLORE OUR COLLECTION</span>
+
+                <h2>
+                    Find the property<br>
+                    <em>that speaks to you.</em>
+                </h2>
+
+                <p>
+                    Explore a diverse collection of American homes,
+                    architectural residences and exceptional estates.
+                </p>
+
+            </div>
+
+
+            <div class="services-grid">
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+
+                    <h3>Luxury Estates</h3>
+
+                    <p>
+                        Discover impressive private estates,
+                        expansive grounds and distinguished residences
+                        in sought-after American communities.
+                    </p>
+
+                    <a href="properties.html?type=Estate">
+                        Explore estates
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+
+                    <h3>Waterfront Living</h3>
+
+                    <p>
+                        Explore remarkable coastal residences,
+                        beachfront homes and waterfront properties
+                        in beautiful destinations.
+                    </p>
+
+                    <a href="properties.html?type=Waterfront">
+                        Explore waterfront homes
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fas fa-mountain-sun"></i>
+                    </div>
+
+                    <h3>Mountain Retreats</h3>
+
+                    <p>
+                        Discover peaceful mountain residences,
+                        scenic retreats and impressive homes
+                        surrounded by natural landscapes.
+                    </p>
+
+                    <a href="properties.html?type=Mountain">
+                        Explore mountain homes
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECENTLY SOLD / PROPERTY STATUS -->
+
+    <section class="featured-section section-padding">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">PROPERTY STATUS</span>
+
+                    <h2>
+                        Every opportunity.<br>
+                        <em>Clearly presented.</em>
+                    </h2>
+
+                </div>
+
+                <a href="properties.html" class="text-link">
+                    Browse properties
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="services-grid">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fas fa-house-circle-check"></i>
+                    </div>
+
+                    <h3>Available Properties</h3>
+
+                    <p>
+                        Browse properties presented as available
+                        in our collection.
+                    </p>
+
+                    <a href="properties.html?status=Available">
+                        View available properties
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fas fa-file-signature"></i>
+                    </div>
+
+                    <h3>Under Contract</h3>
+
+                    <p>
+                        Explore listings marked as under contract
+                        and understand their displayed status.
+                    </p>
+
+                    <a href="properties.html?status=Under%20Contract">
+                        View properties
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fas fa-house-circle-xmark"></i>
+                    </div>
+
+                    <h3>Recently Sold</h3>
+
+                    <p>
+                        Browse listings marked as sold
+                        in our property catalogue.
+                    </p>
+
+                    <a href="properties.html?status=Sold">
+                        Explore sold listings
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
 
             </div>
 
@@ -654,13 +1141,15 @@
 
                 <span class="section-label">THE VELORA EXPERIENCE</span>
 
-                <h2>A seamless journey<br>
+                <h2>
+                    A seamless journey<br>
                     <em>from discovery to ownership.</em>
                 </h2>
 
                 <p>
-                    Whether you are searching for a new home or exploring
-                    European property opportunities, our team is here to help.
+                    Whether you are exploring a new home,
+                    arranging a property inspection or discussing
+                    a development project, our team is here to help.
                 </p>
 
             </div>
@@ -677,12 +1166,13 @@
                     <h3>Discover Properties</h3>
 
                     <p>
-                        Explore a carefully selected collection of
-                        residential properties across Europe's most
-                        desirable locations.
+                        Explore an extensive collection of
+                        residential properties across eight
+                        selected American destinations.
                     </p>
 
-                    <a href="properties.html">Explore properties
+                    <a href="properties.html">
+                        Explore properties
                         <i class="fas fa-arrow-right"></i>
                     </a>
 
@@ -698,12 +1188,13 @@
                     <h3>Schedule a Viewing</h3>
 
                     <p>
-                        Arrange a private appointment to explore
-                        your preferred property in person or discuss
-                        virtual viewing arrangements.
+                        Arrange a property viewing or discuss
+                        virtual inspection arrangements with
+                        our property consultation team.
                     </p>
 
-                    <a href="appointments.html">Book an appointment
+                    <a href="appointments.html">
+                        Book an appointment
                         <i class="fas fa-arrow-right"></i>
                     </a>
 
@@ -716,15 +1207,16 @@
                         <i class="fas fa-handshake"></i>
                     </div>
 
-                    <h3>Purchase Assistance</h3>
+                    <h3>Property Assistance</h3>
 
                     <p>
-                        Our property consultants can guide you through
-                        enquiries, negotiations and the property
-                        acquisition process.
+                        Contact our team to discuss property
+                        enquiries, development opportunities
+                        and your preferred destinations.
                     </p>
 
-                    <a href="contact.html">Speak to our team
+                    <a href="#" onclick="openTawkChat(event)">
+                        Speak to our team
                         <i class="fas fa-arrow-right"></i>
                     </a>
 
@@ -751,13 +1243,17 @@
             </h2>
 
             <p>
-                Let our property specialists help you find a home
-                that meets your expectations.
+                Explore exceptional American properties
+                and let Velora Estates help you discover
+                a place that feels like home.
             </p>
 
-            <a href="contact.html" class="btn btn-primary">
+            <a href="#" class="btn btn-primary" onclick="openTawkChat(event)">
+
                 Speak to a Property Consultant
+
                 <i class="fas fa-arrow-right"></i>
+
             </a>
 
         </div>
@@ -771,6 +1267,7 @@
 
         <div class="container footer-grid">
 
+
             <div class="footer-brand">
 
                 <a href="index.html" class="logo">
@@ -778,18 +1275,24 @@
                 </a>
 
                 <p>
-                    Exceptional properties.
+                    Exceptional American properties.
                     Distinguished addresses.
                     A more remarkable way to live.
                 </p>
 
                 <div class="social-links">
 
-                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
 
-                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
 
-                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
 
                 </div>
 
@@ -802,7 +1305,9 @@
 
                 <a href="properties.html">All Properties</a>
 
-                <a href="locations.html">Our Locations</a>
+                <a href="locations.html">Our Destinations</a>
+
+                <!-- <a href="land.html">Land & Plots</a> -->
 
                 <a href="about.html">About Velora</a>
 
@@ -815,11 +1320,11 @@
 
                 <h4>Our Services</h4>
 
-                <a href="properties.html">Residential Sales</a>
+                <a href="properties.html">Residential Properties</a>
 
                 <a href="contact.html">Property Enquiries</a>
 
-                <a href="contact.html">Purchase Assistance</a>
+                <a href="development.html">Property Development</a>
 
                 <a href="contact.html">Property Consultation</a>
 
@@ -828,17 +1333,26 @@
 
             <div class="footer-column">
 
-                <h4>Get in Touch</h4>
+                <h4>Our Destinations</h4>
 
-                <p>European Property Enquiries</p>
+                <a href="properties.html?location=Hawaii">Hawaii</a>
 
-                <a href="mailto:info@veloraestates.com">
-                    info@veloraestates.com
-                </a>
+                <a href="properties.html?location=Colorado">Colorado</a>
 
-                <a href="contact.html">Contact Our Team</a>
+                <a href="properties.html?location=Texas">Texas</a>
+
+                <a href="properties.html?location=Phoenix">Phoenix, Arizona</a>
+
+                <a href="properties.html?location=Los Angeles">Los Angeles</a>
+
+                <a href="properties.html?location=Florida">Florida</a>
+
+                <a href="properties.html?location=Virginia">Virginia</a>
+
+                <a href="properties.html?location=Tennessee">Tennessee</a>
 
             </div>
+
 
         </div>
 

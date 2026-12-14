@@ -5,7 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Locations & Destinations | Velora Estates</title>
+    <title>Our Locations | Velora Estates</title>
+
+    <meta name="description"
+        content="Explore exceptional homes and luxury estates across Hawaii, Colorado, Texas, Arizona, California, Florida, Virginia and Tennessee.">
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/locations.css">
@@ -17,28 +20,43 @@
         href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 </head>
 
-<!--Start of Tawk.to Script-->
-<script type="text/javascript">
-    var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
-    (function () {
-        var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
-        s1.async = true;
-        s1.src = 'https://embed.tawk.to/68c6bc223c57f819275d5edd/1j544tq3s';
-        s1.charset = 'UTF-8';
-        s1.setAttribute('crossorigin', '*');
-        s0.parentNode.insertBefore(s1, s0);
-    })();
-</script>
-<!--End of Tawk.to Script-->
-
 <body>
+
+    <!-- TAWK CHAT -->
+
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+
+        (function () {
+            var s1 = document.createElement("script");
+            var s0 = document.getElementsByTagName("script")[0];
+
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/68c6bc223c57f819275d5edd/1j544tq3s';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+
 
     <!-- ANNOUNCEMENT BAR -->
 
     <div class="announcement-bar">
-        Discover exceptional property opportunities with Velora Estates.
+
+        Discover exceptional properties across America's most desirable destinations.
+
+        <a href="properties.html">
+            Explore our collection
+            <i class="fas fa-arrow-right"></i>
+        </a>
+
     </div>
 
 
@@ -52,28 +70,77 @@
                 VELORA<span>ESTATES</span>
             </a>
 
-            <nav class="main-nav">
+
+            <nav class="main-nav" id="mainNav">
 
                 <a href="index.html">Home</a>
-                <a href="properties.html">Properties</a>
-                <a href="land.html">Land & Plots</a>
-                <a href="development.html">Development</a>
+
+                <div class="nav-dropdown">
+
+                    <a href="properties.html" class="dropdown-trigger">
+                        Properties
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+
+                    <div class="dropdown-menu">
+
+                        <a href="properties.html">All Properties</a>
+                        <a href="properties.html?type=Estate">Luxury Estates</a>
+                        <a href="properties.html?type=Mansion">Mansions</a>
+                        <a href="properties.html?type=Villa">Luxury Villas</a>
+                        <!-- <a href="land.html">Land & Plots</a> -->
+
+                    </div>
+
+                </div>
+
+
+                <div class="nav-dropdown">
+
+                    <a href="development.html" class="dropdown-trigger">
+                        Development
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+
+                    <div class="dropdown-menu">
+
+                        <a href="development.html">Development Overview</a>
+                        <a href="development.html#construction">Construction</a>
+                        <a href="development.html#architecture">Architecture</a>
+
+                    </div>
+
+                </div>
+
+
                 <a href="locations.html" class="active">Locations</a>
-                <a href="about.html">About</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="contact.html">Contact</a>
 
             </nav>
 
+
             <div class="nav-actions">
 
-                <a href="contact.html" class="btn btn-primary">
-                    Contact Us
+                <a href="appointments.html" class="nav-appointment">
+                    Schedule a Consultation
                 </a>
+
+                <button class="mobile-menu" id="mobileMenu"
+                    aria-label="Open menu">
+
+                    <i class="fas fa-bars"></i>
+
+                </button>
 
             </div>
 
         </div>
 
     </header>
+
 
 
     <!-- HERO -->
@@ -85,27 +152,38 @@
         <div class="container locations-hero-content">
 
             <span class="section-label">
-                EXPLORE OUR DESTINATIONS
+                THE VELORA AMERICAN COLLECTION
             </span>
 
             <h1>
-                Exceptional Properties.<br>
-                <span>Remarkable Locations.</span>
+                Exceptional Homes.<br>
+                <span>Extraordinary Destinations.</span>
             </h1>
 
             <p>
-                Discover distinctive destinations, explore desirable
-                neighbourhoods and find the right setting for your
-                next property opportunity.
+                From spectacular coastal estates and desert residences
+                to mountain retreats and distinguished city homes,
+                discover exceptional property opportunities across
+                America's most desirable locations.
             </p>
 
-            <a href="#locations-directory" class="btn btn-primary">
-                Explore Locations
-            </a>
+            <div class="locations-hero-buttons">
+
+                <a href="#locations-directory" class="btn btn-primary">
+                    Explore Our Locations
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="properties.html" class="btn btn-outline-light">
+                    Browse Properties
+                </a>
+
+            </div>
 
         </div>
 
     </section>
+
 
 
     <!-- INTRODUCTION -->
@@ -117,27 +195,31 @@
             <div>
 
                 <span class="section-label">
-                    THE RIGHT LOCATION
+                    DISTINCTIVE AMERICAN DESTINATIONS
                 </span>
 
                 <h2>
-                    Where You Choose<br>
-                    to Be Matters.
+                    Find Your Place<br>
+                    in <em>Exceptional Surroundings.</em>
                 </h2>
 
             </div>
 
+
             <div>
 
                 <p>
-                    A property's location shapes more than its surroundings.
-                    It influences lifestyle, accessibility, convenience and
-                    the character of the investment.
+                    Every destination offers a different way of living.
+                    From the relaxed coastal atmosphere of Hawaii and
+                    Florida to the architectural distinction of
+                    California and the desert elegance of Arizona,
+                    our collection spans a variety of remarkable settings.
                 </p>
 
                 <p>
-                    Explore our destination directory to discover locations
-                    and the property opportunities associated with them.
+                    Explore our featured locations, discover their
+                    neighbourhoods and browse the properties available
+                    within each destination.
                 </p>
 
             </div>
@@ -147,25 +229,103 @@
     </section>
 
 
+
+    <!-- SCOTTSDALE FEATURE -->
+
+    <section class="scottsdale-location-section">
+
+        <div class="container">
+
+            <div class="scottsdale-location-card">
+
+                <div class="scottsdale-location-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=90"
+                        alt="Luxury contemporary desert residence in Scottsdale">
+
+                    <span class="scottsdale-image-label">
+                        FEATURED DESTINATION
+                    </span>
+
+                </div>
+
+
+                <div class="scottsdale-location-content">
+
+                    <span class="section-label">
+                        ARIZONA · SIGNATURE COLLECTION
+                    </span>
+
+                    <h2>
+                        Discover <em>Scottsdale.</em>
+                    </h2>
+
+                    <p>
+                        Explore an exceptional selection of desert-inspired
+                        residences, architectural estates and contemporary
+                        luxury homes in one of Arizona's most distinctive
+                        residential destinations.
+                    </p>
+
+                    <div class="scottsdale-highlights">
+
+                        <span>
+                            <i class="fas fa-house"></i>
+                            Luxury Estates
+                        </span>
+
+                        <span>
+                            <i class="fas fa-mountain-sun"></i>
+                            Desert Living
+                        </span>
+
+                        <span>
+                            <i class="fas fa-golf-ball"></i>
+                            Golf Communities
+                        </span>
+
+                    </div>
+
+                    <a href="properties.html?location=Scottsdale"
+                        class="btn btn-primary">
+
+                        Explore Scottsdale Properties
+                        <i class="fas fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
     <!-- LOCATION DIRECTORY -->
 
-    <section class="locations-directory section-padding" id="locations-directory">
+    <section class="locations-directory section-padding"
+        id="locations-directory">
 
         <div class="container">
 
             <div class="section-heading">
 
                 <span class="section-label">
-                    DISCOVER OUR LOCATIONS
+                    THE VELORA PROPERTY COLLECTION
                 </span>
 
                 <h2>
-                    Explore Destinations
+                    Explore Our <em>Destinations.</em>
                 </h2>
 
                 <p>
-                    Browse selected destinations and discover the character
-                    and opportunities each location offers.
+                    Discover exceptional homes and residential
+                    opportunities across our eight featured
+                    American destinations.
                 </p>
 
             </div>
@@ -175,11 +335,17 @@
 
             <div class="location-search">
 
-                <input type="search" id="locationSearch" placeholder="Search by country, city or destination..."
-                    aria-label="Search locations">
+                <input
+                    type="search"
+                    id="locationSearch"
+                    placeholder="Search states, cities or neighbourhoods..."
+                    aria-label="Search destinations">
 
                 <button type="button" id="locationSearchBtn">
-                    Search Locations
+
+                    <i class="fas fa-search"></i>
+                    Search
+
                 </button>
 
             </div>
@@ -189,24 +355,39 @@
 
             <div class="location-filters">
 
-                <button class="location-filter active" data-filter="all">
+                <button class="location-filter active"
+                    data-filter="all">
+
                     All Destinations
+
                 </button>
 
-                <button class="location-filter" data-filter="coastal">
+                <button class="location-filter"
+                    data-filter="coastal">
+
                     Coastal Living
+
                 </button>
 
-                <button class="location-filter" data-filter="city">
+                <button class="location-filter"
+                    data-filter="city">
+
                     City Living
+
                 </button>
 
-                <button class="location-filter" data-filter="countryside">
-                    Countryside
+                <button class="location-filter"
+                    data-filter="mountain">
+
+                    Mountain & Nature
+
                 </button>
 
-                <button class="location-filter" data-filter="investment">
-                    Investment
+                <button class="location-filter"
+                    data-filter="desert">
+
+                    Desert Living
+
                 </button>
 
             </div>
@@ -221,6 +402,8 @@
             </div>
 
 
+            <!-- EMPTY SEARCH -->
+
             <div class="location-empty" id="locationEmpty">
 
                 <h3>No destinations found</h3>
@@ -230,17 +413,24 @@
                 </p>
 
                 <button id="resetLocations">
-                    View All Locations
+                    View All Destinations
                 </button>
 
             </div>
+
+
+            <p class="locations-disclaimer">
+                Property counts reflect the live
+                catalogue currently displayed on this website.
+            </p>
 
         </div>
 
     </section>
 
 
-    <!-- LOCATION ADVANTAGES -->
+
+    <!-- WHY THESE DESTINATIONS -->
 
     <section class="location-advantages section-padding">
 
@@ -253,12 +443,12 @@
                 </span>
 
                 <h2>
-                    More Than a Destination
+                    More Than a <em>Location.</em>
                 </h2>
 
                 <p>
-                    We encourage a considered approach to discovering
-                    property opportunities.
+                    Discover the different residential settings
+                    represented throughout the Velora collection.
                 </p>
 
             </div>
@@ -270,11 +460,11 @@
 
                     <span class="advantage-number">01</span>
 
-                    <h3>Location Perspective</h3>
+                    <h3>Distinctive Destinations</h3>
 
                     <p>
-                        Understand the character, surroundings and
-                        accessibility of a destination.
+                        Explore coastal communities, desert residences,
+                        mountain retreats and distinguished city addresses.
                     </p>
 
                 </div>
@@ -284,11 +474,12 @@
 
                     <span class="advantage-number">02</span>
 
-                    <h3>Property Opportunities</h3>
+                    <h3>Exceptional Properties</h3>
 
                     <p>
-                        Explore residential properties and available
-                        land associated with selected locations.
+                        Browse an expanding collection of houses,
+                        estates, mansions, villas and other residential
+                        property styles.
                     </p>
 
                 </div>
@@ -298,15 +489,15 @@
 
                     <span class="advantage-number">03</span>
 
-                    <h3>Development Potential</h3>
+                    <h3>Explore With Confidence</h3>
 
                     <p>
-                        Consider how a location may fit into your
-                        future property or development plans.
+                        Review property descriptions, specifications,
+                        locations and listing details
+                        before making an enquiry.
                     </p>
 
                 </div>
-
 
             </div>
 
@@ -315,31 +506,54 @@
     </section>
 
 
+
     <!-- LOCATION ENQUIRY -->
 
-    <section class="location-enquiry section-padding" id="location-enquiry">
+    <section class="location-enquiry section-padding"
+        id="location-enquiry">
 
         <div class="container location-enquiry-grid">
+
 
             <div class="location-enquiry-content">
 
                 <span class="section-label">
-                    FIND YOUR DESTINATION
+                    YOUR NEXT DESTINATION
                 </span>
 
                 <h2>
-                    Looking for Property<br>
+                    Looking for a Home<br>
                     in a Particular Location?
                 </h2>
 
                 <p>
-                    Tell us where you are interested in exploring.
-                    You can also let us know whether you are looking
-                    for a residential property, land or a development
-                    opportunity.
+                    Tell us which destination interests you and
+                    what kind of property you would like to explore.
+                    You can also share your preferred neighbourhood
+                    and additional requirements.
                 </p>
 
+                <div class="enquiry-contact-points">
+
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i>
+                        Eight featured American destinations
+                    </p>
+
+                    <p>
+                        <i class="fas fa-house"></i>
+                        Residential property enquiries
+                    </p>
+
+                    <p>
+                        <i class="fas fa-comments"></i>
+                        Personalised property discussions
+                    </p>
+
+                </div>
+
             </div>
+
 
 
             <div class="location-enquiry-form-card">
@@ -352,7 +566,12 @@
                             Full Name
                         </label>
 
-                        <input type="text" id="locationName" name="name" placeholder="Your full name" required>
+                        <input
+                            type="text"
+                            id="locationName"
+                            name="name"
+                            placeholder="Your full name"
+                            required>
 
                     </div>
 
@@ -363,7 +582,12 @@
                             Email Address
                         </label>
 
-                        <input type="email" id="locationEmail" name="email" placeholder="Your email address" required>
+                        <input
+                            type="email"
+                            id="locationEmail"
+                            name="email"
+                            placeholder="Your email address"
+                            required>
 
                     </div>
 
@@ -374,8 +598,30 @@
                             Preferred Location
                         </label>
 
-                        <input type="text" id="preferredLocation" name="preferredLocation"
-                            placeholder="Enter your preferred destination" required>
+                        <select id="preferredLocation"
+                            name="preferredLocation" required>
+
+                            <option value="">
+                                Select a destination
+                            </option>
+
+                            <option value="Hawaii">Hawaii</option>
+
+                            <option value="Colorado">Colorado</option>
+
+                            <option value="Texas">Texas</option>
+
+                            <option value="Arizona">Arizona</option>
+
+                            <option value="California">California</option>
+
+                            <option value="Florida">Florida</option>
+
+                            <option value="Virginia">Virginia</option>
+
+                            <option value="Tennessee">Tennessee</option>
+
+                        </select>
 
                     </div>
 
@@ -383,33 +629,42 @@
                     <div class="form-group">
 
                         <label for="propertyInterest">
-                            What Are You Looking For?
+                            Property Interest
                         </label>
 
-                        <select id="propertyInterest" name="interest" required>
+                        <select id="propertyInterest"
+                            name="interest" required>
 
                             <option value="">
                                 Select an option
                             </option>
 
-                            <option value="Residential Property">
-                                Residential Property
+                            <option value="Luxury Estate">
+                                Luxury Estate
                             </option>
 
-                            <option value="Luxury Property">
-                                Luxury Property
+                            <option value="Mansion">
+                                Mansion
+                            </option>
+
+                            <option value="Villa">
+                                Villa
+                            </option>
+
+                            <option value="Modern Home">
+                                Modern Home
+                            </option>
+
+                            <option value="Waterfront Property">
+                                Waterfront Property
+                            </option>
+
+                            <option value="Mountain Retreat">
+                                Mountain Retreat
                             </option>
 
                             <option value="Land & Plots">
                                 Land & Plots
-                            </option>
-
-                            <option value="Commercial Property">
-                                Commercial Property
-                            </option>
-
-                            <option value="Development Opportunity">
-                                Development Opportunity
                             </option>
 
                             <option value="General Enquiry">
@@ -427,21 +682,27 @@
                             Additional Information
                         </label>
 
-                        <textarea id="locationMessage" name="message" rows="4"
-                            placeholder="Tell us a little more about what you are looking for..."></textarea>
+                        <textarea
+                            id="locationMessage"
+                            name="message"
+                            rows="4"
+                            placeholder="Tell us more about your preferred property..."></textarea>
 
                     </div>
 
 
                     <button type="submit" class="btn btn-primary">
                         Submit Enquiry
+                        <i class="fas fa-arrow-right"></i>
                     </button>
 
 
                     <p class="form-disclaimer">
-                        Demonstration form. Submissions are stored locally
-                        in this browser and are not sent to Velora Estates.
+                        Live form. Submissions are stored
+                        locally in this browser and are not sent
+                        to Velora Estates.
                     </p>
+
 
                     <div id="locationFormMessage"></div>
 
@@ -452,6 +713,7 @@
         </div>
 
     </section>
+
 
 
     <!-- FINAL CTA -->
@@ -465,23 +727,24 @@
             </span>
 
             <h2>
-                Your Next Opportunity<br>
+                Exceptional Living<br>
                 Begins With the Right Place.
             </h2>
 
             <p>
-                Explore our property collection and discover
-                possibilities across our featured destinations.
+                Explore our American property collection
+                and discover a destination that inspires you.
             </p>
 
             <div class="locations-cta-buttons">
 
                 <a href="properties.html" class="btn btn-primary">
-                    Explore Properties
+                    Browse Properties
+                    <i class="fas fa-arrow-right"></i>
                 </a>
 
-                <a href="land.html" class="btn btn-outline-light">
-                    Explore Land
+                <a href="contact.html" class="btn btn-outline-light">
+                    Contact Our Team
                 </a>
 
             </div>
@@ -491,13 +754,71 @@
     </section>
 
 
+
     <!-- FOOTER -->
 
     <footer class="main-footer">
 
-        <div class="container">
+        <div class="container footer-grid">
 
-            <div class="footer-bottom">
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    VELORA<span>ESTATES</span>
+                </a>
+
+                <p>
+                    Exceptional properties.
+                    Distinguished addresses.
+                    A more remarkable way to live.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <a href="properties.html">All Properties</a>
+                <!-- <a href="land.html">Land & Plots</a> -->
+                <a href="locations.html">Our Locations</a>
+                <a href="about.html">About Velora</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Our Destinations</h4>
+
+                <a href="properties.html?location=Hawaii">Hawaii</a>
+                <a href="properties.html?location=Colorado">Colorado</a>
+                <a href="properties.html?location=Texas">Texas</a>
+                <a href="properties.html?location=Arizona">Arizona</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Get in Touch</h4>
+
+                <a href="contact.html">Contact Our Team</a>
+                <a href="appointments.html">Schedule a Viewing</a>
+
+                <a href="mailto:info@veloraestates.com">
+                    info@veloraestates.com
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <div class="container footer-bottom-content">
 
                 <p>
                     © 2026 Velora Estates. All rights reserved.
@@ -510,7 +831,11 @@
     </footer>
 
 
+
+    <!-- SCRIPTS -->
+
     <script src="js/script.js"></script>
+    <script src="js/properties-data.js"></script>
     <script src="js/locations.js"></script>
 
 </body>

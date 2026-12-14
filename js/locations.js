@@ -1,332 +1,450 @@
-// =====================================
-// VELORA ESTATES
-// LOCATIONS DIRECTORY
-// =====================================
-
+/* =========================================================
+   VELORA ESTATES — USA LOCATION DIRECTORY
+   Demonstration destination information
+========================================================= */
 
 const VELORA_LOCATIONS = [
 
     {
         id: 1,
-        city: "Lisbon",
-        country: "Portugal",
-        category: ["city", "investment"],
-        description:
-            "Discover the character of Portugal's capital, with its historic neighbourhoods, contemporary architecture and distinctive city lifestyle.",
-
-        image:
-            "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=1000&q=85",
-
-        tags: ["City Living", "Residential", "Investment"]
+        state: "Hawaii",
+        name: "Hawaii",
+        category: "coastal",
+        image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=85",
+        description: "Discover exceptional island living, oceanfront estates and beautiful private residences across Hawaii.",
+        cities: ["Honolulu", "Maui", "Kailua-Kona", "Kauai", "Lahaina"],
+        tags: ["Island Living", "Oceanfront", "Luxury Estates"]
     },
-
 
     {
         id: 2,
-        city: "Algarve",
-        country: "Portugal",
-        category: ["coastal", "investment"],
-        description:
-            "Explore a coastal destination known for its beaches, scenic surroundings and relaxed residential atmosphere.",
-
-        image:
-            "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1000&q=85",
-
-        tags: ["Coastal Living", "Luxury", "Land"]
+        state: "Colorado",
+        name: "Colorado",
+        category: "mountain",
+        image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=85",
+        description: "Explore spectacular mountain retreats, contemporary residences and luxury homes surrounded by natural beauty.",
+        cities: ["Aspen", "Boulder", "Denver", "Vail", "Telluride", "Breckenridge", "Colorado Springs"],
+        tags: ["Mountain Retreats", "Scenic Views", "Private Estates"]
     },
-
 
     {
         id: 3,
-        city: "Marbella",
-        country: "Spain",
-        category: ["coastal", "investment"],
-        description:
-            "A Mediterranean destination associated with luxury residences, coastal scenery and an established international lifestyle.",
-
-        image:
-            "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1000&q=85",
-
-        tags: ["Luxury", "Coastal", "Residential"]
+        state: "Texas",
+        name: "Texas",
+        category: "city",
+        image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+        description: "From grand family estates to modern architectural homes, discover outstanding properties throughout Texas.",
+        cities: ["The Woodlands", "Southlake", "Westlake", "Austin", "Dallas", "Houston", "Fort Worth", "Highland Park", "Plano", "Frisco", "San Antonio"],
+        tags: ["Grand Estates", "Modern Homes", "Family Living"]
     },
-
 
     {
         id: 4,
-        city: "London",
-        country: "United Kingdom",
-        category: ["city", "investment"],
-        description:
-            "Explore a globally recognised city offering diverse neighbourhoods, architectural character and varied property styles.",
-
-        image:
-            "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1000&q=85",
-
-        tags: ["City Living", "Residential", "Commercial"]
+        state: "Arizona",
+        name: "Arizona",
+        category: "desert",
+        image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85",
+        description: "Experience remarkable desert architecture, private luxury residences and beautiful properties in Arizona.",
+        cities: ["Scottsdale", "Paradise Valley", "Phoenix", "Carefree"],
+        tags: ["Desert Estates", "Golf Communities", "Contemporary Homes"]
     },
-
 
     {
         id: 5,
-        city: "Dubai",
-        country: "United Arab Emirates",
-        category: ["city", "investment"],
-        description:
-            "Discover an internationally recognised destination featuring contemporary architecture and a wide range of property developments.",
-
-        image:
-            "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=85",
-
-        tags: ["Luxury", "City Living", "Development"]
+        state: "California",
+        name: "California",
+        category: "coastal",
+        image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=85",
+        description: "Discover prestigious California addresses, impressive coastal homes and exceptional contemporary estates.",
+        cities: ["Los Angeles", "Beverly Hills", "Malibu", "Bel Air", "Santa Monica", "Newport Beach"],
+        tags: ["Coastal Living", "Prestigious Addresses", "Modern Architecture"]
     },
-
 
     {
         id: 6,
-        city: "Lake Como",
-        country: "Italy",
-        category: ["countryside", "investment"],
-        description:
-            "Explore an iconic Italian destination characterised by lakeside settings, mountain scenery and distinctive residential properties.",
-
-        image:
-            "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=85",
-
-        tags: ["Countryside", "Luxury", "Residential"]
+        state: "Florida",
+        name: "Florida",
+        category: "coastal",
+        image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85",
+        description: "Explore elegant waterfront homes, tropical estates and beautiful residences across Florida.",
+        cities: ["Miami", "Naples", "Palm Beach", "Boca Raton", "Tampa", "Orlando"],
+        tags: ["Waterfront Homes", "Beachside Living", "Private Estates"]
     },
-
 
     {
         id: 7,
-        city: "Paris",
-        country: "France",
-        category: ["city", "investment"],
-        description:
-            "Experience a destination recognised for its historic architecture, established neighbourhoods and distinctive urban character.",
-
-        image:
-            "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=85",
-
-        tags: ["City Living", "Luxury", "Residential"]
+        state: "Virginia",
+        name: "Virginia",
+        category: "countryside",
+        image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85",
+        description: "Find distinguished residences, peaceful countryside properties and elegant homes in Virginia.",
+        cities: ["McLean", "Great Falls", "Arlington", "Alexandria", "Charlottesville", "Richmond"],
+        tags: ["Country Estates", "Elegant Homes", "Private Living"]
     },
-
 
     {
         id: 8,
-        city: "Tuscany",
-        country: "Italy",
-        category: ["countryside"],
-        description:
-            "Discover countryside settings, traditional architecture and scenic surroundings in one of Italy's best-known regions.",
-
-        image:
-            "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=85",
-
-        tags: ["Countryside", "Land", "Residential"]
+        state: "Tennessee",
+        name: "Tennessee",
+        category: "countryside",
+        image: "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1200&q=85",
+        description: "Explore beautiful estates, spacious family homes and refined countryside living throughout Tennessee.",
+        cities: ["Nashville", "Franklin", "Brentwood", "Chattanooga", "Memphis", "Knoxville"],
+        tags: ["Country Living", "Luxury Homes", "Spacious Estates"]
     }
 
 ];
 
 
-// =====================================
-// ELEMENTS
-// =====================================
+/* =========================================================
+   PROPERTY COUNT
+========================================================= */
+
+function getLocationPropertyCount(state) {
+
+    if (
+        typeof VELORA_PROPERTIES === "undefined" ||
+        !Array.isArray(VELORA_PROPERTIES)
+    ) {
+        return 0;
+    }
+
+    return VELORA_PROPERTIES.filter(property =>
+        String(property.state || "").toLowerCase() ===
+        String(state).toLowerCase()
+    ).length;
+
+}
+
+
+/* =========================================================
+   LOCATION CARD GENERATOR
+========================================================= */
+
+function createLocationCard(location) {
+
+    const propertyCount = getLocationPropertyCount(location.state);
+
+    const destinationUrl =
+        `location-details.html?location=${encodeURIComponent(location.name)}`;
+
+    const cityTags = location.cities
+        .slice(0, 4)
+        .map(city => `<span>${city}</span>`)
+        .join("");
+
+    const extraCities = location.cities.length > 4
+        ? `<span class="more-cities">+${location.cities.length - 4} more</span>`
+        : "";
+
+    return `
+        <article
+            class="location-card"
+            data-destination-url="${destinationUrl}"
+            tabindex="0"
+            role="link"
+            aria-label="Explore ${location.name}"
+        >
+
+            <a
+                href="${destinationUrl}"
+                class="location-card-image"
+                aria-label="Explore properties in ${location.name}"
+            >
+
+                <img
+                    src="${location.image}"
+                    alt="Properties and scenery in ${location.name}"
+                    loading="lazy"
+                >
+
+                <div class="location-image-overlay"></div>
+
+                <span class="location-property-count">
+                    ${propertyCount} Catalogue Listings
+                </span>
+
+                <span class="location-explore">
+                    Explore Location
+                    <i class="fas fa-arrow-right"></i>
+                </span>
+
+            </a>
+
+            <div class="location-card-content">
+
+                <span class="location-card-category">
+                    ${location.category}
+                </span>
+
+                <h3>${location.name}</h3>
+
+                <p>${location.description}</p>
+
+                <div class="location-city-tags">
+                    ${cityTags}
+                    ${extraCities}
+                </div>
+
+                <div class="location-card-footer">
+
+                    <span>
+                        <i class="fas fa-map-marker-alt"></i>
+                        United States
+                    </span>
+
+                    <a href="${destinationUrl}">
+                        View Properties
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+    `;
+
+}
+
+
+/* =========================================================
+   RENDER LOCATIONS
+========================================================= */
 
 const locationsGrid = document.getElementById("locationsGrid");
-
-const locationSearch = document.getElementById("locationSearch");
-
-const locationSearchBtn = document.getElementById("locationSearchBtn");
-
-const locationFilters = document.querySelectorAll(".location-filter");
-
 const locationEmpty = document.getElementById("locationEmpty");
 
-const resetLocations = document.getElementById("resetLocations");
+function renderLocations(locations = VELORA_LOCATIONS) {
+
+    if (!locationsGrid) {
+        console.error("Location grid element #locationsGrid was not found.");
+        return;
+    }
+
+    if (locations.length === 0) {
+
+        locationsGrid.innerHTML = "";
+
+        if (locationEmpty) {
+            locationEmpty.style.display = "block";
+        }
+
+        return;
+    }
+
+    if (locationEmpty) {
+        locationEmpty.style.display = "none";
+    }
+
+    locationsGrid.innerHTML = locations
+        .map(location => createLocationCard(location))
+        .join("");
+
+}
 
 
-// =====================================
-// STATE
-// =====================================
+/* =========================================================
+   MAKE THE ENTIRE CARD CLICKABLE
+========================================================= */
 
-let activeLocationCategory = "all";
+if (locationsGrid) {
+
+    locationsGrid.addEventListener("click", event => {
+
+        const card = event.target.closest(".location-card");
+
+        if (!card) return;
+
+        // Allow normal links to work normally.
+        if (event.target.closest("a")) return;
+
+        const destinationUrl = card.dataset.destinationUrl;
+
+        if (destinationUrl) {
+            window.location.href = destinationUrl;
+        }
+
+    });
+
+    locationsGrid.addEventListener("keydown", event => {
+
+        const card = event.target.closest(".location-card");
+
+        if (!card || event.target.closest("a")) return;
+
+        if (event.key === "Enter" || event.key === " ") {
+
+            event.preventDefault();
+
+            const destinationUrl = card.dataset.destinationUrl;
+
+            if (destinationUrl) {
+                window.location.href = destinationUrl;
+            }
+
+        }
+
+    });
+
+}
 
 
-// =====================================
-// RENDER LOCATIONS
-// =====================================
+/* =========================================================
+   LOCATION SEARCH
+========================================================= */
 
-function renderLocations() {
+const locationSearch = document.getElementById("locationSearch");
+const locationSearchBtn = document.getElementById("locationSearchBtn");
 
-    if (!locationsGrid) return;
+function searchLocations() {
+
+    if (!locationSearch) return;
 
     const searchTerm = locationSearch.value
         .trim()
         .toLowerCase();
 
-
     const filteredLocations = VELORA_LOCATIONS.filter(location => {
 
-        const searchableText = [
-
-            location.city,
-            location.country,
+        const searchableContent = [
+            location.name,
+            location.state,
             location.description,
+            ...location.cities,
             ...location.tags
-
         ].join(" ").toLowerCase();
 
-
-        const matchesSearch =
-            searchableText.includes(searchTerm);
-
-
-        const matchesCategory =
-            activeLocationCategory === "all" ||
-            location.category.includes(activeLocationCategory);
-
-
-        return matchesSearch && matchesCategory;
+        return searchableContent.includes(searchTerm);
 
     });
 
+    applyLocationCategoryToResults(filteredLocations);
 
-    locationsGrid.innerHTML = filteredLocations.map(location => `
+}
 
-        <article class="location-card">
+if (locationSearchBtn) {
+    locationSearchBtn.addEventListener("click", searchLocations);
+}
 
-            <div class="location-card-image">
+if (locationSearch) {
 
-                <img
-                    src="${location.image}"
-                    alt="${location.city}, ${location.country}"
-                    loading="lazy"
-                >
+    locationSearch.addEventListener("input", searchLocations);
 
-                <span class="location-country">
-                    ${location.country}
-                </span>
+    locationSearch.addEventListener("keydown", event => {
 
-            </div>
+        if (event.key === "Enter") {
+            event.preventDefault();
+            searchLocations();
+        }
 
-
-            <div class="location-card-content">
-
-                <h3>${location.city}</h3>
-
-                <p>${location.description}</p>
-
-
-                <div class="location-tags">
-
-                    ${location.tags.map(tag => `
-                        <span class="location-tag">
-                            ${tag}
-                        </span>
-                    `).join("")}
-
-                </div>
-
-
-                <a
-                    href="properties.html?location=${encodeURIComponent(location.city)}"
-                    class="location-card-link"
-                >
-                    Explore Properties →
-                </a>
-
-                <a
-                    href="land.html?location=${encodeURIComponent(location.city)}"
-                    class="location-card-link"
-                >
-                    Explore Land →
-                </a>
-
-            </div>
-
-        </article>
-
-    `).join("");
-
-
-    if (filteredLocations.length === 0) {
-
-        locationEmpty.style.display = "block";
-
-    } else {
-
-        locationEmpty.style.display = "none";
-
-    }
+    });
 
 }
 
 
-// =====================================
-// CATEGORY FILTERS
-// =====================================
+/* =========================================================
+   CATEGORY FILTERS
+========================================================= */
 
-locationFilters.forEach(button => {
+const locationFilterButtons = document.querySelectorAll(".location-filter");
 
-    button.addEventListener("click", function() {
+let activeLocationCategory = "all";
 
-        locationFilters.forEach(filter => {
-            filter.classList.remove("active");
+locationFilterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        locationFilterButtons.forEach(item => {
+            item.classList.remove("active");
         });
 
+        button.classList.add("active");
 
-        this.classList.add("active");
+        activeLocationCategory = button.dataset.filter || "all";
 
-        activeLocationCategory = this.dataset.filter;
-
-        renderLocations();
+        applyLocationFilters();
 
     });
 
 });
 
 
-// =====================================
-// SEARCH
-// =====================================
+/* =========================================================
+   COMBINE SEARCH AND CATEGORY FILTERS
+========================================================= */
 
-if (locationSearch) {
+function applyLocationCategoryToResults(locations) {
 
-    locationSearch.addEventListener("input", renderLocations);
+    const filteredLocations = locations.filter(location => {
+
+        return (
+            activeLocationCategory === "all" ||
+            location.category === activeLocationCategory
+        );
+
+    });
+
+    renderLocations(filteredLocations);
 
 }
 
 
-if (locationSearchBtn) {
+function applyLocationFilters() {
 
-    locationSearchBtn.addEventListener("click", renderLocations);
+    const searchTerm = locationSearch
+        ? locationSearch.value.trim().toLowerCase()
+        : "";
+
+    const filteredLocations = VELORA_LOCATIONS.filter(location => {
+
+        const matchesCategory =
+            activeLocationCategory === "all" ||
+            location.category === activeLocationCategory;
+
+        const searchableContent = [
+            location.name,
+            location.state,
+            location.description,
+            ...location.cities,
+            ...location.tags
+        ].join(" ").toLowerCase();
+
+        const matchesSearch = searchableContent.includes(searchTerm);
+
+        return matchesCategory && matchesSearch;
+
+    });
+
+    renderLocations(filteredLocations);
 
 }
 
 
-// =====================================
-// RESET
-// =====================================
+/* =========================================================
+   RESET LOCATION FILTERS
+========================================================= */
+
+const resetLocations = document.getElementById("resetLocations");
 
 if (resetLocations) {
 
-    resetLocations.addEventListener("click", function() {
+    resetLocations.addEventListener("click", () => {
 
-        locationSearch.value = "";
+        if (locationSearch) {
+            locationSearch.value = "";
+        }
 
         activeLocationCategory = "all";
 
+        locationFilterButtons.forEach(button => {
 
-        locationFilters.forEach(filter => {
-
-            filter.classList.remove("active");
-
-            if (filter.dataset.filter === "all") {
-                filter.classList.add("active");
-            }
+            button.classList.toggle(
+                "active",
+                button.dataset.filter === "all"
+            );
 
         });
-
 
         renderLocations();
 
@@ -335,96 +453,83 @@ if (resetLocations) {
 }
 
 
-// =====================================
-// LOCATION ENQUIRY FORM
-// =====================================
+/* =========================================================
+   LOCATION ENQUIRY FORM
+========================================================= */
 
-const locationEnquiryForm = document.getElementById(
-    "locationEnquiryForm"
-);
-
+const locationEnquiryForm = document.getElementById("locationEnquiryForm");
+const locationFormMessage = document.getElementById("locationFormMessage");
 
 if (locationEnquiryForm) {
 
-    locationEnquiryForm.addEventListener("submit", function(event) {
+    locationEnquiryForm.addEventListener("submit", event => {
 
         event.preventDefault();
 
-
         const formData = new FormData(locationEnquiryForm);
-
 
         const enquiry = {
 
             id: Date.now(),
 
             name: formData.get("name"),
-
             email: formData.get("email"),
-
             preferredLocation: formData.get("preferredLocation"),
-
             interest: formData.get("interest"),
-
             message: formData.get("message"),
 
-            submittedAt: new Date().toISOString()
+            submittedAt: new Date().toISOString(),
+
+            status: "Demo enquiry"
 
         };
 
-
-        const STORAGE_KEY = "velora_location_enquiries";
-
-
-        let enquiries = [];
-
-
         try {
 
-            enquiries = JSON.parse(
-                localStorage.getItem(STORAGE_KEY)
-            ) || [];
+            const existingEnquiries = JSON.parse(
+                localStorage.getItem("velora_location_enquiries") || "[]"
+            );
 
-            if (!Array.isArray(enquiries)) {
-                enquiries = [];
+            existingEnquiries.push(enquiry);
+
+            localStorage.setItem(
+                "velora_location_enquiries",
+                JSON.stringify(existingEnquiries)
+            );
+
+            if (locationFormMessage) {
+
+                locationFormMessage.textContent =
+                    "Thank you. Your demonstration enquiry has been recorded in this browser.";
+
+                locationFormMessage.style.display = "block";
+
             }
+
+            locationEnquiryForm.reset();
 
         } catch (error) {
 
-            enquiries = [];
+            console.error("Unable to save location enquiry:", error);
+
+            if (locationFormMessage) {
+
+                locationFormMessage.textContent =
+                    "We could not save your enquiry. Please try again.";
+
+                locationFormMessage.style.display = "block";
+
+            }
 
         }
-
-
-        enquiries.push(enquiry);
-
-
-        localStorage.setItem(
-            STORAGE_KEY,
-            JSON.stringify(enquiries)
-        );
-
-
-        const message = document.getElementById(
-            "locationFormMessage"
-        );
-
-
-        message.textContent =
-            "Your demonstration enquiry has been saved in this browser. It has not been sent to Velora Estates.";
-
-        message.style.color = "#277443";
-
-
-        locationEnquiryForm.reset();
 
     });
 
 }
 
 
-// =====================================
-// INITIALISE
-// =====================================
+/* =========================================================
+   INITIALISE LOCATION DIRECTORY
+========================================================= */
 
 renderLocations();

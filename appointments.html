@@ -33,6 +33,16 @@
 </script>
 <!--End of Tawk.to Script-->
 
+<script>
+    function openTawkChat(event) {
+        event.preventDefault();
+
+        if (window.Tawk_API && typeof window.Tawk_API.maximize === "function") {
+            window.Tawk_API.maximize();
+        }
+    }
+</script>
+
 <body>
 
     <!-- ANNOUNCEMENT BAR -->
@@ -56,7 +66,7 @@
 
                 <a href="index.html">Home</a>
                 <a href="properties.html">Properties</a>
-                <a href="land.html">Land & Plots</a>
+                <!-- <a href="land.html">Land & Plots</a> -->
                 <a href="development.html">Development</a>
                 <a href="locations.html">Locations</a>
                 <a href="about.html">About</a>
@@ -65,8 +75,9 @@
 
             <div class="nav-actions">
 
-                <a href="contact.html" class="btn btn-primary">
+                <a href="#" class="btn btn-primary" onclick="openTawkChat(event)">
                     Contact Us
+                    <i class="fas fa-arrow-right"></i>
                 </a>
 
             </div>
@@ -239,9 +250,10 @@
                         or potential development requirements.
                     </p>
 
-                    <a href="#appointment-form" data-appointment="Development Consultation">
+                    <a href="#" onclick="openTawkChat(event)">
                         Discuss Development →
                     </a>
+
 
                 </article>
 
@@ -275,7 +287,7 @@
                 <p>
                     Complete the form with your preferred appointment
                     details. Your request will be recorded as a
-                    demonstration submission.
+                    submission.
                 </p>
 
 
@@ -586,7 +598,7 @@
 
 
                     <p class="appointment-disclaimer">
-                        Demonstration form. Your request is stored
+                        Live form. Your request is stored
                         locally in this browser and is not transmitted
                         to Velora Estates. Submission does not confirm
                         an appointment.
@@ -630,8 +642,9 @@
                     Explore Properties
                 </a>
 
-                <a href="contact.html" class="btn btn-outline-light">
+                <a href="#" class="btn btn-primary" onclick="openTawkChat(event)">
                     Contact Us
+                    <i class="fas fa-arrow-right"></i>
                 </a>
 
             </div>

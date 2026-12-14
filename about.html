@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,10 +6,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>About Us | Velora Estates</title>
+    <title>About Velora Estates | Exceptional American Properties</title>
 
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/about.css">
+    <meta name="description"
+        content="Discover Velora Estates, a property brand focused on exceptional residential properties and distinctive destinations across the United States.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,28 +18,49 @@
         href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/about.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 </head>
 
-<!--Start of Tawk.to Script-->
-<script type="text/javascript">
-    var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
-    (function () {
-        var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
-        s1.async = true;
-        s1.src = 'https://embed.tawk.to/68c6bc223c57f819275d5edd/1j544tq3s';
-        s1.charset = 'UTF-8';
-        s1.setAttribute('crossorigin', '*');
-        s0.parentNode.insertBefore(s1, s0);
-    })();
-</script>
-<!--End of Tawk.to Script-->
-
 <body>
+
+    <!-- TAWK.TO CHAT -->
+
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {},
+            Tawk_LoadStart = new Date();
+
+        (function () {
+            var s1 = document.createElement("script"),
+                s0 = document.getElementsByTagName("script")[0];
+
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/68c6bc223c57f819275d5edd/1j544tq3s';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+
+        function openTawkChat(event) {
+            event.preventDefault();
+
+            if (window.Tawk_API &&
+                typeof window.Tawk_API.maximize === "function") {
+                window.Tawk_API.maximize();
+            }
+        }
+    </script>
+
 
     <!-- ANNOUNCEMENT BAR -->
 
     <div class="announcement-bar">
-        Discover exceptional property opportunities with Velora Estates.
+        Discover exceptional properties across the United States.
     </div>
 
 
@@ -55,18 +77,22 @@
             <nav class="main-nav">
 
                 <a href="index.html">Home</a>
+
                 <a href="properties.html">Properties</a>
-                <a href="land.html">Land & Plots</a>
+
                 <a href="development.html">Development</a>
+
                 <a href="locations.html">Locations</a>
+
                 <a href="about.html" class="active">About</a>
 
             </nav>
 
             <div class="nav-actions">
 
-                <a href="contact.html" class="btn btn-primary">
+                <a href="#" class="btn btn-primary" onclick="openTawkChat(event)">
                     Contact Us
+                    <i class="fas fa-arrow-right"></i>
                 </a>
 
             </div>
@@ -87,17 +113,19 @@
             <span class="section-label">THE VELORA ESTATES STORY</span>
 
             <h1>
-                More Than Property.<br>
-                <span>A Vision of Possibility.</span>
+                Exceptional Properties.<br>
+                <span>Distinctive Destinations.</span>
             </h1>
 
             <p>
-                A considered approach to property, land and development,
-                shaped around the places people choose to call their own.
+                Discover a considered approach to residential property,
+                bringing together remarkable homes and desirable locations
+                across the United States.
             </p>
 
             <a href="#our-story" class="btn btn-primary">
                 Discover Our Story
+                <i class="fas fa-arrow-right"></i>
             </a>
 
         </div>
@@ -112,8 +140,11 @@
         <div class="container about-intro-grid">
 
             <div class="about-intro-image">
-                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=90"
-                    alt="Contemporary architectural residence">
+
+                <img
+                    src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=90"
+                    alt="Contemporary luxury American residence">
+
             </div>
 
             <div class="about-intro-content">
@@ -122,26 +153,28 @@
 
                 <h2>
                     A Different Perspective<br>
-                    on Property.
+                    on American Property.
                 </h2>
 
                 <p>
-                    Velora Estates is built around a simple idea: property
-                    decisions deserve thoughtful consideration, attention
-                    to detail and a clear understanding of what matters
-                    to each individual.
+                    Velora Estates is a property brand focused on bringing
+                    together distinctive residential properties and
+                    desirable destinations across the United States.
                 </p>
 
                 <p>
-                    From distinctive residential properties and carefully
-                    selected land opportunities to development concepts,
-                    our approach brings different aspects of the property
-                    journey together.
+                    From impressive desert estates in Arizona to
+                    waterfront residences in Florida, mountain retreats
+                    in Colorado and exceptional homes in Texas, our
+                    collection reflects the diversity of American living.
                 </p>
 
                 <p>
-                    We believe that exceptional property experiences begin
-                    with understanding the vision behind every decision.
+                    We believe that discovering a property should be
+                    an engaging experience. Every home has its own
+                    character, every destination offers something
+                    different, and every property search begins with
+                    understanding what matters.
                 </p>
 
             </div>
@@ -151,7 +184,7 @@
     </section>
 
 
-    <!-- BRAND PHILOSOPHY -->
+    <!-- PHILOSOPHY -->
 
     <section class="about-philosophy section-padding">
 
@@ -167,15 +200,18 @@
                 </h2>
 
                 <p>
-                    It is about the spaces we create, the environments
-                    we choose and the possibilities we pursue.
+                    It is about architecture, surroundings, lifestyle
+                    and the possibilities that make a place special.
                 </p>
 
             </div>
 
             <div class="philosophy-image">
-                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=90"
-                    alt="Elegant contemporary interior">
+
+                <img
+                    src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=90"
+                    alt="Elegant contemporary residential interior">
+
             </div>
 
         </div>
@@ -194,13 +230,14 @@
                 <span class="section-label">OUR MISSION</span>
 
                 <h2>
-                    Making Property Decisions More Considered.
+                    Making Property Discovery More Considered.
                 </h2>
 
                 <p>
-                    To create a thoughtful property experience by bringing
-                    together property discovery, land opportunities and
-                    development services in a clear and accessible way.
+                    To create an engaging property discovery experience
+                    by presenting distinctive residential properties,
+                    useful location information and opportunities to
+                    explore homes across the United States.
                 </p>
 
             </div>
@@ -211,13 +248,14 @@
                 <span class="section-label">OUR VISION</span>
 
                 <h2>
-                    Inspiring Better Possibilities Through Property.
+                    Connecting People With Exceptional Places.
                 </h2>
 
                 <p>
-                    To build a recognised property brand associated with
-                    thoughtful opportunities, considered development
-                    and an enduring appreciation for exceptional spaces.
+                    To develop a recognised property brand associated
+                    with thoughtful presentation, distinctive homes
+                    and an appreciation for exceptional residential
+                    destinations.
                 </p>
 
             </div>
@@ -243,7 +281,7 @@
 
                 <p>
                     The values that shape our approach to property
-                    discovery and development.
+                    presentation and discovery.
                 </p>
 
             </div>
@@ -258,8 +296,9 @@
                     <h3>Integrity</h3>
 
                     <p>
-                        We believe in clear communication, honest
-                        representation and responsible property information.
+                        We value clear communication, responsible
+                        property information and transparency
+                        throughout the property discovery experience.
                     </p>
 
                 </article>
@@ -272,9 +311,9 @@
                     <h3>Excellence</h3>
 
                     <p>
-                        We value quality, attention to detail and
-                        thoughtful presentation in every aspect of
-                        the property experience.
+                        We appreciate quality, thoughtful presentation
+                        and attention to detail in every aspect
+                        of the property experience.
                     </p>
 
                 </article>
@@ -288,8 +327,8 @@
 
                     <p>
                         Every property and destination has its own
-                        character. We believe in looking beyond
-                        appearances to understand the bigger picture.
+                        character. We look beyond appearances to
+                        appreciate the bigger picture.
                     </p>
 
                 </article>
@@ -302,13 +341,189 @@
                     <h3>Innovation</h3>
 
                     <p>
-                        We embrace new ideas, modern approaches and
-                        technology that can improve how people
-                        explore property opportunities.
+                        We embrace modern ideas and technology
+                        that make discovering and exploring
+                        properties more convenient.
                     </p>
 
                 </article>
 
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- OUR DESTINATIONS -->
+
+    <section class="about-destinations section-padding">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-label">WHERE WE FOCUS</span>
+
+                <h2>
+                    Exploring Exceptional American Destinations.
+                </h2>
+
+                <p>
+                    Our destination collection spans a variety of
+                    landscapes, architectural styles and residential
+                    settings across the United States.
+                </p>
+
+            </div>
+
+
+            <div class="about-destinations-grid">
+
+                <a href="location-details.html?location=Hawaii"
+                    class="about-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=85"
+                        alt="Hawaii coastal scenery">
+
+                    <div class="about-destination-overlay"></div>
+
+                    <div class="about-destination-content">
+                        <span>01 · ISLAND LIVING</span>
+                        <h3>Hawaii</h3>
+                    </div>
+
+                </a>
+
+
+                <a href="location-details.html?location=Colorado"
+                    class="about-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=85"
+                        alt="Colorado mountain landscape">
+
+                    <div class="about-destination-overlay"></div>
+
+                    <div class="about-destination-content">
+                        <span>02 · MOUNTAIN RETREATS</span>
+                        <h3>Colorado</h3>
+                    </div>
+
+                </a>
+
+
+                <a href="location-details.html?location=Texas"
+                    class="about-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85"
+                        alt="Contemporary Texas residence">
+
+                    <div class="about-destination-overlay"></div>
+
+                    <div class="about-destination-content">
+                        <span>03 · GRAND ESTATES</span>
+                        <h3>Texas</h3>
+                    </div>
+
+                </a>
+
+
+                <a href="location-details.html?location=Scottsdale"
+                    class="about-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=85"
+                        alt="Luxury desert residence">
+
+                    <div class="about-destination-overlay"></div>
+
+                    <div class="about-destination-content">
+                        <span>04 · DESERT LIVING</span>
+                        <h3>Scottsdale, Arizona</h3>
+                    </div>
+
+                </a>
+
+
+                <a href="location-details.html?location=California"
+                    class="about-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=85"
+                        alt="California luxury residence">
+
+                    <div class="about-destination-overlay"></div>
+
+                    <div class="about-destination-content">
+                        <span>05 · COASTAL LIVING</span>
+                        <h3>California</h3>
+                    </div>
+
+                </a>
+
+
+                <a href="location-details.html?location=Florida"
+                    class="about-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=85"
+                        alt="Florida coastal scenery">
+
+                    <div class="about-destination-overlay"></div>
+
+                    <div class="about-destination-content">
+                        <span>06 · WATERFRONT HOMES</span>
+                        <h3>Florida</h3>
+                    </div>
+
+                </a>
+
+
+                <a href="location-details.html?location=Virginia"
+                    class="about-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=85"
+                        alt="Elegant Virginia residence">
+
+                    <div class="about-destination-overlay"></div>
+
+                    <div class="about-destination-content">
+                        <span>07 · ELEGANT RESIDENCES</span>
+                        <h3>Virginia</h3>
+                    </div>
+
+                </a>
+
+
+                <a href="location-details.html?location=Tennessee"
+                    class="about-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=800&q=85"
+                        alt="Beautiful Tennessee home">
+
+                    <div class="about-destination-overlay"></div>
+
+                    <div class="about-destination-content">
+                        <span>08 · COUNTRY LIVING</span>
+                        <h3>Tennessee</h3>
+                    </div>
+
+                </a>
+
+            </div>
+
+
+            <div class="about-destinations-link">
+
+                <a href="locations.html" class="btn btn-primary">
+                    Explore All Destinations
+                    <i class="fas fa-arrow-right"></i>
+                </a>
 
             </div>
 
@@ -332,9 +547,10 @@
             </h2>
 
             <p>
-                Velora Estates brings together several areas of the
-                property experience, helping visitors explore
-                opportunities according to their interests and plans.
+                Velora Estates brings together different aspects
+                of the property experience, helping visitors
+                explore residential opportunities and discover
+                destinations that interest them.
             </p>
 
 
@@ -343,14 +559,19 @@
                 <span>01</span>
 
                 <div>
+
                     <h3>Residential Properties</h3>
 
                     <p>
-                        Explore distinctive homes and residential
-                        property opportunities.
+                        Explore distinctive homes, impressive
+                        estates and residential properties
+                        across our selected destinations.
                     </p>
 
-                    <a href="properties.html">Explore Properties →</a>
+                    <a href="properties.html">
+                        Explore Properties →
+                    </a>
+
                 </div>
 
             </div>
@@ -361,14 +582,18 @@
                 <span>02</span>
 
                 <div>
+
                     <h3>Land & Plots</h3>
 
                     <p>
-                        Discover land opportunities for different
-                        purposes and development interests.
+                        Discover land opportunities and explore
+                        different property possibilities.
                     </p>
 
-                    <a href="land.html">Explore Land →</a>
+                    <a href="#">
+                        Explore Land →
+                    </a>
+
                 </div>
 
             </div>
@@ -379,14 +604,19 @@
                 <span>03</span>
 
                 <div>
+
                     <h3>Development & Construction</h3>
 
                     <p>
-                        Explore design, construction and property
-                        development services.
+                        Explore property development concepts,
+                        design interests and construction-related
+                        opportunities.
                     </p>
 
-                    <a href="development.html">Discover Development →</a>
+                    <a href="development.html">
+                        Discover Development →
+                    </a>
+
                 </div>
 
             </div>
@@ -397,14 +627,19 @@
                 <span>04</span>
 
                 <div>
+
                     <h3>Property Destinations</h3>
 
                     <p>
-                        Browse locations and discover the character
-                        of different destinations.
+                        Discover distinctive residential areas
+                        and explore properties in different
+                        American destinations.
                     </p>
 
-                    <a href="locations.html">Explore Locations →</a>
+                    <a href="locations.html">
+                        Explore Locations →
+                    </a>
+
                 </div>
 
             </div>
@@ -428,8 +663,8 @@
             </h2>
 
             <p>
-                Discover the possibilities. Consider the potential.
-                Find the place that feels right.
+                Discover the possibilities. Explore the destinations.
+                Find a place that feels right.
             </p>
 
         </div>
@@ -451,15 +686,17 @@
             </h2>
 
             <p>
-                Whether you are searching for a home, exploring land
-                or considering a development project, begin your
-                journey with Velora Estates.
+                Whether you are exploring a remarkable home,
+                discovering a new destination or considering
+                a property opportunity, begin your journey
+                with Velora Estates.
             </p>
 
             <div class="about-cta-buttons">
 
                 <a href="properties.html" class="btn btn-primary">
                     Explore Properties
+                    <i class="fas fa-arrow-right"></i>
                 </a>
 
                 <a href="contact.html" class="btn btn-outline-light">
@@ -471,6 +708,19 @@
         </div>
 
     </section>
+
+
+    <!-- DISCLAIMER -->
+
+    <div class="destination-disclaimer">
+        <div class="container">
+            <p>
+                Property information and listings presented on this
+                demonstration website are illustrative and should
+                not be treated as verified live market information.
+            </p>
+        </div>
+    </div>
 
 
     <!-- FOOTER -->

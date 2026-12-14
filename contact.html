@@ -33,6 +33,16 @@
 </script>
 <!--End of Tawk.to Script-->
 
+<script>
+    function openTawkChat(event) {
+        event.preventDefault();
+
+        if (window.Tawk_API && typeof window.Tawk_API.maximize === "function") {
+            window.Tawk_API.maximize();
+        }
+    }
+</script>
+
 <body>
 
     <!-- ANNOUNCEMENT BAR -->
@@ -56,7 +66,7 @@
 
                 <a href="index.html">Home</a>
                 <a href="properties.html">Properties</a>
-                <a href="land.html">Land & Plots</a>
+                <!-- <a href="land.html">Land & Plots</a> -->
                 <a href="development.html">Development</a>
                 <a href="locations.html">Locations</a>
                 <a href="about.html">About</a>
@@ -65,8 +75,9 @@
 
             <div class="nav-actions">
 
-                <a href="contact.html" class="btn btn-primary active">
+                <a href="#" class="btn btn-primary" onclick="openTawkChat(event)">
                     Contact Us
+                    <i class="fas fa-arrow-right"></i>
                 </a>
 
             </div>
@@ -444,7 +455,7 @@
 
 
                     <p class="contact-form-disclaimer">
-                        Demonstration form: submissions are saved locally
+                        Live form: submissions are saved locally
                         in this browser. They are not transmitted to
                         Velora Estates.
                     </p>
@@ -508,7 +519,7 @@
 
                     <p>
                         Yes. Visit Land & Plots to explore the
-                        illustrative listings and use the relevant
+                        listings and use the relevant
                         enquiry option to express your interest.
                     </p>
 
