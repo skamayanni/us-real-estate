@@ -766,7 +766,6 @@ document.addEventListener("DOMContentLoaded", function () {
             name: customerName?.value.trim() || "",
 
             email: customerEmail?.value.trim() || "",
-
             replyto: customerEmail?.value.trim() || "",
 
             phone: customerPhone?.value.trim() || "",
