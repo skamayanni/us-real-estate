@@ -264,7 +264,7 @@ const VELORA_PROPERTIES = [
 
     makeProperty(
     1, "VE-HI-001", "Oceanfront Luxury Estate", "Maui", "Hawaii", "Estate",
-    4850000, 5, 6, 5200, 1.2, 2022, "Available", true, "2026-12-10",
+    4850000, 5, 6, 5200, 1.2, 2022, "Sold", true, "2026-12-10",
 
     PROPERTY_IMAGES.ocean,
 
@@ -487,7 +487,7 @@ const VELORA_PROPERTIES = [
             "img/properties/property-044-5.png"
     ]),
 
-    makeProperty(45, "VE-SC-002", "Sonoran Desert Grand Estate", "Scottsdale", "Arizona", "Mansion", 6850000, 5, 7, 7100, 2.4, 2023, "Available", true, "2026-12-12", PROPERTY_IMAGES.alpine, [
+    makeProperty(45, "VE-SC-002", "Sonoran Desert Grand Estate", "Scottsdale", "Arizona", "Mansion", 6850000, 5, 7, 7100, 2.4, 2023, "Sold", true, "2026-12-12", PROPERTY_IMAGES.alpine, [
          "img/properties/property-010-2.png",
         "img/properties/property-010-3.png"
     ]),
