@@ -344,7 +344,7 @@ const VELORA_PROPERTIES = [
         2850000, 5, 5, 4800, 1.4, 2021, "Under Contract", false, "2026-12-01",
         PROPERTY_IMAGES.coloradoLodge,
         [
-            "img/properties/property-008-2.png",
+        "img/properties/property-008-2.png",
         "img/properties/property-008-3.png"
         ]
     ),
@@ -362,12 +362,10 @@ const VELORA_PROPERTIES = [
     makeProperty(
         10, "VE-CO-005", "Colorado Springs Luxury Home", "Colorado Springs", "Colorado", "House",
         975000, 4, 3, 2900, 0.6, 2020, "Sold", false, "2026-11-18",
-        PROPERTY_IMAGES.alpine,
+        PROPERTY_IMAGES.coloradoWoodenHome,
         [
             "img/properties/property-010-2.png",
-            "img/properties/property-010-3.png",
-            "img/properties/property-010-4.png",
-            "img/properties/property-010-5.png"
+        "img/properties/property-010-3.png"
         ]
     ),
 
@@ -423,19 +421,19 @@ const VELORA_PROPERTIES = [
             "img/properties/property-041-5.png"
     ]),
 
-    makeProperty(42, "VE-TX-007", "Southlake Signature Mansion", "Southlake", "Texas", "Mansion", 4250000, 6, 7, 7200, 1.8, 2024, "Available", true, "2026-12-12", PROPERTY_IMAGES.mansion, [
-        "img/properties/property-042-2.png",
-            "img/properties/property-042-3.png",
-            "img/properties/property-042-4.png",
-            "img/properties/property-042-5.png"
-    ]),
+    // makeProperty(42, "VE-TX-007", "Southlake Signature Mansion", "Southlake", "Texas", "Mansion", 4250000, 6, 7, 7200, 1.8, 2024, "Available", true, "2026-12-12", PROPERTY_IMAGES.mansion, [
+    //     "img/properties/property-042-2.png",
+    //         "img/properties/property-042-3.png",
+    //         "img/properties/property-042-4.png",
+    //         "img/properties/property-042-5.png"
+    // ]),
 
-    makeProperty(43, "VE-TX-008", "Westlake Contemporary Residence", "Westlake", "Texas", "Modern Home", 5850000, 5, 6, 6800, 2.5, 2023, "Available", true, "2026-12-11", PROPERTY_IMAGES.texasNight, [
-        "img/properties/property-043-2.png",
-            "img/properties/property-043-3.png",
-            "img/properties/property-043-4.png",
-            "img/properties/property-043-5.png"
-    ]),
+    // makeProperty(43, "VE-TX-008", "Westlake Contemporary Residence", "Westlake", "Texas", "Modern Home", 5850000, 5, 6, 6800, 2.5, 2023, "Available", true, "2026-12-11", PROPERTY_IMAGES.texasNight, [
+    //     "img/properties/property-043-2.png",
+    //         "img/properties/property-043-3.png",
+    //         "img/properties/property-043-4.png",
+    //         "img/properties/property-043-5.png"
+    // ]),
 
 
     // =========================================
@@ -489,11 +487,9 @@ const VELORA_PROPERTIES = [
             "img/properties/property-044-5.png"
     ]),
 
-    makeProperty(45, "VE-SC-002", "Desert Mountain Contemporary Mansion", "Scottsdale", "Arizona", "Mansion", 5250000, 5, 7, 7100, 2.4, 2023, "Available", true, "2026-12-12", PROPERTY_IMAGES.modern, [
-         "img/properties/property-045-2.png",
-            "img/properties/property-045-3.png",
-            "img/properties/property-045-4.png",
-            "img/properties/property-045-5.png"
+    makeProperty(45, "VE-SC-002", "Sonoran Desert Grand Estate", "Scottsdale", "Arizona", "Mansion", 6850000, 5, 7, 7100, 2.4, 2023, "Available", true, "2026-12-12", PROPERTY_IMAGES.alpine, [
+         "img/properties/property-010-2.png",
+        "img/properties/property-010-3.png"
     ]),
 
     makeProperty(46, "VE-SC-003", "Scottsdale Golf Course Residence", "Scottsdale", "Arizona", "Estate", 3950000, 5, 6, 5900, 1.5, 2022, "Available", true, "2026-12-11", PROPERTY_IMAGES.contemporary, [
