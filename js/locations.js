@@ -10,7 +10,7 @@ const VELORA_LOCATIONS = [
         state: "Hawaii",
         name: "Hawaii",
         category: "coastal",
-        image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=85",
+        image: "img/locations/hawaii.jpg",
         description: "Discover exceptional island living, oceanfront estates and beautiful private residences across Hawaii.",
         cities: ["Honolulu", "Maui", "Kailua-Kona", "Kauai", "Lahaina"],
         tags: ["Island Living", "Oceanfront", "Luxury Estates"]
@@ -21,7 +21,7 @@ const VELORA_LOCATIONS = [
         state: "Colorado",
         name: "Colorado",
         category: "mountain",
-        image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=85",
+        image: "img/locations/colorado.jpg",
         description: "Explore spectacular mountain retreats, contemporary residences and luxury homes surrounded by natural beauty.",
         cities: ["Aspen", "Boulder", "Denver", "Vail", "Telluride", "Breckenridge", "Colorado Springs"],
         tags: ["Mountain Retreats", "Scenic Views", "Private Estates"]
@@ -32,7 +32,7 @@ const VELORA_LOCATIONS = [
         state: "Texas",
         name: "Texas",
         category: "city",
-        image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+        image: "img/locations/texas.jpg",
         description: "From grand family estates to modern architectural homes, discover outstanding properties throughout Texas.",
         cities: ["The Woodlands", "Southlake", "Westlake", "Austin", "Dallas", "Houston", "Fort Worth", "Highland Park", "Plano", "Frisco", "San Antonio"],
         tags: ["Grand Estates", "Modern Homes", "Family Living"]
@@ -43,7 +43,7 @@ const VELORA_LOCATIONS = [
         state: "Arizona",
         name: "Arizona",
         category: "desert",
-        image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85",
+        image: "img/locations/arizona.jpg",
         description: "Experience remarkable desert architecture, private luxury residences and beautiful properties in Arizona.",
         cities: ["Scottsdale", "Paradise Valley", "Phoenix", "Carefree"],
         tags: ["Desert Estates", "Golf Communities", "Contemporary Homes"]
@@ -54,7 +54,7 @@ const VELORA_LOCATIONS = [
         state: "California",
         name: "California",
         category: "coastal",
-        image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=85",
+        image: "img/locations/california.jpg",
         description: "Discover prestigious California addresses, impressive coastal homes and exceptional contemporary estates.",
         cities: ["Los Angeles", "Beverly Hills", "Malibu", "Bel Air", "Santa Monica", "Newport Beach"],
         tags: ["Coastal Living", "Prestigious Addresses", "Modern Architecture"]
@@ -65,7 +65,7 @@ const VELORA_LOCATIONS = [
         state: "Florida",
         name: "Florida",
         category: "coastal",
-        image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85",
+        image: "img/locations/florida.jpg",
         description: "Explore elegant waterfront homes, tropical estates and beautiful residences across Florida.",
         cities: ["Miami", "Naples", "Palm Beach", "Boca Raton", "Tampa", "Orlando"],
         tags: ["Waterfront Homes", "Beachside Living", "Private Estates"]
@@ -76,7 +76,7 @@ const VELORA_LOCATIONS = [
         state: "Virginia",
         name: "Virginia",
         category: "countryside",
-        image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85",
+        image: "img/locations/virginia.jpg",
         description: "Find distinguished residences, peaceful countryside properties and elegant homes in Virginia.",
         cities: ["McLean", "Great Falls", "Arlington", "Alexandria", "Charlottesville", "Richmond"],
         tags: ["Country Estates", "Elegant Homes", "Private Living"]
@@ -87,7 +87,7 @@ const VELORA_LOCATIONS = [
         state: "Tennessee",
         name: "Tennessee",
         category: "countryside",
-        image: "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1200&q=85",
+        image: "img/locations/tennessee.jpg",
         description: "Explore beautiful estates, spacious family homes and refined countryside living throughout Tennessee.",
         cities: ["Nashville", "Franklin", "Brentwood", "Chattanooga", "Memphis", "Knoxville"],
         tags: ["Country Living", "Luxury Homes", "Spacious Estates"]

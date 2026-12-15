@@ -147,19 +147,14 @@ function getPropertyAmenities(property) {
 
 function getPropertyGallery(property) {
 
-    const availableImages = [
-        property.image,
-        PROPERTY_IMAGES.modern,
-        PROPERTY_IMAGES.luxury,
-        PROPERTY_IMAGES.estate,
-        PROPERTY_IMAGES.villa,
-        PROPERTY_IMAGES.mansion,
-        PROPERTY_IMAGES.contemporary,
-        PROPERTY_IMAGES.mountain,
-        PROPERTY_IMAGES.alpine
-    ];
+    // Only display photos assigned to this listing. Never borrow images from
+    // another property or from the shared generic image collection.
+    const images = Array.isArray(property.gallery) && property.gallery.length
+        ? property.gallery
+        : [property.image];
 
-    return [...new Set(availableImages.filter(Boolean))].slice(0, 5);
+    return [...new Set(images.filter(Boolean))].slice(0, 5);
+
 }
 
 
