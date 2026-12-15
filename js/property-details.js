@@ -147,8 +147,6 @@ function getPropertyAmenities(property) {
 
 function getPropertyGallery(property) {
 
-    // Only display photos assigned to this listing. Never borrow images from
-    // another property or from the shared generic image collection.
     const images = Array.isArray(property.gallery) && property.gallery.length
         ? property.gallery
         : [property.image];
@@ -474,9 +472,7 @@ function changeMainImage(image, button) {
     const mainImage = document.getElementById("mainPropertyImage");
 
     if (mainImage) {
-
         mainImage.src = image;
-
     }
 
     document.querySelectorAll(".gallery-thumbnail").forEach(item => {
@@ -609,7 +605,7 @@ function openPropertyModal(type) {
     if (!property) return;
 
 
-    // Prevent purchase interest for sold properties
+    // PREVENT PURCHASE INTEREST FOR SOLD PROPERTIES
 
     if (property.status === "Sold" && type === "Purchase Interest") {
 
@@ -656,7 +652,7 @@ function openPropertyModal(type) {
     }
 
 
-    // Reset success message
+    // RESET SUCCESS MESSAGE
 
     const success = document.getElementById("formSuccess");
 
@@ -730,7 +726,7 @@ document.addEventListener("keydown", function (event) {
 
 
 // =====================================================
-// PROPERTY ENQUIRY FORM
+// PROPERTY ENQUIRY FORM - WEB3FORMS
 // =====================================================
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -739,13 +735,14 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (!form) return;
 
-
-    form.addEventListener("submit", function (event) {
+    form.addEventListener("submit", async function (event) {
 
         event.preventDefault();
 
         if (!form.reportValidity()) return;
 
+        const submitButton = form.querySelector('[type="submit"]');
+        const originalButtonText = submitButton ? submitButton.innerHTML : "";
 
         const customerName = document.getElementById("customerName");
         const customerEmail = document.getElementById("customerEmail");
@@ -756,39 +753,78 @@ document.addEventListener("DOMContentLoaded", function () {
         const enquiryProperty = document.getElementById("enquiryProperty");
 
 
-        const enquiry = {
+        // INFORMATION TO SEND TO WEB3FORMS
+
+        const payload = {
+
+            access_key: "9f5949af-95c2-4274-a38b-6a31458d8313",
+
+            subject: `New ${enquiryType?.value || "Property"} Enquiry - Velora Estates`,
+
+            from_name: "VELORA ESTATES Website",
 
             name: customerName?.value.trim() || "",
+
             email: customerEmail?.value.trim() || "",
+
+            replyto: customerEmail?.value.trim() || "",
+
             phone: customerPhone?.value.trim() || "",
-            viewingDate: viewingDate?.value || "",
-            message: customerMessage?.value.trim() || "",
-            enquiryType: enquiryType?.value || "Enquiry",
-            property: enquiryProperty?.value || "",
-            submittedAt: new Date().toISOString()
+
+            viewing_date: viewingDate?.value || "Not specified",
+
+            enquiry_type: enquiryType?.value || "General Enquiry",
+
+            property: enquiryProperty?.value || "Not specified",
+
+            message: customerMessage?.value.trim() || "No additional message provided",
+
+            submitted_at: new Date().toLocaleString()
 
         };
 
 
         try {
 
-            const savedEnquiries = JSON.parse(
-                localStorage.getItem("velora_enquiries") || "[]"
-            );
+            // DISABLE BUTTON WHILE SENDING
 
-            if (!Array.isArray(savedEnquiries)) {
-                throw new Error("Invalid enquiry storage");
+            if (submitButton) {
+                submitButton.disabled = true;
+                submitButton.textContent = "Sending Enquiry...";
             }
 
-            savedEnquiries.push(enquiry);
 
-            localStorage.setItem(
-                "velora_enquiries",
-                JSON.stringify(savedEnquiries)
-            );
+            // SEND TO WEB3FORMS
+
+            const response = await fetch("https://api.web3forms.com/submit", {
+
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json",
+                    "Accept": "application/json"
+                },
+
+                body: JSON.stringify(payload)
+
+            });
 
 
-            // Hide form and show success message
+            const result = await response.json();
+
+
+            // CHECK RESPONSE
+
+            if (!response.ok || !result.success) {
+
+                throw new Error(
+                    result.message || "The enquiry could not be sent."
+                );
+
+            }
+
+
+            // SHOW SUCCESS ONLY AFTER WEB3FORMS CONFIRMS SUBMISSION
 
             form.hidden = true;
 
@@ -802,22 +838,45 @@ document.addEventListener("DOMContentLoaded", function () {
                 const successParagraph = success.querySelector("p");
 
                 if (successHeading) {
-                    successHeading.textContent = "Enquiry Recorded";
+
+                    successHeading.textContent =
+                        "Enquiry Sent Successfully";
+
                 }
 
                 if (successParagraph) {
 
                     successParagraph.textContent =
-                        "Your demonstration enquiry has been saved in this browser. It has not been transmitted to Velora Estates.";
+                        "Thank you for contacting Velora Estates. Your enquiry has been submitted to our property team.";
+
                 }
+
+            } else {
+
+                alert(
+                    "Thank you. Your enquiry has been submitted successfully."
+                );
 
             }
 
+
         } catch (error) {
 
+            console.error("Web3Forms submission error:", error);
+
             alert(
-                "Your enquiry could not be saved in this browser. Please try again."
+                "We couldn't send your enquiry just now. Please check your internet connection and try again."
             );
+
+
+            // RESTORE BUTTON IF SUBMISSION FAILS
+
+            if (submitButton) {
+
+                submitButton.disabled = false;
+                submitButton.innerHTML = originalButtonText;
+
+            }
 
         }
 
